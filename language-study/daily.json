@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-11-28T05:10:28.066Z",
+  "updatedAt": "2026-11-29T04:10:24.758Z",
   "days": [
+    {
+      "id": 34,
+      "topic": "旅遊交通",
+      "title": "詢問回程班次",
+      "it": "Quando parte il prossimo treno?",
+      "en": "When does the next train leave?",
+      "zh": "下一班火車什麼時候出發？",
+      "kk": "/wɛn dʌz ðə nɛkst tren liv/",
+      "pronunciation": "Quando parte il prossimo treno?",
+      "words": [
+        {
+          "it": "Quando",
+          "en": "when",
+          "zh": "何時",
+          "ipa": "/ˈkwan.do/",
+          "kk": "/wɛn/",
+          "pos": "疑問副詞",
+          "note": "quando 用來詢問時間。",
+          "hint": ""
+        },
+        {
+          "it": "parte",
+          "en": "leaves",
+          "zh": "出發",
+          "ipa": "/ˈpar.te/",
+          "kk": "/livz/",
+          "pos": "動詞",
+          "note": "partire 的第三人稱單數。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陽性單數 treno。",
+          "hint": ""
+        },
+        {
+          "it": "prossimo",
+          "en": "next",
+          "zh": "下一個",
+          "ipa": "/ˈprɔs.si.mo/",
+          "kk": "/nɛkst/",
+          "pos": "形容詞",
+          "note": "prossimo 配合陽性單數 treno。",
+          "hint": ""
+        },
+        {
+          "it": "treno",
+          "en": "train",
+          "zh": "火車",
+          "ipa": "/ˈtrɛ.no/",
+          "kk": "/tren/",
+          "pos": "名詞",
+          "note": "il prossimo treno 指下一班火車。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-11-29"
+    },
     {
       "id": 33,
       "topic": "旅遊交通",
