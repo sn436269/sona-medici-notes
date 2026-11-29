@@ -5,7 +5,7 @@
   const norm = text => text.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'");
   let data, manifest;
   try {
-    const responses = await Promise.all([fetch('words.json?v=20261129-kk1'), fetch('audio.json')]);
+    const responses = await Promise.all([fetch('words.json?v=20261129-clean1'), fetch('audio.json')]);
     if (responses.some(response => !response.ok)) throw Error('資料讀取失敗，請重新整理。');
     [data, manifest] = await Promise.all(responses.map(response => response.json()));
     if (manifest.provider !== 'Lara Translate' || manifest.language !== 'en-GB' || manifest.profile !== 'lara-gb-v1') {
@@ -30,9 +30,6 @@
         ' aria-label="播放英式英文 ' + esc(word.en) + '">' + (ready ? '▷ 英文' : '待接通') + '</button></div></div>';
     }).join('') || '<p>找不到符合的單字。</p>';
   }
-  $('#pending-list').innerHTML = data.pending.filter(item => /^pending\/pending-\d{2}\.jpg$/.test(item.image || '')).map((item,index) =>
-    '<a href="' + esc(item.image) + '" target="_blank" rel="noopener"><img src="' + esc(item.image) +
-    '" alt="待確認單字截圖 ' + (index + 1) + '" loading="lazy" width="512" height="800"></a>').join('');
   $('#search').addEventListener('input', render);
   $('#sort').addEventListener('change', render);
   $('#words').addEventListener('click', async event => {

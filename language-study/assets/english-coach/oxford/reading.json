@@ -1,0 +1,489 @@
+{
+  "title": "The Pepper Palace",
+  "vocabulary": [
+    {
+      "en": "palace",
+      "zh": "宮殿",
+      "kk": "[ˈpælɪs]"
+    },
+    {
+      "en": "pepper",
+      "zh": "辣椒、胡椒",
+      "kk": "[ˈpɛpɚ]"
+    },
+    {
+      "en": "grandma",
+      "zh": "奶奶、外婆",
+      "kk": "[ˈɡrændˌmɑ]"
+    },
+    {
+      "en": "broom",
+      "zh": "掃把",
+      "kk": "[brum]"
+    },
+    {
+      "en": "sweep",
+      "zh": "打掃、掃地",
+      "kk": "[swip]"
+    },
+    {
+      "en": "sidewalk",
+      "zh": "人行道",
+      "kk": "[ˈsaɪdˌwɔk]"
+    },
+    {
+      "en": "restaurant",
+      "zh": "餐廳",
+      "kk": "[ˈrɛstərənt]"
+    },
+    {
+      "en": "outside",
+      "zh": "外面",
+      "kk": "[ˌaʊtˈsaɪd]"
+    },
+    {
+      "en": "neat",
+      "zh": "整潔的",
+      "kk": "[nit]"
+    },
+    {
+      "en": "pin",
+      "zh": "別針",
+      "kk": "[pɪn]"
+    },
+    {
+      "en": "frown",
+      "zh": "皺眉",
+      "kk": "[fraʊn]"
+    },
+    {
+      "en": "reply",
+      "zh": "回答",
+      "kk": "[rɪˈplaɪ]"
+    },
+    {
+      "en": "chore",
+      "zh": "雜務、家事",
+      "kk": "[tʃɔr]"
+    },
+    {
+      "en": "hate",
+      "zh": "討厭",
+      "kk": "[het]"
+    },
+    {
+      "en": "shocked",
+      "zh": "震驚的",
+      "kk": "[ʃɑkt]"
+    },
+    {
+      "en": "important",
+      "zh": "重要的",
+      "kk": "[ɪmˈpɔrtənt]"
+    },
+    {
+      "en": "heart",
+      "zh": "心臟、核心",
+      "kk": "[hɑrt]"
+    },
+    {
+      "en": "saucer",
+      "zh": "茶碟、小圓盤",
+      "kk": "[ˈsɔsɚ]"
+    },
+    {
+      "en": "empty",
+      "zh": "空的",
+      "kk": "[ˈɛmptɪ]"
+    },
+    {
+      "en": "grandparents",
+      "zh": "祖父母、外祖父母",
+      "kk": "[ˈɡrændˌpɛrənts]"
+    },
+    {
+      "en": "village",
+      "zh": "村莊",
+      "kk": "[ˈvɪlɪdʒ]"
+    },
+    {
+      "en": "Mexico",
+      "zh": "墨西哥",
+      "kk": "[ˈmɛksɪˌko]"
+    },
+    {
+      "en": "wonderful",
+      "zh": "很棒的",
+      "kk": "[ˈwʌndɚfəl]"
+    },
+    {
+      "en": "gardener",
+      "zh": "園丁",
+      "kk": "[ˈɡɑrdənɚ]"
+    },
+    {
+      "en": "gardening",
+      "zh": "園藝",
+      "kk": "[ˈɡɑrdənɪŋ]"
+    },
+    {
+      "en": "grow",
+      "zh": "生長、種植",
+      "kk": "[ɡro]"
+    },
+    {
+      "en": "tomato",
+      "zh": "番茄",
+      "kk": "[təˈmeto]"
+    },
+    {
+      "en": "setting sun",
+      "zh": "夕陽",
+      "kk": "[ˈsɛtɪŋ sʌn]"
+    },
+    {
+      "en": "chili pepper",
+      "zh": "辣椒",
+      "kk": "[ˈtʃɪlɪ ˈpɛpɚ]"
+    },
+    {
+      "en": "bell pepper",
+      "zh": "甜椒",
+      "kk": "[bɛl ˈpɛpɚ]"
+    },
+    {
+      "en": "honey",
+      "zh": "蜂蜜",
+      "kk": "[ˈhʌnɪ]"
+    },
+    {
+      "en": "corn",
+      "zh": "玉米",
+      "kk": "[kɔrn]"
+    },
+    {
+      "en": "golden",
+      "zh": "金黃色的",
+      "kk": "[ˈɡoldən]"
+    },
+    {
+      "en": "marvelous",
+      "zh": "非常棒的",
+      "kk": "[ˈmɑrvələs]"
+    },
+    {
+      "en": "vegetable",
+      "zh": "蔬菜",
+      "kk": "[ˈvɛdʒtəbəl]"
+    },
+    {
+      "en": "business",
+      "zh": "生意、事業",
+      "kk": "[ˈbɪznɪs]"
+    },
+    {
+      "en": "dream",
+      "zh": "夢想",
+      "kk": "[drim]"
+    },
+    {
+      "en": "aunt",
+      "zh": "阿姨、姑姑",
+      "kk": "[ænt]"
+    },
+    {
+      "en": "Texas",
+      "zh": "德州",
+      "kk": "[ˈtɛksəs]"
+    },
+    {
+      "en": "finally",
+      "zh": "終於",
+      "kk": "[ˈfaɪnəlɪ]"
+    },
+    {
+      "en": "special",
+      "zh": "特別的",
+      "kk": "[ˈspɛʃəl]"
+    },
+    {
+      "en": "event",
+      "zh": "活動、事件",
+      "kk": "[ɪˈvɛnt]"
+    },
+    {
+      "en": "several",
+      "zh": "幾個、數個",
+      "kk": "[ˈsɛvərəl]"
+    },
+    {
+      "en": "own",
+      "zh": "自己的、擁有",
+      "kk": "[on]"
+    },
+    {
+      "en": "popular",
+      "zh": "受歡迎的",
+      "kk": "[ˈpɑpjəlɚ]"
+    },
+    {
+      "en": "hungry",
+      "zh": "飢餓的",
+      "kk": "[ˈhʌŋɡrɪ]"
+    },
+    {
+      "en": "bear",
+      "zh": "熊",
+      "kk": "[bɛr]"
+    },
+    {
+      "en": "wake",
+      "zh": "醒來",
+      "kk": "[wek]"
+    },
+    {
+      "en": "winter",
+      "zh": "冬天",
+      "kk": "[ˈwɪntɚ]"
+    },
+    {
+      "en": "nap",
+      "zh": "小睡",
+      "kk": "[næp]"
+    },
+    {
+      "en": "dish",
+      "zh": "菜餚、盤子",
+      "kk": "[dɪʃ]"
+    },
+    {
+      "en": "full",
+      "zh": "飽的、滿的",
+      "kk": "[fʊl]"
+    },
+    {
+      "en": "oldest",
+      "zh": "年紀最大的",
+      "kk": "[ˈoldɪst]"
+    },
+    {
+      "en": "daughter",
+      "zh": "女兒",
+      "kk": "[ˈdɔtɚ]"
+    },
+    {
+      "en": "cook",
+      "zh": "廚師、烹煮",
+      "kk": "[kʊk]"
+    },
+    {
+      "en": "maybe",
+      "zh": "也許",
+      "kk": "[ˈmebɪ]"
+    },
+    {
+      "en": "protest",
+      "zh": "抗議、反對（動詞）",
+      "kk": "[prəˈtɛst]"
+    },
+    {
+      "en": "laugh",
+      "zh": "笑",
+      "kk": "[læf]"
+    },
+    {
+      "en": "promise",
+      "zh": "承諾",
+      "kk": "[ˈprɑmɪs]"
+    },
+    {
+      "en": "both",
+      "zh": "兩者都",
+      "kk": "[boθ]"
+    }
+  ],
+  "phrases": [
+    {
+      "en": "sweep the sidewalk",
+      "zh": "打掃人行道",
+      "kk": "[swip ðə ˈsaɪdˌwɔk]"
+    },
+    {
+      "en": "do chores",
+      "zh": "做家事、做雜務",
+      "kk": "[du tʃɔrz]"
+    },
+    {
+      "en": "have to",
+      "zh": "必須、不得不",
+      "kk": "[hæf tə]"
+    },
+    {
+      "en": "as neat as a pin",
+      "zh": "非常整潔",
+      "kk": "[əz nit əz ə pɪn]"
+    },
+    {
+      "en": "the heart of the Santana family",
+      "zh": "桑塔納家族的核心",
+      "kk": "[ðə hɑrt əv ðə sænˈtænə ˈfæməlɪ]"
+    },
+    {
+      "en": "as big as saucers",
+      "zh": "像茶碟一樣大（形容睜大眼睛）",
+      "kk": "[əz bɪɡ əz ˈsɔsɚz]"
+    },
+    {
+      "en": "tell the story of",
+      "zh": "講述……的故事",
+      "kk": "[tɛl ðə ˈstɔrɪ əv]"
+    },
+    {
+      "en": "as red as the setting sun",
+      "zh": "像夕陽一樣紅",
+      "kk": "[əz rɛd əz ðə ˈsɛtɪŋ sʌn]"
+    },
+    {
+      "en": "as sweet as honey",
+      "zh": "像蜂蜜一樣甜",
+      "kk": "[əz swit əz ˈhʌnɪ]"
+    },
+    {
+      "en": "work hard",
+      "zh": "努力工作",
+      "kk": "[wɝk hɑrd]"
+    },
+    {
+      "en": "open a restaurant",
+      "zh": "開設餐廳",
+      "kk": "[ˈopən ə ˈrɛstərənt]"
+    },
+    {
+      "en": "our very own business",
+      "zh": "完全屬於自己的事業",
+      "kk": "[aʊr ˈvɛrɪ on ˈbɪznɪs]"
+    },
+    {
+      "en": "a dream come true",
+      "zh": "夢想成真",
+      "kk": "[ə drim kʌm tru]"
+    },
+    {
+      "en": "live with",
+      "zh": "與……一起住",
+      "kk": "[lɪv wɪð]"
+    },
+    {
+      "en": "special events",
+      "zh": "特殊活動",
+      "kk": "[ˈspɛʃəl ɪˈvɛnts]"
+    },
+    {
+      "en": "after several years",
+      "zh": "幾年後",
+      "kk": "[ˈæftɚ ˈsɛvərəl jɪrz]"
+    },
+    {
+      "en": "be able to",
+      "zh": "能夠做到",
+      "kk": "[bi ˈebəl tə]"
+    },
+    {
+      "en": "right from the start",
+      "zh": "從一開始就",
+      "kk": "[raɪt frəm ðə stɑrt]"
+    },
+    {
+      "en": "far away",
+      "zh": "遙遠的地方",
+      "kk": "[fɑr əˈwe]"
+    },
+    {
+      "en": "as hungry as bears",
+      "zh": "像熊一樣飢餓",
+      "kk": "[əz ˈhʌŋɡrɪ əz bɛrz]"
+    },
+    {
+      "en": "wake from",
+      "zh": "從……中醒來",
+      "kk": "[wek frəm]"
+    },
+    {
+      "en": "happy and full",
+      "zh": "開心又飽足",
+      "kk": "[ˈhæpɪ ən fʊl]"
+    },
+    {
+      "en": "take over the cooking",
+      "zh": "接手烹飪工作",
+      "kk": "[tek ˈovɚ ðə ˈkʊkɪŋ]"
+    },
+    {
+      "en": "make their dream come true",
+      "zh": "使他們的夢想成真",
+      "kk": "[mek ðɛr drim kʌm tru]"
+    },
+    {
+      "en": "grow up",
+      "zh": "長大",
+      "kk": "[ɡro ʌp]"
+    },
+    {
+      "en": "carry on our family’s dream",
+      "zh": "延續我們家族的夢想",
+      "kk": "[ˈkærɪ ɑn aʊr ˈfæməlɪz drim]"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "“Hector and Rosa,” Grandma Maria said, “take the brooms and go sweep the sidewalk outside the restaurant. I want it as neat as a pin out there.” Rosa frowned and replied, “Grandma, I want to go play with Lori.”",
+      "zh": "「赫克特和羅莎，」瑪麗亞奶奶說：「拿著掃把去打掃餐廳外面的人行道，我希望外面乾乾淨淨、整整齊齊的」羅莎皺著眉頭回答：「奶奶，我想去找蘿莉玩」"
+    },
+    {
+      "en": "“Why do I always have to do chores at the restaurant?” asked Hector. “I hate this old restaurant!”",
+      "zh": "赫克特問：「為什麼我總是得在餐廳做雜務？我討厭這間老餐廳！」"
+    },
+    {
+      "en": "“Why, Hector and Rosa Santana!” Grandma Maria said, shocked. “The Pepper Palace is the most important thing in our family! This restaurant is the heart of the Santana family. Have I ever told you how it started?”",
+      "zh": "「天啊，赫克特和羅莎・桑塔納！」瑪麗亞奶奶震驚地說：「辣椒宮殿是我們家最重要的事物！這間餐廳是桑塔納家族的核心，我有沒有告訴過你們它是怎麼開始的？」"
+    },
+    {
+      "en": "“No, Grandma,” Rosa said, her brown eyes as big as saucers. “Please tell us!” Grandma Maria, Rosa, and Hector sat at one of the empty tables in the restaurant. Grandma Maria told the story of her own grandparents, Luisa and Juan.",
+      "zh": "「沒有，奶奶，」羅莎睜著像茶碟一樣大的棕色眼睛說：「請告訴我們！」瑪麗亞奶奶、羅莎和赫克特坐在餐廳其中一張空桌旁，奶奶開始講述她自己的祖父母露易莎和胡安的故事"
+    },
+    {
+      "en": "Luisa and Juan lived in a small village in Mexico. Juan was a wonderful gardener. He grew tomatoes as red as the setting sun. His chili peppers were hot, hot, hot. His bell peppers were as sweet as honey, and his corn grew tall and golden. Luisa was a marvelous cook. She always used Juan’s beautiful vegetables. Everyone in town loved to eat their food.",
+      "zh": "露易莎和胡安住在墨西哥的一個小村莊裡，胡安是一位非常出色的園丁，他種的番茄像夕陽一樣紅，辣椒非常、非常、非常辣，甜椒像蜂蜜一樣甜，而玉米則長得又高又金黃，露易莎是一位很棒的廚師，她總是使用胡安種植的漂亮蔬菜，鎮上的每個人都喜歡吃他們的食物"
+    },
+    {
+      "en": "“We should go to the United States,” Luisa said to Juan. “We can work hard and open a restaurant there. It would be our very own business. It would be a dream come true.”",
+      "zh": "「我們應該去美國，」露易莎對胡安說：「我們可以努力工作，在那裡開一間餐廳，那將是完全屬於我們自己的事業，也將是夢想成真」"
+    },
+    {
+      "en": "Luisa and Juan had to wait many months before they could come to this country. Juan had an aunt who lived in Texas. When the time finally came, they went to live with her. Juan worked at gardening, the job he loved. Luisa cooked for people’s parties and special events. After several years, they were able to open their own restaurant, this restaurant, the Pepper Palace.",
+      "zh": "露易莎和胡安等了好幾個月，才能來到美國，胡安有一位住在德州的姑姑或阿姨，當時機終於到來時，他們便搬去和她一起住，胡安從事自己熱愛的園藝工作，而露易莎則為人們的派對和特殊活動烹煮食物，幾年後，他們終於能夠開設屬於自己的餐廳，也就是現在這間辣椒宮殿餐廳"
+    },
+    {
+      "en": "The Pepper Palace was very popular right from the start. People came from far away, as hungry as bears waking from their long winter nap. They came hungry, but after eating the dishes Luisa cooked with Juan’s vegetables, they left happy and full. When Luisa and Juan had children, they helped in the restaurant. Their son Carlos took over the cooking. When Carlos had children, his oldest daughter Maria became the cook.",
+      "zh": "辣椒宮殿餐廳從一開始就非常受歡迎，人們從遙遠的地方前來，餓得就像剛從漫長冬眠中醒來的熊一樣，他們餓著肚子來，但是在吃過露易莎用胡安種植的蔬菜所烹煮的菜餚後，每個人都開心又飽足地離開，當露易莎和胡安有了孩子之後，孩子們也在餐廳裡幫忙，他們的兒子卡洛斯接手了烹飪工作，後來卡洛斯也有了孩子，他的大女兒瑪麗亞成為了餐廳的廚師"
+    },
+    {
+      "en": "“And that is me,” said Grandma Maria. “You see, this restaurant was my grandparents’ dream. They came to this country and worked to make their dream come true. Now Texas is our home.”",
+      "zh": "「而那個人就是我，」瑪麗亞奶奶說：「你們看，這間餐廳是我祖父母的夢想，他們來到這個國家，努力讓自己的夢想成真，現在德州就是我們的家」"
+    },
+    {
+      "en": "“Wow,” said Hector. “Maybe when I grow up, I can cook at the Pepper Palace!”",
+      "zh": "「哇！」赫克特說：「也許等我長大後，我可以在辣椒宮殿餐廳當廚師！」"
+    },
+    {
+      "en": "“No, I want to be the cook!” Rosa protested.",
+      "zh": "「不，我才想當廚師！」羅莎抗議道"
+    },
+    {
+      "en": "Grandma Maria laughed. “You can both cook,” she promised. “You can both carry on our family’s dream.”",
+      "zh": "瑪麗亞奶奶笑了，她承諾說：「你們兩個都可以當廚師，你們都可以延續我們家族的夢想」"
+    }
+  ],
+  "source": "奧斯福爾reading 的 The_Pepper_Palace_學生版.docx",
+  "sourceSha256": "0aedc8d6a08d752e0f26f0214141cebc3f70678e6e0ac74982f018d604ad6e9f"
+}
