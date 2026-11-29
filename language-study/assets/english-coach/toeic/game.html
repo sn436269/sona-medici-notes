@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多益單字遊戲｜SONA 語言日常</title>
+<link rel="icon" href="../../rose.svg"><link rel="stylesheet" href="../../../compact.css?v=20261129-home-nav">
+<style>
+[hidden]{display:none!important}.toeic-game{max-width:900px}.toeic-tabs{display:flex;gap:8px;margin:16px 0}.toeic-game .game-panel{margin-top:16px}.toeic-game .choice{font-size:clamp(14px,3.5vw,23px);min-height:78px;line-height:1.25}.toeic-game .choice:disabled{opacity:1;cursor:default}.toeic-game .choice.wrong{opacity:.65}.toeic-game .drop-zone .chinese{font-size:clamp(18px,5vw,25px);text-align:center;overflow-wrap:anywhere}.toeic-game .game-bottom{flex-wrap:wrap}.toeic-game .game-bottom small{max-width:100%}.toeic-game .game-feedback{min-height:50px;overflow-wrap:anywhere}.toeic-game .game-top{gap:12px;flex-wrap:wrap}.toeic-game .drop-zone small{overflow-wrap:anywhere;text-align:center;max-width:100%}#storage-note{font-size:11px;color:var(--muted);margin-top:12px}.toeic-game .empty p{margin-bottom:12px}
+</style>
+<script type="module" src="game.mjs?v=20261130-1"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+<header class="header"><a class="brand" href="../../../#today">SONA <b>語言日常</b></a><a class="button" href="../../../#today">回每天學習</a></header>
+<main id="main" class="toeic-game">
+<h1>多益單字遊戲</h1>
+<nav class="toeic-tabs" aria-label="多益專區"><a class="button" href="./">多益單字</a><a class="button dark" href="game.html" aria-current="page">單字遊戲</a></nav>
+<p class="voice-note">看中文，把正確的英文拖進去，也可以直接點選。</p>
+<div class="pills" aria-label="練習範圍"><button class="pill active" id="all-mode" aria-pressed="true">全部單字</button><button class="pill" id="review-mode" aria-pressed="false">錯字複習 <span id="review-count">0</span></button></div>
+<div id="game"><p class="loading" role="status">正在讀取多益單字……</p></div>
+<p id="storage-note" role="status"></p>
+</main>
+<footer><span>SONA · English / 中文</span><a href="./">回多益單字</a></footer>
+<audio id="player" preload="none"></audio>
+</body></html>

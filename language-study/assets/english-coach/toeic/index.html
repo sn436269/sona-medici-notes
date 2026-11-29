@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="../../../compact.css?v=20261129-home-nav">
 <link rel="icon" href="../../rose.svg">
 <style>
-main{max-width:1000px}.toeic-toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.toeic-toolbar input{flex:1;min-width:180px}.toeic-toolbar select{padding:8px}.toeic-list .toeic-row{grid-template-columns:100px minmax(0,1fr) 88px;grid-template-rows:auto auto;gap:0 12px;min-height:59px}.toeic-list .row-zh{grid-column:1;grid-row:1 / 3;white-space:normal;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.toeic-list .row-it{grid-column:2;grid-row:1;white-space:normal;overflow-wrap:anywhere;font:20px/1.3 Georgia;color:var(--green);align-self:end}.toeic-list .row-en{grid-column:2 / 4;grid-row:2;font-size:10px;align-self:start;white-space:normal;overflow-wrap:anywhere}.toeic-list .kk{font-family:Arial,sans-serif;color:#9e8775}.toeic-list .row-audio{margin-bottom:3px}.toeic-list .row-audio{grid-column:3;grid-row:1;justify-content:flex-end;align-self:center}.toeic-list .audio-button{min-width:62px}#audio-status{color:#784850;min-height:1.5em}#result-status{margin-bottom:9px;font-size:10px;color:var(--muted)}.download{margin-top:18px}
+main{max-width:1000px}.toeic-tabs{display:flex;gap:8px;margin-top:16px}.toeic-toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.toeic-toolbar input{flex:1;min-width:180px}.toeic-toolbar select{padding:8px}.toeic-list .toeic-row{grid-template-columns:100px minmax(0,1fr) 88px;grid-template-rows:auto auto;gap:0 12px;min-height:59px}.toeic-list .row-zh{grid-column:1;grid-row:1 / 3;white-space:normal;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.toeic-list .row-it{grid-column:2;grid-row:1;white-space:normal;overflow-wrap:anywhere;font:20px/1.3 Georgia;color:var(--green);align-self:end}.toeic-list .row-en{grid-column:2 / 4;grid-row:2;font-size:10px;align-self:start;white-space:normal;overflow-wrap:anywhere}.toeic-list .kk{font-family:Arial,sans-serif;color:#9e8775}.toeic-list .row-audio{margin-bottom:3px}.toeic-list .row-audio{grid-column:3;grid-row:1;justify-content:flex-end;align-self:center}.toeic-list .audio-button{min-width:62px}#audio-status{color:#784850;min-height:1.5em}#result-status{margin-bottom:9px;font-size:10px;color:var(--muted)}.download{margin-top:18px}
 @media(max-width:800px){.toeic-list .toeic-row{grid-template-columns:76px minmax(0,1fr) 66px;gap:0 8px;padding:8px 10px}.toeic-list .row-it{font-size:18px}.toeic-list .row-en{font-size:9px}}
 </style>
 <script defer src="toeic.js?v=20261129-clean1"></script>
@@ -18,6 +18,7 @@ main{max-width:1000px}.toeic-toolbar{display:flex;flex-wrap:wrap;gap:10px;margin
 <main id="main">
 <h1>TOEIC 多益單字</h1>
 <p id="summary">正在讀取單字……</p>
+<nav class="toeic-tabs" aria-label="多益專區"><a class="button dark" href="./" aria-current="page">多益單字</a><a class="button" href="game.html">單字遊戲</a></nav>
 <div class="toeic-toolbar"><input id="search" type="search" placeholder="搜尋英文、中文或詞性" aria-label="搜尋多益單字"><select id="sort" aria-label="排列順序"><option value="source">依錄影順序</option><option value="alphabet">英文 A–Z</option></select></div>
 <p id="audio-status" role="status" aria-live="polite"></p>
 <p id="result-status"></p>
