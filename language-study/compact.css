@@ -44,3 +44,7 @@
   .navigation nav a { font-size: 11px; }
   .navigation nav .english-tab { padding-inline: 6px; }
 }
+
+/* Main study sections stay visible without sideways scrolling. */
+.study-navigation nav{flex-wrap:wrap}
+@media(max-width:800px){.navigation.study-navigation{flex-wrap:wrap}.navigation.study-navigation nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 10px;width:100%}.navigation.study-navigation nav a{text-align:center;justify-self:stretch;min-width:0}.navigation.study-navigation nav .english-tab{margin:5px 0;padding:7px 4px}.study-navigation .back-link{display:none}}
