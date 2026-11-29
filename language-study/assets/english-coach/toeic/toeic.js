@@ -5,7 +5,7 @@
   const norm = text => text.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'");
   let data, manifest;
   try {
-    const responses = await Promise.all([fetch('words.json?v=20261129-rows2'), fetch('audio.json')]);
+    const responses = await Promise.all([fetch('words.json?v=20261129-kk1'), fetch('audio.json')]);
     if (responses.some(response => !response.ok)) throw Error('資料讀取失敗，請重新整理。');
     [data, manifest] = await Promise.all(responses.map(response => response.json()));
     if (manifest.provider !== 'Lara Translate' || manifest.language !== 'en-GB' || manifest.profile !== 'lara-gb-v1') {
@@ -25,7 +25,7 @@
       const entry = manifest.entries[norm(word.en)];
       const ready = entry?.language === 'en-GB' && /^audio\/en-gb-lara-[a-f0-9]{20}\.m4a$/.test(entry.file);
       return '<div class="study-row toeic-row" role="listitem"><div class="row-zh">' + esc(word.zh) +
-        '</div><span class="row-it" lang="en-GB">' + esc(word.en) + '</span><span class="row-en">' + esc(word.pos) +
+        '</div><span class="row-it" lang="en-GB">' + esc(word.en) + '</span><span class="row-en">' + esc(word.pos) + ' · <span class="kk">KK ' + esc(word.kk) + '</span>' +
         '</span><div class="row-audio"><button class="audio-button" data-id="' + esc(word.id) + '"' + (ready ? '' : ' disabled') +
         ' aria-label="播放英式英文 ' + esc(word.en) + '">' + (ready ? '▷ 英文' : '待接通') + '</button></div></div>';
     }).join('') || '<p>找不到符合的單字。</p>';
