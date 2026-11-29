@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOEIC 多益單字｜SONA 語言日常</title>
+<link rel="stylesheet" href="../../../compact.css?v=20261129-toeic">
+<link rel="icon" href="../../rose.svg">
+<style>
+main{max-width:1000px}.toeic-toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}.toeic-toolbar input{flex:1;min-width:180px;padding:10px;border:1px solid var(--line);border-radius:5px}.toeic-toolbar select{padding:8px;border:1px solid var(--line);border-radius:5px}.toeic-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.toeic-row strong{display:block;font-size:16px;overflow-wrap:anywhere}.toeic-row small{display:block;color:#78675c;font-size:12px}.toeic-row .audio-button{min-width:80px;min-height:36px}.toeic-meta{color:#78675c;font-size:12px}.toeic-notice{background:var(--soft);padding:12px;border-radius:5px}.toeic-pending{padding:10px 0;border-bottom:1px solid var(--line)}#result-status{min-height:22px}details{margin:20px 0}summary{cursor:pointer}#audio-status{color:#784850;min-height:1.5em}
+@media(max-width:480px){.toeic-row{gap:8px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 70px}.toeic-row strong{font-size:14px}.toeic-row .audio-button{min-width:0;width:70px;padding:7px 3px}.toeic-row small{font-size:10px}}
+</style>
+<script defer src="toeic.js?v=20261129-1"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+<header class="header"><a class="brand" href="../../../#today">SONA <b>語言日常</b></a><a class="button" href="../">回英文句子</a></header>
+<main id="main">
+<h1>TOEIC 多益單字</h1>
+<p id="summary">正在讀取單字……</p>
+<p class="toeic-notice">首批人工核對文字。全片尚未完成逐卡轉錄，待確認區段保留錄影時間。</p>
+<div class="toeic-toolbar"><input id="search" type="search" placeholder="搜尋英文、中文或詞性" aria-label="搜尋多益單字"><select id="sort" aria-label="排列順序"><option value="source">依錄影順序</option><option value="alphabet">英文 A–Z</option></select></div>
+<p id="audio-status" role="status" aria-live="polite"></p>
+<p id="result-status"></p>
+<div id="words" role="list" aria-label="已核對多益單字"></div>
+<details id="pending"><summary>待確認區段</summary><p>以下是尚未逐卡核對或無法可靠辨識的區段，不代表單字數量。看不清楚的英文、中文及詞性保留為「待確認」。</p><div id="pending-list"></div></details>
+<a class="button" href="words.json" download>下載單字文字資料</a>
+</main>
+<footer><span>SONA · English / 中文</span><a href="../../../#today">每日學習</a></footer>
+<audio id="player" preload="none"></audio>
+</body></html>

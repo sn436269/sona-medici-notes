@@ -1,0 +1,2056 @@
+{
+  "version": 1,
+  "title": "TOEIC 多益單字",
+  "sourceDuration": 126.6,
+  "coverage": "首批人工核對的可辨識單字，尚未完成全片逐卡轉錄",
+  "entries": [
+    {
+      "id": "toeic-1",
+      "en": "mailing",
+      "pos": "n./adj.",
+      "zh": "郵寄、郵寄的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-2",
+      "en": "making",
+      "pos": "n.",
+      "zh": "製作、形成",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-3",
+      "en": "management",
+      "pos": "n.",
+      "zh": "管理、經營",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-4",
+      "en": "marginal",
+      "pos": "adj.",
+      "zh": "邊緣的、微小的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-5",
+      "en": "marketing",
+      "pos": "n.",
+      "zh": "行銷、市場推廣",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-6",
+      "en": "meaningful",
+      "pos": "adj.",
+      "zh": "有意義的、重要的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-7",
+      "en": "measurable",
+      "pos": "adj.",
+      "zh": "可衡量的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-8",
+      "en": "membership",
+      "pos": "n.",
+      "zh": "會員資格",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-9",
+      "en": "merchandise",
+      "pos": "n.",
+      "zh": "商品、貨品",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-10",
+      "en": "mileage",
+      "pos": "n.",
+      "zh": "里程數、行駛距離",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-11",
+      "en": "live-in",
+      "pos": "adj.",
+      "zh": "住在工作場所的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-12",
+      "en": "livestock",
+      "pos": "n.",
+      "zh": "家畜、牲畜",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-13",
+      "en": "loaded",
+      "pos": "adj.",
+      "zh": "裝滿的、負擔沉重的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-14",
+      "en": "located",
+      "pos": "adj.",
+      "zh": "位於、坐落於",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-15",
+      "en": "location",
+      "pos": "n.",
+      "zh": "地點、位置",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-16",
+      "en": "logical",
+      "pos": "adj.",
+      "zh": "合理的、合乎邏輯的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-17",
+      "en": "loyalty",
+      "pos": "n.",
+      "zh": "忠誠、忠誠度",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-18",
+      "en": "lumber",
+      "pos": "n.",
+      "zh": "木材",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-19",
+      "en": "lure",
+      "pos": "v./n.",
+      "zh": "引誘、誘惑物",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-20",
+      "en": "magnificent",
+      "pos": "adj.",
+      "zh": "壯觀的、華麗的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-21",
+      "en": "lessen",
+      "pos": "v.",
+      "zh": "減少、減輕",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-22",
+      "en": "lest",
+      "pos": "conj.",
+      "zh": "以免、唯恐",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-23",
+      "en": "levy",
+      "pos": "v./n.",
+      "zh": "徵收、徵稅",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-24",
+      "en": "liability",
+      "pos": "n.",
+      "zh": "責任、負債",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-25",
+      "en": "liaison",
+      "pos": "n.",
+      "zh": "聯絡人、聯繫",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-26",
+      "en": "liberty",
+      "pos": "n.",
+      "zh": "自由、權利",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-27",
+      "en": "lifetime",
+      "pos": "n.",
+      "zh": "一生、終身",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-28",
+      "en": "lightweight",
+      "pos": "adj./n.",
+      "zh": "輕量的、輕量級",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-29",
+      "en": "likelihood",
+      "pos": "n.",
+      "zh": "可能性、機率",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-30",
+      "en": "limitation",
+      "pos": "n.",
+      "zh": "限制、侷限",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-31",
+      "en": "layout",
+      "pos": "n.",
+      "zh": "版面配置、布局",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-32",
+      "en": "leading",
+      "pos": "adj.",
+      "zh": "領先的、主要的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-33",
+      "en": "learned",
+      "pos": "adj.",
+      "zh": "博學的、有學問的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-34",
+      "en": "legacy",
+      "pos": "n.",
+      "zh": "遺產、傳承",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-35",
+      "en": "legalize",
+      "pos": "v.",
+      "zh": "合法化",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-36",
+      "en": "legendary",
+      "pos": "adj.",
+      "zh": "傳奇的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-37",
+      "en": "legislation",
+      "pos": "n.",
+      "zh": "法律、立法",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-38",
+      "en": "legislator",
+      "pos": "n.",
+      "zh": "立法委員、立法者",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-39",
+      "en": "legitimate",
+      "pos": "adj.",
+      "zh": "合法的、正當的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-40",
+      "en": "leisure",
+      "pos": "n.",
+      "zh": "休閒、空閒時間",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-41",
+      "en": "itinerary",
+      "pos": "n.",
+      "zh": "行程表、旅行計畫",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-42",
+      "en": "kindness",
+      "pos": "n.",
+      "zh": "善良、體貼",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-43",
+      "en": "knack",
+      "pos": "n.",
+      "zh": "訣竅、本領",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-44",
+      "en": "lacking",
+      "pos": "adj.",
+      "zh": "缺乏的、不足的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-45",
+      "en": "landmark",
+      "pos": "n.",
+      "zh": "地標、里程碑",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-46",
+      "en": "lasting",
+      "pos": "adj.",
+      "zh": "持久的、長久的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-47",
+      "en": "latent",
+      "pos": "adj.",
+      "zh": "潛在的、隱藏的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-48",
+      "en": "latitude",
+      "pos": "n.",
+      "zh": "緯度、自由空間",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-49",
+      "en": "lavish",
+      "pos": "adj./v.",
+      "zh": "豪華的、大量給予",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-50",
+      "en": "lawsuit",
+      "pos": "n.",
+      "zh": "訴訟、官司",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-51",
+      "en": "interaction",
+      "pos": "n.",
+      "zh": "互動、交流",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-52",
+      "en": "interference",
+      "pos": "n.",
+      "zh": "干擾、妨礙",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-53",
+      "en": "interruption",
+      "pos": "n.",
+      "zh": "中斷、打擾",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-54",
+      "en": "interviewee",
+      "pos": "n.",
+      "zh": "面試者、受訪者",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-55",
+      "en": "interviewer",
+      "pos": "n.",
+      "zh": "面試官、採訪者",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-56",
+      "en": "introduction",
+      "pos": "n.",
+      "zh": "介紹、引言",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-57",
+      "en": "invaluable",
+      "pos": "adj.",
+      "zh": "非常寶貴的",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-58",
+      "en": "inventory",
+      "pos": "n.",
+      "zh": "庫存、存貨",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-59",
+      "en": "investigation",
+      "pos": "n.",
+      "zh": "調查、偵查",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-60",
+      "en": "isolation",
+      "pos": "n.",
+      "zh": "孤立、隔離",
+      "sourceSeconds": 60,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-61",
+      "en": "exclude",
+      "pos": "v.",
+      "zh": "排除、不包括",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-62",
+      "en": "exert",
+      "pos": "v.",
+      "zh": "運用、施加",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-63",
+      "en": "exertion",
+      "pos": "n.",
+      "zh": "努力、費力",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-64",
+      "en": "expectancy",
+      "pos": "n.",
+      "zh": "預期、期望",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-65",
+      "en": "expedite",
+      "pos": "v.",
+      "zh": "加速、加快處理",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-66",
+      "en": "extract",
+      "pos": "v./n.",
+      "zh": "提取、摘錄",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-67",
+      "en": "extraction",
+      "pos": "n.",
+      "zh": "提取、拔除",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-68",
+      "en": "extradite",
+      "pos": "v.",
+      "zh": "引渡、遣返",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-69",
+      "en": "fabulous",
+      "pos": "adj.",
+      "zh": "極好的、驚人的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-70",
+      "en": "federation",
+      "pos": "n.",
+      "zh": "聯邦、聯盟",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-71",
+      "en": "erase",
+      "pos": "v.",
+      "zh": "擦掉、刪除",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-72",
+      "en": "erect",
+      "pos": "v./adj.",
+      "zh": "豎立、直立的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-73",
+      "en": "errand",
+      "pos": "n.",
+      "zh": "差事、跑腿",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-74",
+      "en": "erupt",
+      "pos": "v.",
+      "zh": "爆發、噴發",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-75",
+      "en": "escort",
+      "pos": "n./v.",
+      "zh": "陪同、護送",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-76",
+      "en": "evade",
+      "pos": "v.",
+      "zh": "逃避、躲避",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-77",
+      "en": "evasive",
+      "pos": "adj.",
+      "zh": "閃避的、迴避的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-78",
+      "en": "evict",
+      "pos": "v.",
+      "zh": "驅逐、趕走",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-79",
+      "en": "evoke",
+      "pos": "v.",
+      "zh": "引起、喚起",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-80",
+      "en": "excite",
+      "pos": "v.",
+      "zh": "使興奮、使激動",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-81",
+      "en": "endeavor",
+      "pos": "n./v.",
+      "zh": "努力、嘗試",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-82",
+      "en": "endorse",
+      "pos": "v.",
+      "zh": "支持、背書",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-83",
+      "en": "endorsement",
+      "pos": "n.",
+      "zh": "支持、認可",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-84",
+      "en": "engulf",
+      "pos": "v.",
+      "zh": "吞沒、包圍",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-85",
+      "en": "enlist",
+      "pos": "v.",
+      "zh": "參加、徵募",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-86",
+      "en": "enrichment",
+      "pos": "n.",
+      "zh": "豐富、充實",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-87",
+      "en": "ensemble",
+      "pos": "n.",
+      "zh": "團體、全體",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-88",
+      "en": "enthuse",
+      "pos": "v.",
+      "zh": "激勵、使充滿熱情",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-89",
+      "en": "entice",
+      "pos": "v.",
+      "zh": "引誘、吸引",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-90",
+      "en": "episode",
+      "pos": "n.",
+      "zh": "一集、事件",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-91",
+      "en": "elusive",
+      "pos": "adj.",
+      "zh": "難以捉摸的、難理解的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-92",
+      "en": "embargo",
+      "pos": "n./v.",
+      "zh": "禁運、禁止",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-93",
+      "en": "embark",
+      "pos": "v.",
+      "zh": "啟程、開始從事",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-94",
+      "en": "embarkation",
+      "pos": "n.",
+      "zh": "登船、啟程",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-95",
+      "en": "embed",
+      "pos": "v.",
+      "zh": "嵌入、深植",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-96",
+      "en": "empathy",
+      "pos": "n.",
+      "zh": "同理心、共鳴",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-97",
+      "en": "emulate",
+      "pos": "v.",
+      "zh": "效仿、模仿",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-98",
+      "en": "enact",
+      "pos": "v.",
+      "zh": "制定、頒布",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-99",
+      "en": "encroach",
+      "pos": "v.",
+      "zh": "侵占、侵犯",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-100",
+      "en": "encyclopedia",
+      "pos": "n.",
+      "zh": "百科全書",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-101",
+      "en": "eerie",
+      "pos": "adj.",
+      "zh": "詭異的、陰森的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-102",
+      "en": "effusive",
+      "pos": "adj.",
+      "zh": "熱情洋溢的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-103",
+      "en": "eject",
+      "pos": "v.",
+      "zh": "彈出、驅逐",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-104",
+      "en": "elastic",
+      "pos": "adj./n.",
+      "zh": "有彈性的、鬆緊帶",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-105",
+      "en": "elicit",
+      "pos": "v.",
+      "zh": "引出、誘出",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-106",
+      "en": "elite",
+      "pos": "n./adj.",
+      "zh": "菁英、精英的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-107",
+      "en": "eloquence",
+      "pos": "n.",
+      "zh": "雄辯、口才",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-108",
+      "en": "eloquent",
+      "pos": "adj.",
+      "zh": "雄辯的、善於表達的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-109",
+      "en": "elucidate",
+      "pos": "v.",
+      "zh": "闡明、說明",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-110",
+      "en": "elude",
+      "pos": "v.",
+      "zh": "躲避、逃避",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-111",
+      "en": "downside",
+      "pos": "n.",
+      "zh": "缺點、不利之處",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-112",
+      "en": "downsize",
+      "pos": "v.",
+      "zh": "縮編、裁員",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-113",
+      "en": "drastic",
+      "pos": "adj.",
+      "zh": "劇烈的、大幅度的",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-114",
+      "en": "duress",
+      "pos": "n.",
+      "zh": "脅迫、壓力",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-115",
+      "en": "dwindle",
+      "pos": "v.",
+      "zh": "減少、縮小",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-116",
+      "en": "eavesdrop",
+      "pos": "v.",
+      "zh": "偷聽、竊聽",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-117",
+      "en": "ebb",
+      "pos": "v./n.",
+      "zh": "消退、退潮",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-118",
+      "en": "eccentric",
+      "pos": "adj./n.",
+      "zh": "古怪的、怪人",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-119",
+      "en": "eclipse",
+      "pos": "n./v.",
+      "zh": "日蝕、使黯然失色",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-120",
+      "en": "editorial",
+      "pos": "adj./n.",
+      "zh": "編輯的、社論",
+      "sourceSeconds": 80,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-121",
+      "en": "stapler",
+      "pos": "n.",
+      "zh": "訂書機",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-122",
+      "en": "staple",
+      "pos": "n.",
+      "zh": "訂書針",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-123",
+      "en": "paper clip",
+      "pos": "n.",
+      "zh": "迴紋針",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-124",
+      "en": "binder",
+      "pos": "n.",
+      "zh": "活頁夾、裝訂夾",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-125",
+      "en": "notepad",
+      "pos": "n.",
+      "zh": "記事本",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-126",
+      "en": "highlighter",
+      "pos": "n.",
+      "zh": "螢光筆",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-127",
+      "en": "marker",
+      "pos": "n.",
+      "zh": "麥克筆、標記筆",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-128",
+      "en": "correction fluid",
+      "pos": "n.",
+      "zh": "修正液",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-129",
+      "en": "adhesive",
+      "pos": "n.",
+      "zh": "黏著劑、膠水",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-130",
+      "en": "envelope",
+      "pos": "n.",
+      "zh": "信封",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-131",
+      "en": "hospitalization",
+      "pos": "n.",
+      "zh": "住院",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-132",
+      "en": "emergency",
+      "pos": "n.",
+      "zh": "緊急狀況、急診",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-133",
+      "en": "ambulance",
+      "pos": "n.",
+      "zh": "救護車",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-134",
+      "en": "ward",
+      "pos": "n.",
+      "zh": "病房",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-135",
+      "en": "inpatient",
+      "pos": "n.",
+      "zh": "住院病人",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-136",
+      "en": "outpatient",
+      "pos": "n.",
+      "zh": "門診病人",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-137",
+      "en": "medical insurance",
+      "pos": "n.",
+      "zh": "醫療保險",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-138",
+      "en": "coverage",
+      "pos": "n.",
+      "zh": "保險保障、承保範圍",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-139",
+      "en": "claim",
+      "pos": "n./v.",
+      "zh": "理賠申請、索賠",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-140",
+      "en": "co-payment",
+      "pos": "n.",
+      "zh": "部分負擔、自付額",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-141",
+      "en": "nutrition",
+      "pos": "n.",
+      "zh": "營養",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-142",
+      "en": "nutrient",
+      "pos": "n.",
+      "zh": "營養素",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-143",
+      "en": "vitamin",
+      "pos": "n.",
+      "zh": "維生素",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-144",
+      "en": "supplement",
+      "pos": "n.",
+      "zh": "營養補充品",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-145",
+      "en": "hydration",
+      "pos": "n.",
+      "zh": "水分補充",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-146",
+      "en": "immune system",
+      "pos": "n.",
+      "zh": "免疫系統",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-147",
+      "en": "prevent",
+      "pos": "v.",
+      "zh": "預防",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-148",
+      "en": "recover",
+      "pos": "v.",
+      "zh": "康復、恢復",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-149",
+      "en": "examine",
+      "pos": "v.",
+      "zh": "檢查、診察",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-150",
+      "en": "wellness",
+      "pos": "n.",
+      "zh": "健康、身心健康",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-151",
+      "en": "symptom",
+      "pos": "n.",
+      "zh": "症狀",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-152",
+      "en": "infection",
+      "pos": "n.",
+      "zh": "感染",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-153",
+      "en": "inflammation",
+      "pos": "n.",
+      "zh": "發炎",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-154",
+      "en": "allergy",
+      "pos": "n.",
+      "zh": "過敏",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-155",
+      "en": "fever",
+      "pos": "n.",
+      "zh": "發燒",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-156",
+      "en": "cough",
+      "pos": "n.",
+      "zh": "咳嗽",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-157",
+      "en": "headache",
+      "pos": "n.",
+      "zh": "頭痛",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-158",
+      "en": "dizziness",
+      "pos": "n.",
+      "zh": "頭暈",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-159",
+      "en": "fatigue",
+      "pos": "n.",
+      "zh": "疲勞、疲倦",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-160",
+      "en": "chronic",
+      "pos": "adj.",
+      "zh": "慢性的",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-161",
+      "en": "physician",
+      "pos": "n.",
+      "zh": "醫師",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-162",
+      "en": "surgeon",
+      "pos": "n.",
+      "zh": "外科醫師",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-163",
+      "en": "clinic",
+      "pos": "n.",
+      "zh": "診所",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-164",
+      "en": "prescription",
+      "pos": "n.",
+      "zh": "處方箋、處方",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-165",
+      "en": "medication",
+      "pos": "n.",
+      "zh": "藥物、藥品",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-166",
+      "en": "pharmacy",
+      "pos": "n.",
+      "zh": "藥局",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-167",
+      "en": "pharmacist",
+      "pos": "n.",
+      "zh": "藥師",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-168",
+      "en": "diagnosis",
+      "pos": "n.",
+      "zh": "診斷",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-169",
+      "en": "treatment",
+      "pos": "n.",
+      "zh": "治療",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-170",
+      "en": "appointment",
+      "pos": "n.",
+      "zh": "預約、門診",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-171",
+      "en": "profitability",
+      "pos": "n.",
+      "zh": "獲利能力",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-172",
+      "en": "dividend",
+      "pos": "n.",
+      "zh": "股利、股息",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-173",
+      "en": "interest rate",
+      "pos": "n.",
+      "zh": "利率",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-174",
+      "en": "transaction",
+      "pos": "n.",
+      "zh": "交易、款項往來",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-175",
+      "en": "deposit",
+      "pos": "n./v.",
+      "zh": "存款、訂金",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-176",
+      "en": "withdrawal",
+      "pos": "n.",
+      "zh": "提款、撤回",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-177",
+      "en": "deduction",
+      "pos": "n.",
+      "zh": "扣除額、扣款",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-178",
+      "en": "taxation",
+      "pos": "n.",
+      "zh": "課稅、稅制",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-179",
+      "en": "monetary",
+      "pos": "adj.",
+      "zh": "金錢的、貨幣的",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-180",
+      "en": "solvent",
+      "pos": "adj.",
+      "zh": "有償債能力的",
+      "sourceSeconds": 120,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-181",
+      "en": "podium",
+      "pos": "n.",
+      "zh": "講台",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-182",
+      "en": "microphone",
+      "pos": "n.",
+      "zh": "麥克風",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-183",
+      "en": "projector",
+      "pos": "n.",
+      "zh": "投影機",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-184",
+      "en": "slide",
+      "pos": "n.",
+      "zh": "投影片",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-185",
+      "en": "handout",
+      "pos": "n.",
+      "zh": "講義、分發資料",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-186",
+      "en": "visual aid",
+      "pos": "n.",
+      "zh": "視覺輔助教材",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-187",
+      "en": "demonstrate",
+      "pos": "v.",
+      "zh": "示範、展示",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-188",
+      "en": "illustrate",
+      "pos": "v.",
+      "zh": "說明、闡述",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-189",
+      "en": "summarize",
+      "pos": "v.",
+      "zh": "摘要、總結",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-190",
+      "en": "rehearsal",
+      "pos": "n.",
+      "zh": "排練、預演",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-191",
+      "en": "feedback",
+      "pos": "n.",
+      "zh": "回饋、意見",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-192",
+      "en": "suggestion",
+      "pos": "n.",
+      "zh": "建議",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-193",
+      "en": "comment",
+      "pos": "n.",
+      "zh": "評論、意見",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-194",
+      "en": "concern",
+      "pos": "n.",
+      "zh": "顧慮、擔憂",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-195",
+      "en": "objection",
+      "pos": "n.",
+      "zh": "反對意見",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-196",
+      "en": "consensus",
+      "pos": "n.",
+      "zh": "共識",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-197",
+      "en": "viewpoint",
+      "pos": "n.",
+      "zh": "觀點、看法",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-198",
+      "en": "emphasize",
+      "pos": "v.",
+      "zh": "強調",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-199",
+      "en": "elaborate",
+      "pos": "v.",
+      "zh": "詳細說明",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-200",
+      "en": "interrupt",
+      "pos": "v.",
+      "zh": "打斷、插話",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-201",
+      "en": "voicemail",
+      "pos": "n.",
+      "zh": "語音信箱",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-202",
+      "en": "caller",
+      "pos": "n.",
+      "zh": "來電者、打電話的人",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-203",
+      "en": "dial",
+      "pos": "v.",
+      "zh": "撥打電話",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-204",
+      "en": "operator",
+      "pos": "n.",
+      "zh": "電話總機人員、接線生",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-205",
+      "en": "put through",
+      "pos": "v.",
+      "zh": "為某人接通電話",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-206",
+      "en": "disconnect",
+      "pos": "v.",
+      "zh": "切斷連線、掛斷電話",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-207",
+      "en": "busy",
+      "pos": "adj.",
+      "zh": "忙線的、忙碌的",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-208",
+      "en": "hold",
+      "pos": "v.",
+      "zh": "等候接通",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-209",
+      "en": "transfer",
+      "pos": "v.",
+      "zh": "轉接、轉移",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-210",
+      "en": "reach",
+      "pos": "v.",
+      "zh": "聯絡上、聯繫到",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-211",
+      "en": "draft",
+      "pos": "n./v.",
+      "zh": "草稿、起草",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-212",
+      "en": "compose",
+      "pos": "v.",
+      "zh": "撰寫、編寫",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-213",
+      "en": "enclose",
+      "pos": "v.",
+      "zh": "隨函附上",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-214",
+      "en": "salutation",
+      "pos": "n.",
+      "zh": "稱呼、問候語",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-215",
+      "en": "signature",
+      "pos": "n.",
+      "zh": "簽名、署名",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-216",
+      "en": "proofread",
+      "pos": "v.",
+      "zh": "校對、檢查文稿",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-217",
+      "en": "revise",
+      "pos": "v.",
+      "zh": "修改、修訂",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-218",
+      "en": "subject line",
+      "pos": "n.",
+      "zh": "電子郵件主旨",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-219",
+      "en": "carbon copy",
+      "pos": "n.",
+      "zh": "電子郵件副本",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-220",
+      "en": "transmit",
+      "pos": "v.",
+      "zh": "傳送、傳輸",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-221",
+      "en": "clipboard",
+      "pos": "n.",
+      "zh": "夾板",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-222",
+      "en": "folder",
+      "pos": "n.",
+      "zh": "資料夾",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-223",
+      "en": "binder clip",
+      "pos": "n.",
+      "zh": "長尾夾",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-224",
+      "en": "hole punch",
+      "pos": "n.",
+      "zh": "打孔機",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-225",
+      "en": "paper shredder",
+      "pos": "n.",
+      "zh": "碎紙機",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-226",
+      "en": "desk organizer",
+      "pos": "n.",
+      "zh": "桌面收納架",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-227",
+      "en": "drawer",
+      "pos": "n.",
+      "zh": "抽屜",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-228",
+      "en": "wastebasket",
+      "pos": "n.",
+      "zh": "垃圾桶",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-229",
+      "en": "calendar",
+      "pos": "n.",
+      "zh": "月曆、行事曆",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-230",
+      "en": "desk lamp",
+      "pos": "n.",
+      "zh": "桌燈",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-231",
+      "en": "toner",
+      "pos": "n.",
+      "zh": "碳粉",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-232",
+      "en": "cartridge",
+      "pos": "n.",
+      "zh": "墨水匣、碳粉匣",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-233",
+      "en": "copy paper",
+      "pos": "n.",
+      "zh": "影印紙",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-234",
+      "en": "letterhead",
+      "pos": "n.",
+      "zh": "信箋抬頭、公司信紙",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-235",
+      "en": "brochure",
+      "pos": "n.",
+      "zh": "宣傳手冊",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-236",
+      "en": "pamphlet",
+      "pos": "n.",
+      "zh": "小冊子、宣傳單",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-237",
+      "en": "flyer",
+      "pos": "n.",
+      "zh": "傳單、宣傳單",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-238",
+      "en": "label",
+      "pos": "n.",
+      "zh": "標籤",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-239",
+      "en": "laminate",
+      "pos": "v.",
+      "zh": "護貝、覆膜",
+      "sourceSeconds": 126,
+      "status": "verified"
+    },
+    {
+      "id": "toeic-240",
+      "en": "recycled paper",
+      "pos": "n.",
+      "zh": "再生紙",
+      "sourceSeconds": 126,
+      "status": "verified"
+    }
+  ],
+  "pending": [
+    {
+      "id": "pending-1",
+      "sourceSeconds": 0,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-2",
+      "sourceSeconds": 10,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-3",
+      "sourceSeconds": 20,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-4",
+      "sourceSeconds": 30,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-5",
+      "sourceSeconds": 40,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-6",
+      "sourceSeconds": 50,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-7",
+      "sourceSeconds": 60,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-8",
+      "sourceSeconds": 70,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-9",
+      "sourceSeconds": 80,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-10",
+      "sourceSeconds": 90,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-11",
+      "sourceSeconds": 100,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-12",
+      "sourceSeconds": 110,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-13",
+      "sourceSeconds": 120,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    },
+    {
+      "id": "pending-14",
+      "sourceSeconds": 126,
+      "status": "pending",
+      "en": null,
+      "pos": null,
+      "zh": null,
+      "note": "此時間附近仍含尚未逐卡核對或無法辨識的單字。僅已確認的項目列入文字清單。"
+    }
+  ]
+}
