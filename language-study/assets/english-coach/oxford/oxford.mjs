@@ -1,0 +1,46 @@
+const norm = text => text.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'");
+const speechText = text => text.replace(/\s*\((?:UK|US)\)/g,'').replace(/\s*\/\s*/g,'. ');
+const player = document.querySelector('#english-player');
+const status = document.querySelector('#audio-status');
+const buttons = [...document.querySelectorAll('button[data-audio-text]')];
+let manifest, active = null;
+function idle() {
+  if (active) { active.setAttribute('aria-pressed','false'); active.textContent = active.closest('.paragraph-audio') ? '▷ 英文朗讀' : '▷ 英文'; }
+  active = null;
+}
+function available(text) {
+  const entry = manifest?.entries?.[norm(speechText(text))];
+  return entry?.provider === 'Lara Translate' && entry.language === 'en-GB' && entry.profile === 'lara-gb-v1' && /^audio\/en-gb-lara-[a-f0-9]{20}\.m4a$/.test(entry.file) ? entry : null;
+}
+try {
+  const response = await fetch('audio.json?v=20261130-audio1');
+  if (!response.ok) throw Error('英式英文音檔暫時無法讀取，請重新整理。');
+  manifest = await response.json();
+  if (manifest.provider !== 'Lara Translate' || manifest.language !== 'en-GB' || manifest.profile !== 'lara-gb-v1') throw Error('英式英文音檔暫時無法讀取，請重新整理。');
+  for (const button of buttons) button.disabled = !available(button.dataset.audioText);
+} catch (error) { status.textContent = error.message; }
+for (const button of buttons) button.addEventListener('click', async () => {
+  if (active === button && !player.paused) { player.pause(); idle(); status.textContent = ''; return; }
+  const entry = available(button.dataset.audioText);
+  if (!entry) return;
+  player.pause(); idle();
+  active = button;
+  button.setAttribute('aria-pressed','true');
+  button.textContent = 'Ⅱ 停止';
+  status.textContent = '';
+  player.src = '../../../' + entry.file;
+  try { await player.play(); }
+  catch { if (active === button) { idle(); status.textContent = '音檔暫時無法播放，請再試一次。'; } }
+});
+player.addEventListener('ended', idle);
+player.addEventListener('error', () => { idle(); status.textContent = '音檔暫時無法播放，請再試一次。'; });
+document.querySelector('#search').addEventListener('input', event => {
+  const query = event.target.value.trim().toLowerCase();
+  let count = 0;
+  document.querySelectorAll('#spelling section .word').forEach(row => {
+    row.hidden = ![row.querySelector('strong').textContent,row.querySelector('.translation').textContent].join(' ').toLowerCase().includes(query);
+    if (!row.hidden) count++;
+  });
+  document.querySelectorAll('#spelling section').forEach(section => { section.hidden = ![...section.querySelectorAll('.word')].some(row => !row.hidden); });
+  document.querySelector('#results').textContent = count + ' 項';
+});
