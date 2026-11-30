@@ -36,13 +36,20 @@ player.addEventListener('ended', idle);
 player.addEventListener('error', () => { idle(); status.textContent = '音檔暫時無法播放，請再試一次。'; });
 document.querySelector('#search').addEventListener('input', event => {
   const query = event.target.value.trim().toLowerCase();
-  let count = 0;
-  document.querySelectorAll('#spelling details .word').forEach(row => {
+  const found = new Set();
+  document.querySelectorAll('#spelling .word').forEach(row => {
     row.hidden = ![row.querySelector('strong').textContent,row.querySelector('.translation').textContent].join(' ').toLowerCase().includes(query);
-    if (!row.hidden) count++;
+    if (!row.hidden) found.add(row.dataset.wordId);
   });
-  document.querySelectorAll('#spelling details').forEach(section => { section.hidden = ![...section.querySelectorAll('.word')].some(row => !row.hidden); section.open = Boolean(query) && !section.hidden; });
-  document.querySelector('#results').textContent = count + ' 項';
+  document.querySelectorAll('#spelling .day-panel').forEach(day => {
+    day.hidden = ![...day.querySelectorAll('.word')].some(row => !row.hidden);
+    day.open = Boolean(query) && !day.hidden;
+  });
+  document.querySelectorAll('#spelling .study-panel').forEach(week => {
+    week.hidden = ![...week.querySelectorAll('.day-panel')].some(day => !day.hidden);
+    week.open = Boolean(query) && !week.hidden;
+  });
+  document.querySelector('#results').textContent = found.size + ' 項';
 });
 
 const panels = [...document.querySelectorAll('.study-panel')];
@@ -73,3 +80,9 @@ if (/^#(?:week-\d+|reading)$/.test(location.hash)) {
   const initial = document.querySelector(location.hash);
   if (initial) openPanel(initial);
 }
+
+for (const day of document.querySelectorAll('.day-panel')) day.addEventListener('toggle', () => {
+  if (day.open && !document.querySelector('#search').value.trim()) {
+    for (const other of day.parentElement.querySelectorAll('.day-panel')) if (other !== day) other.open = false;
+  }
+});
