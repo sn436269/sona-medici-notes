@@ -1,0 +1,272 @@
+{
+  "title": "動詞三態",
+  "sourceTitle": "奧斯福爾 單字",
+  "entries": [
+    {
+      "id": "oxford-verb-1",
+      "week": 13,
+      "base": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "zh": "支付",
+      "kk": [
+        "[pe]",
+        "[ped]",
+        "[ped]"
+      ],
+      "audioText": "pay. paid. paid."
+    },
+    {
+      "id": "oxford-verb-2",
+      "week": 13,
+      "base": "put",
+      "past": "put",
+      "participle": "put",
+      "zh": "放置",
+      "kk": [
+        "[pʊt]",
+        "[pʊt]",
+        "[pʊt]"
+      ],
+      "audioText": "put. put. put."
+    },
+    {
+      "id": "oxford-verb-3",
+      "week": 13,
+      "base": "read",
+      "past": "read",
+      "participle": "read",
+      "zh": "閱讀",
+      "kk": [
+        "[rid]",
+        "[rɛd]",
+        "[rɛd]"
+      ],
+      "audioText": "I read every day. Yesterday I read a book. I have read this book."
+    },
+    {
+      "id": "oxford-verb-4",
+      "week": 13,
+      "base": "ride",
+      "past": "rode",
+      "participle": "ridden",
+      "zh": "騎乘",
+      "kk": [
+        "[raɪd]",
+        "[rod]",
+        "[ˈrɪdən]"
+      ],
+      "audioText": "ride. rode. ridden."
+    },
+    {
+      "id": "oxford-verb-5",
+      "week": 13,
+      "base": "ring",
+      "past": "rang",
+      "participle": "rung",
+      "zh": "響鈴",
+      "kk": [
+        "[rɪŋ]",
+        "[ræŋ]",
+        "[rʌŋ]"
+      ],
+      "audioText": "ring. rang. rung."
+    },
+    {
+      "id": "oxford-verb-6",
+      "week": 14,
+      "base": "rise",
+      "past": "rose",
+      "participle": "risen",
+      "zh": "上升",
+      "kk": [
+        "[raɪz]",
+        "[roz]",
+        "[ˈrɪzən]"
+      ],
+      "audioText": "rise. rose. risen."
+    },
+    {
+      "id": "oxford-verb-7",
+      "week": 14,
+      "base": "run",
+      "past": "ran",
+      "participle": "run",
+      "zh": "跑",
+      "kk": [
+        "[rʌn]",
+        "[ræn]",
+        "[rʌn]"
+      ],
+      "audioText": "run. ran. run."
+    },
+    {
+      "id": "oxford-verb-8",
+      "week": 14,
+      "base": "say",
+      "past": "said",
+      "participle": "said",
+      "zh": "說",
+      "kk": [
+        "[se]",
+        "[sɛd]",
+        "[sɛd]"
+      ],
+      "audioText": "say. said. said."
+    },
+    {
+      "id": "oxford-verb-9",
+      "week": 14,
+      "base": "see",
+      "past": "saw",
+      "participle": "seen",
+      "zh": "看見",
+      "kk": [
+        "[si]",
+        "[sɔ]",
+        "[sin]"
+      ],
+      "audioText": "see. saw. seen."
+    },
+    {
+      "id": "oxford-verb-10",
+      "week": 14,
+      "base": "seek",
+      "past": "sought",
+      "participle": "sought",
+      "zh": "尋找",
+      "kk": [
+        "[sik]",
+        "[sɔt]",
+        "[sɔt]"
+      ],
+      "audioText": "seek. sought. sought."
+    },
+    {
+      "id": "oxford-verb-11",
+      "week": 15,
+      "base": "sell",
+      "past": "sold",
+      "participle": "sold",
+      "zh": "賣",
+      "kk": [
+        "[sɛl]",
+        "[sold]",
+        "[sold]"
+      ],
+      "audioText": "sell. sold. sold."
+    },
+    {
+      "id": "oxford-verb-12",
+      "week": 15,
+      "base": "send",
+      "past": "sent",
+      "participle": "sent",
+      "zh": "寄送",
+      "kk": [
+        "[sɛnd]",
+        "[sɛnt]",
+        "[sɛnt]"
+      ],
+      "audioText": "send. sent. sent."
+    },
+    {
+      "id": "oxford-verb-13",
+      "week": 15,
+      "base": "shake",
+      "past": "shook",
+      "participle": "shaken",
+      "zh": "搖動",
+      "kk": [
+        "[ʃek]",
+        "[ʃʊk]",
+        "[ˈʃekən]"
+      ],
+      "audioText": "shake. shook. shaken."
+    },
+    {
+      "id": "oxford-verb-14",
+      "week": 15,
+      "base": "shine",
+      "past": "shone",
+      "participle": "shone",
+      "zh": "照耀",
+      "kk": [
+        "[ʃaɪn]",
+        "[ʃon]",
+        "[ʃon]"
+      ],
+      "audioText": "shine. shone. shone."
+    },
+    {
+      "id": "oxford-verb-15",
+      "week": 16,
+      "base": "shoot",
+      "past": "shot",
+      "participle": "shot",
+      "zh": "射擊",
+      "kk": [
+        "[ʃut]",
+        "[ʃɑt]",
+        "[ʃɑt]"
+      ],
+      "audioText": "shoot. shot. shot."
+    },
+    {
+      "id": "oxford-verb-16",
+      "week": 16,
+      "base": "show",
+      "past": "showed",
+      "participle": "shown",
+      "zh": "展示",
+      "kk": [
+        "[ʃo]",
+        "[ʃod]",
+        "[ʃon]"
+      ],
+      "audioText": "show. showed. shown."
+    },
+    {
+      "id": "oxford-verb-17",
+      "week": 16,
+      "base": "shut",
+      "past": "shut",
+      "participle": "shut",
+      "zh": "關閉",
+      "kk": [
+        "[ʃʌt]",
+        "[ʃʌt]",
+        "[ʃʌt]"
+      ],
+      "audioText": "shut. shut. shut."
+    },
+    {
+      "id": "oxford-verb-18",
+      "week": 16,
+      "base": "sing",
+      "past": "sang",
+      "participle": "sung",
+      "zh": "唱歌",
+      "kk": [
+        "[sɪŋ]",
+        "[sæŋ]",
+        "[sʌŋ]"
+      ],
+      "audioText": "sing. sang. sung."
+    },
+    {
+      "id": "oxford-verb-19",
+      "week": 16,
+      "base": "sink",
+      "past": "sank",
+      "participle": "sunk",
+      "zh": "下沉",
+      "kk": [
+        "[sɪŋk]",
+        "[sæŋk]",
+        "[sʌŋk]"
+      ],
+      "audioText": "sink. sank. sunk."
+    }
+  ]
+}
