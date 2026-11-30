@@ -1,0 +1,29 @@
+/* Shared Oxford study and practice cards. */
+:root{--ox-rose:#8a4054;--ox-border:#dcc5cd;--ox-shadow:0 10px 28px rgba(99,60,71,.13)}
+.week-cards{gap:12px}.week-cards>.week-card,.week-cards>button{display:block;min-height:72px;padding:12px 6px;background:#f3e5e8;border:2px solid #b87789;border-radius:10px;box-shadow:0 3px 0 #d7bcc4;color:#73364a;font:700 18px/1.4 var(--sans);text-align:center;cursor:pointer;transition:background .15s,box-shadow .15s}
+.week-cards>.week-card::after,.week-cards>button::after{content:"點選週次";display:block;margin-top:5px;font:12px/1.5 var(--sans)}
+.week-cards>.week-card:hover,.week-cards>button:hover{background:#ead0d7;box-shadow:0 4px 0 #c9a7b3}
+.week-cards>[aria-pressed=true],.week-cards>[aria-expanded=true]{background:var(--ox-rose);border-color:var(--ox-rose);color:white;box-shadow:0 3px 0 #653043}
+.week-cards>[aria-pressed=true]::after,.week-cards>[aria-expanded=true]::after{content:"✓ 已選擇"}
+.activity-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.activity-cards .button{display:flex;align-items:center;justify-content:center;min-height:72px;padding:15px 12px;text-align:center;white-space:normal;line-height:1.5;font-size:16px;font-weight:650;background:linear-gradient(135deg,#fffefa,#f4e5ea);border:1px solid #c7a5b1;border-radius:12px;box-shadow:0 5px 13px rgba(99,60,71,.12);color:#754657}
+.activity-cards .button:hover{background:#ead0d7;border-color:var(--ox-rose)}
+.oxford-game .settings,.card,.quiz{border:1px solid var(--ox-border);border-top:4px solid #9a6671;border-radius:16px;box-shadow:var(--ox-shadow);background:#fffefb;padding:26px}
+.oxford-game .settings{gap:18px;background:linear-gradient(135deg,#fffefa,#f4e5ea);margin:28px 0 24px}
+.practice-heading{flex-basis:100%}.practice-heading span{font-size:12px;color:var(--ox-rose);font-weight:650;letter-spacing:1px}.practice-heading h2{margin:8px 0 2px;color:#65454d;font-size:24px}
+.oxford-game .settings label{flex:1 1 150px;min-width:0;display:flex;flex-direction:column;align-items:stretch;font-size:14px;font-weight:600;color:#65534e;gap:8px}
+.oxford-game .settings select{width:100%;min-width:0;border:1px solid #c7afb7;border-radius:8px;background:#fffefb;min-height:46px;font-size:14px;padding:10px}
+.oxford-game #start,.oxford-game #check,.oxford-game #retry,.oxford-verbs #check,.oxford-verbs #again{min-height:46px;border:1px solid var(--ox-rose);border-radius:9px;padding:11px 20px;background:var(--ox-rose);box-shadow:0 4px 9px rgba(99,60,71,.15);color:white;font-size:16px;font-weight:650}
+.oxford-game #start{flex:1 1 100%;min-height:52px;font-size:18px}
+.oxford-game #start:hover,.oxford-game #check:hover,.oxford-game #retry:hover{background:#713246}
+.oxford-game #listen,.oxford-verbs #listen{min-height:48px;padding:12px 20px;border:2px solid #ac7888;background:#f3e5e8;border-radius:10px;box-shadow:0 3px 8px rgba(99,60,71,.1);color:#754657;font-size:18px;font-weight:600}
+.card h2,.quiz h2{color:#65454d;margin:12px 0 18px}#progress{display:inline-block;margin-top:0;padding:6px 12px;border-radius:20px;background:#f3e5e8;color:#7e4658;font-size:13px;font-weight:600}
+#hint{font-size:16px;line-height:1.7;color:#66524a}
+.options{gap:12px}.options button{border:2px solid #c7afb7;border-radius:12px;background:#fff9f4;box-shadow:0 4px 0 #e2d3cf;min-height:88px;font-size:18px;font-weight:600;color:#65454d;padding:15px 8px}
+.options button:hover:not(:disabled){background:#f3e5e8;border-color:var(--ox-rose)}.options button.correct{border-color:#315e50;background:#eaf1eb;color:#315e50;box-shadow:0 3px 0 #a4bbaa}.options button.wrong{border-color:#9a6671;background:#fae9ea;color:#8a4054}
+.vowel-word{padding:18px 12px;border:1px solid #e1d2cc;border-radius:12px;background:#faf4f0;gap:4px}.vowel-word input{width:32px;height:44px;border:1px solid #c6a5b0;border-bottom:3px solid #9a6671;border-radius:6px;background:#fffefb;box-shadow:0 2px 4px rgba(99,60,71,.06)}
+.vowel-word input[aria-invalid=true]{border-color:#aa445c;background:#fcebec}#feedback{padding:12px 14px;border-radius:9px;background:#f8f2ef;font-size:16px;line-height:1.8}#feedback:empty{padding:0;min-height:12px;background:none}
+#next{width:100%;max-width:320px;min-height:54px;border:2px solid var(--ox-rose);border-radius:10px;background:var(--ox-rose);color:#fff;font-size:20px;font-weight:700;box-shadow:0 4px 10px rgba(99,60,71,.15);margin-top:20px}
+.study-panel{border:1px solid var(--ox-border);border-radius:12px;background:#fffefb;box-shadow:0 4px 14px rgba(99,60,71,.07);padding:0 14px}.study-panel>summary{font-weight:650;color:#754657;padding:17px 0}.day-panel>summary{padding:13px 10px;border-radius:8px;background:#f8f0ed;color:#754657;font-weight:600}.day-games .button,.topics .button{border:1px solid #c7afb7;border-radius:8px;background:#f5edef;color:#754657;min-height:40px;padding:9px 13px;font-weight:600}.day-games .button:hover,.topics .button:hover{background:#ead0d7}
+@media(max-width:600px){.activity-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.activity-cards .button{padding:12px 8px;font-size:14px;min-height:70px}.card,.quiz,.oxford-game .settings{padding:18px}.practice-heading h2{font-size:22px}.options{gap:7px}.options button{padding:12px 5px;font-size:15px;min-height:78px}.oxford-game .settings label{flex-basis:100%}.vowel-word{padding:14px 8px}.study-panel{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){.week-cards>.week-card,.week-cards>button{transition:none}}
