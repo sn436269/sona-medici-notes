@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2026-12-02",
+  "preparedThrough": "2026-12-07",
   "days": [
     {
       "id": 28,
@@ -631,6 +631,321 @@
           "hint": ""
         }
       ]
+    },
+    {
+      "id": 38,
+      "topic": "旅遊交通",
+      "title": "先寄放行李",
+      "it": "Dove posso lasciare la valigia?",
+      "en": "Where can I leave my suitcase?",
+      "zh": "我可以把行李箱放在哪裡？",
+      "pronunciation": "/ˈdo.ve ˈpɔs.so laʃˈʃa.re la vaˈli.dʒa/",
+      "words": [
+        {
+          "it": "Dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "放在句首詢問地點。",
+          "hint": ""
+        },
+        {
+          "it": "posso",
+          "en": "can I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞・現在式",
+          "note": "potere 的第一人稱單數，後接不定式。",
+          "hint": ""
+        },
+        {
+          "it": "lasciare",
+          "en": "to leave",
+          "zh": "留下、寄放",
+          "ipa": "/laʃˈʃa.re/",
+          "kk": "/tə liv/",
+          "pos": "動詞・不定式",
+          "note": "此處是把物品暫時放在某處，不是離開的意思。",
+          "hint": ""
+        },
+        {
+          "it": "la",
+          "en": "the",
+          "zh": "陰性定冠詞",
+          "ipa": "/la/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "valigia 是陰性單數，搭配 la。",
+          "hint": ""
+        },
+        {
+          "it": "valigia",
+          "en": "suitcase",
+          "zh": "行李箱",
+          "ipa": "/vaˈli.dʒa/",
+          "kk": "/ˈsutˌkes/",
+          "pos": "陰性名詞",
+          "note": "la valigia 是一個行李箱，複數為 le valigie。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-03",
+      "kk": "/wɛr kæn aɪ liv maɪ ˈsutˌkes/"
+    },
+    {
+      "id": 39,
+      "topic": "藝術觀光",
+      "title": "確認票券包含展覽",
+      "it": "Il biglietto include la mostra?",
+      "en": "Does the ticket include the exhibition?",
+      "zh": "這張票包含展覽嗎？",
+      "pronunciation": "/il biʎˈʎet.to inˈklu.de la ˈmɔ.stra/",
+      "words": [
+        {
+          "it": "Il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陽性單數 biglietto。",
+          "hint": ""
+        },
+        {
+          "it": "biglietto",
+          "en": "ticket",
+          "zh": "票券",
+          "ipa": "/biʎˈʎet.to/",
+          "kk": "/ˈtɪkɪt/",
+          "pos": "陽性名詞",
+          "note": "這裡指手上的門票。",
+          "hint": ""
+        },
+        {
+          "it": "include",
+          "en": "includes",
+          "zh": "包含",
+          "ipa": "/inˈklu.de/",
+          "kk": "/ɪnˈkludz/",
+          "pos": "動詞・現在式",
+          "note": "includere 的第三人稱單數，主詞是 il biglietto。",
+          "hint": ""
+        },
+        {
+          "it": "la",
+          "en": "the",
+          "zh": "陰性定冠詞",
+          "ipa": "/la/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陰性單數 mostra。",
+          "hint": ""
+        },
+        {
+          "it": "mostra",
+          "en": "exhibition",
+          "zh": "展覽",
+          "ipa": "/ˈmɔ.stra/",
+          "kk": "/ˌɛksəˈbɪʃən/",
+          "pos": "陰性名詞",
+          "note": "la mostra 可指特展；詢問是否包含在票價中。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-04",
+      "kk": "/dʌz ðə ˈtɪkɪt ɪnˈklud ðɪ ˌɛksəˈbɪʃən/"
+    },
+    {
+      "id": 40,
+      "topic": "藝術觀光",
+      "title": "詢問是否需要預約",
+      "it": "È possibile entrare senza prenotazione?",
+      "en": "Is it possible to enter without a reservation?",
+      "zh": "沒有預約可以入場嗎？",
+      "pronunciation": "/ɛ posˈsi.bi.le enˈtra.re ˈsɛn.tsa pre.no.tatˈtsjo.ne/",
+      "words": [
+        {
+          "it": "È",
+          "en": "is",
+          "zh": "是",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞・現在式",
+          "note": "essere 的第三人稱單數，重音符號不可省略。",
+          "hint": ""
+        },
+        {
+          "it": "possibile",
+          "en": "possible",
+          "zh": "可能的、可行的",
+          "ipa": "/posˈsi.bi.le/",
+          "kk": "/ˈpɑsəbəl/",
+          "pos": "形容詞",
+          "note": "È possibile 加不定式，可詢問某事是否可行。",
+          "hint": ""
+        },
+        {
+          "it": "entrare",
+          "en": "to enter",
+          "zh": "進入、入場",
+          "ipa": "/enˈtra.re/",
+          "kk": "/tə ˈɛntɚ/",
+          "pos": "動詞・不定式",
+          "note": "在此詢問能否進入展場或景點。",
+          "hint": ""
+        },
+        {
+          "it": "senza",
+          "en": "without",
+          "zh": "沒有",
+          "ipa": "/ˈsɛn.tsa/",
+          "kk": "/wɪˈðaʊt/",
+          "pos": "介系詞",
+          "note": "後面直接接名詞。",
+          "hint": ""
+        },
+        {
+          "it": "prenotazione",
+          "en": "reservation",
+          "zh": "預約",
+          "ipa": "/pre.no.tatˈtsjo.ne/",
+          "kk": "/ˌrɛzɚˈveʃən/",
+          "pos": "陰性名詞",
+          "note": "senza prenotazione 表示沒有事先預約。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-05",
+      "kk": "/ɪz ɪt ˈpɑsəbəl tə ˈɛntɚ wɪˈðaʊt ə ˌrɛzɚˈveʃən/"
+    },
+    {
+      "id": 41,
+      "topic": "旅遊交通",
+      "title": "找到買票的地方",
+      "it": "Scusi, dove si compra il biglietto?",
+      "en": "Excuse me, where can I buy the ticket?",
+      "zh": "不好意思，請問在哪裡買票？",
+      "pronunciation": "/ˈsku.zi ˈdo.ve si ˈkom.pra il biʎˈʎet.to/",
+      "words": [
+        {
+          "it": "Scusi",
+          "en": "excuse me",
+          "zh": "不好意思、請問",
+          "ipa": "/ˈsku.zi/",
+          "kk": "/ɪkˈskjuz mi/",
+          "pos": "禮貌用語",
+          "note": "對不熟識的人，用正式稱呼 Lei 的 scusi 開口。",
+          "hint": ""
+        },
+        {
+          "it": "dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "詢問購票地點。",
+          "hint": ""
+        },
+        {
+          "it": "si compra",
+          "en": "one buys",
+          "zh": "可以買、一般人買",
+          "ipa": "/si ˈkom.pra/",
+          "kk": "/wʌn baɪz/",
+          "pos": "動詞詞組",
+          "note": "這裡用 si 的一般人稱用法，詢問一般要到哪裡買票。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陽性單數 biglietto。",
+          "hint": ""
+        },
+        {
+          "it": "biglietto",
+          "en": "ticket",
+          "zh": "票",
+          "ipa": "/biʎˈʎet.to/",
+          "kk": "/ˈtɪkɪt/",
+          "pos": "陽性名詞",
+          "note": "依現場情境，可指車票或門票。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-06",
+      "kk": "/ɪkˈskjuz mi wɛr kæn aɪ baɪ ðə ˈtɪkɪt/"
+    },
+    {
+      "id": 42,
+      "topic": "住宿日常",
+      "title": "預訂兩張床的房間",
+      "it": "Vorrei una camera con due letti.",
+      "en": "I would like a room with two beds.",
+      "zh": "我想要一間有兩張床的房間。",
+      "pronunciation": "/vorˈrɛi ˈu.na ˈka.me.ra kon ˈdu.e ˈlɛt.ti/",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "用於禮貌地表達住宿需求。",
+          "hint": ""
+        },
+        {
+          "it": "una camera",
+          "en": "a room",
+          "zh": "一間房間",
+          "ipa": "/ˈu.na ˈka.me.ra/",
+          "kk": "/ə rum/",
+          "pos": "名詞詞組",
+          "note": "camera 是陰性名詞，搭配 una。",
+          "hint": ""
+        },
+        {
+          "it": "con",
+          "en": "with",
+          "zh": "有、附有",
+          "ipa": "/kon/",
+          "kk": "/wɪð/",
+          "pos": "介系詞",
+          "note": "在房間描述中，表示房間配有什麼。",
+          "hint": ""
+        },
+        {
+          "it": "due",
+          "en": "two",
+          "zh": "二、兩個",
+          "ipa": "/ˈdu.e/",
+          "kk": "/tu/",
+          "pos": "數詞",
+          "note": "due 的詞形不隨名詞性別改變。",
+          "hint": ""
+        },
+        {
+          "it": "letti",
+          "en": "beds",
+          "zh": "床（複數）",
+          "ipa": "/ˈlɛt.ti/",
+          "kk": "/bɛdz/",
+          "pos": "陽性複數名詞",
+          "note": "letto 的複數是 letti；due letti 表示兩張床。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-07",
+      "kk": "/aɪ wʊd laɪk ə rum wɪð tu bɛdz/"
     }
   ]
 }

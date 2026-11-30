@@ -21,6 +21,7 @@ const texts=new Map();
 const content=process.argv.includes('--published-only')?daily.days:context.window.LESSONS;
 for(const d of content)for(const w of d.words)texts.set(norm(w.it),w.it);
 for(const d of daily.days)texts.set(norm(d.it),d.it);
+if(process.argv.includes("--include-prepared")){const prepared=JSON.parse(await fs.readFile(path.join(root,"scripts/prepared-week.json"),"utf8"));for(const d of prepared.days){for(const w of d.words)texts.set(norm(w.it),w.it);texts.set(norm(d.it),d.it);}}
 let signedUrl=null,urlAt=0,urlPromise=null;
 async function serviceUrl(){
  if(signedUrl&&Date.now()-urlAt<10*60*1000)return signedUrl;

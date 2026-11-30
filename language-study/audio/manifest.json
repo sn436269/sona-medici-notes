@@ -1602,7 +1602,157 @@
       "generatedAt": "2026-11-25T00:41:31.427Z",
       "seconds": 2.4625,
       "sha256": "ba0b566a1344913e489e8946d06fd7f788f3373a6e96904624d1fe2bf1912416"
+    },
+    "include": {
+      "provider": "Lara Translate",
+      "it": "audio/it-4d6841ad0d667c432e64.m4a",
+      "text": "include",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:17.391Z",
+      "seconds": 1.82,
+      "sha256": "2cb1b007ab5458b0ad39a228c379895ce58ce81410fc31b94928ccddb2915521"
+    },
+    "lasciare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-88ae64cc077f7460ea83.m4a",
+      "text": "lasciare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:17.394Z",
+      "seconds": 1.82,
+      "sha256": "1926ae0dc4afea194fe9daafa0b3f438193fb90bdb21f4919fea81b71652c403"
+    },
+    "valigia": {
+      "provider": "Lara Translate",
+      "it": "audio/it-433e87bb52a6434e7dcd.m4a",
+      "text": "valigia",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:17.394Z",
+      "seconds": 1.82,
+      "sha256": "e80d7ff59fa995ac7cc285caedb9b4d8c13729de3e1ae47565ba78dc603f4a54"
+    },
+    "mostra": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9435fdf9fac6bbe136e1.m4a",
+      "text": "mostra",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:20.155Z",
+      "seconds": 1.82,
+      "sha256": "cca92402aa51e5ab87d73b60849c95f5f26afe23bc3bcebae54885a95dce8f6d"
+    },
+    "entrare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-4c249bc9ad2cc95d338b.m4a",
+      "text": "entrare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:20.155Z",
+      "seconds": 1.82,
+      "sha256": "92b4ae32ff0996375dbfa6ea01103c1cc602fdabcd5d3bab7741bdb05b29f8db"
+    },
+    "possibile": {
+      "provider": "Lara Translate",
+      "it": "audio/it-830541dd371877f6de1f.m4a",
+      "text": "possibile",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:20.155Z",
+      "seconds": 1.82,
+      "sha256": "19d107c81517073f10d4b030cb210a815162f623f9643ee26648d6faf7b6041e"
+    },
+    "si compra": {
+      "provider": "Lara Translate",
+      "it": "audio/it-f186d65c4a0248ed7bb9.m4a",
+      "text": "si compra",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:22.248Z",
+      "seconds": 1.82,
+      "sha256": "e55afddabdeb425196e735363afcd84be0a828768733cc9f349eb6c50c7e94c1"
+    },
+    "scusi": {
+      "provider": "Lara Translate",
+      "it": "audio/it-00ddec78174f9c3f7000.m4a",
+      "text": "Scusi",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:22.248Z",
+      "seconds": 1.82,
+      "sha256": "74508162a786b12cc55d07c89e0f0b4359597d1e408fea21524a838787b11c4e"
+    },
+    "una camera": {
+      "provider": "Lara Translate",
+      "it": "audio/it-35c462809d42b3666e15.m4a",
+      "text": "una camera",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:22.248Z",
+      "seconds": 1.82,
+      "sha256": "deabd14c01c2c971de737b71bd0dfdbd1268d88a0102d2757cec955ba78d21ac"
+    },
+    "dove posso lasciare la valigia?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-fdbc124885feb9d9be67.m4a",
+      "text": "Dove posso lasciare la valigia?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:25.136Z",
+      "seconds": 1.9625,
+      "sha256": "6b9c2e03862049578da3caaa7f74a7a3f93890a38b751b4c450089791cffc4e2"
+    },
+    "letti": {
+      "provider": "Lara Translate",
+      "it": "audio/it-395049ba403008d51f14.m4a",
+      "text": "letti",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:25.136Z",
+      "seconds": 1.82,
+      "sha256": "ce1452cfcf7ab92ff5072f48917c4d539d0225c5300b2158061c508bc624ca98"
+    },
+    "il biglietto include la mostra?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-77ba9f81a296e1691b10.m4a",
+      "text": "Il biglietto include la mostra?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:25.137Z",
+      "seconds": 1.975,
+      "sha256": "1eab779b0d5ccba2eea6eaabf59b2415c975117631e11cdb1c1851fd033edad4"
+    },
+    "scusi, dove si compra il biglietto?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1f5e5febddbb8791b871.m4a",
+      "text": "Scusi, dove si compra il biglietto?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:27.391Z",
+      "seconds": 2.6,
+      "sha256": "998175162ad22888905957bf8f352a1139359b2a1b1bd280f73715f8d25dc164"
+    },
+    "e possibile entrare senza prenotazione?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-01ff9fe497043d6bb394.m4a",
+      "text": "È possibile entrare senza prenotazione?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:27.391Z",
+      "seconds": 2.5125,
+      "sha256": "73f93bcd3ee49bcaff77fc791b6171b08ca738cc9b9ae374592bcb90f3a5106d"
+    },
+    "vorrei una camera con due letti.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-60375774a266c6eace5a.m4a",
+      "text": "Vorrei una camera con due letti.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-11-30T00:09:27.391Z",
+      "seconds": 2.1375,
+      "sha256": "14821804d0987ee4039615b8faa08dc049585a2e975a5e403e6ca9a3fc6f29bb"
     }
   },
-  "updatedAt": "2026-11-25T00:41:31.428Z"
+  "updatedAt": "2026-11-30T00:09:27.391Z"
 }
