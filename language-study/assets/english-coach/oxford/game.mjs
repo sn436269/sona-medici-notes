@@ -2,6 +2,8 @@ import {shuffle, spelling, audioKey, vowels, optionsFor} from './game-core.mjs';
 const $ = id => document.getElementById(id);
 let words=[], manifest, queue=[], index=0, correct=0, answered=false, firstTry=true, round=0;
 const player=$('player');
+const requestedMode=new URLSearchParams(location.search).get('mode');
+if(['listen','vowels'].includes(requestedMode)) $('mode').value=requestedMode;
 function entry(word){const e=manifest.entries[audioKey(word.en)];return e?.provider==='Lara Translate'&&e.language==='en-GB'&&e.profile==='lara-gb-v1'&&/^audio\/en-gb-lara-[a-f0-9]{20}\.m4a$/.test(e.file)?e:null;}
 function stop(){player.pause();player.currentTime=0;$('listen').textContent='▷ 再聽一次';}
 async function play(){const token=round;stop();const e=entry(queue[index]);if(!e){$('error').textContent='這個單字的英式音檔暫時無法讀取。';return;}$('error').textContent='';player.src='../../../'+e.file;try{await player.play();if(token===round)$('listen').textContent='Ⅱ 停止播放';}catch{if(token===round)$('error').textContent='請按播放英文再試一次。';}}

@@ -37,10 +37,39 @@ player.addEventListener('error', () => { idle(); status.textContent = '音檔暫
 document.querySelector('#search').addEventListener('input', event => {
   const query = event.target.value.trim().toLowerCase();
   let count = 0;
-  document.querySelectorAll('#spelling section .word').forEach(row => {
+  document.querySelectorAll('#spelling details .word').forEach(row => {
     row.hidden = ![row.querySelector('strong').textContent,row.querySelector('.translation').textContent].join(' ').toLowerCase().includes(query);
     if (!row.hidden) count++;
   });
-  document.querySelectorAll('#spelling section').forEach(section => { section.hidden = ![...section.querySelectorAll('.word')].some(row => !row.hidden); });
+  document.querySelectorAll('#spelling details').forEach(section => { section.hidden = ![...section.querySelectorAll('.word')].some(row => !row.hidden); section.open = Boolean(query) && !section.hidden; });
   document.querySelector('#results').textContent = count + ' 項';
 });
+
+const panels = [...document.querySelectorAll('.study-panel')];
+function syncWeekCards() {
+  document.querySelectorAll('.week-card').forEach(card => card.setAttribute('aria-expanded', String(Boolean(document.querySelector(card.getAttribute('href'))?.open))));
+}
+function openPanel(panel) {
+  for (const other of panels) other.open = other === panel;
+  syncWeekCards();
+}
+for (const panel of panels) panel.addEventListener('toggle', () => {
+  if (panel.open && !document.querySelector('#search').value.trim()) for (const other of panels) if (other !== panel) other.open = false;
+  syncWeekCards();
+});
+for (const link of document.querySelectorAll('a[href^="#"]')) link.addEventListener('click', event => {
+  const panel = document.querySelector(link.getAttribute('href'));
+  if (!panel?.classList.contains('study-panel')) return;
+  event.preventDefault();
+  const wasOpen = panel.open;
+  const search = document.querySelector('#search');
+  if (search.value) { search.value = ''; search.dispatchEvent(new Event('input')); }
+  if (wasOpen) { panel.open = false; syncWeekCards(); return; }
+  openPanel(panel);
+  history.replaceState(null, '', link.getAttribute('href'));
+  panel.scrollIntoView({block:'start'});
+});
+if (/^#(?:week-\d+|reading)$/.test(location.hash)) {
+  const initial = document.querySelector(location.hash);
+  if (initial) openPanel(initial);
+}
