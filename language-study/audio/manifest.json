@@ -1752,7 +1752,97 @@
       "generatedAt": "2026-11-30T00:09:27.391Z",
       "seconds": 2.1375,
       "sha256": "14821804d0987ee4039615b8faa08dc049585a2e975a5e403e6ca9a3fc6f29bb"
+    },
+    "nel": {
+      "provider": "Lara Translate",
+      "it": "audio/it-6fe9e80e96abbe2a9af8.m4a",
+      "text": "nel",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:35.220Z",
+      "seconds": 0.775,
+      "sha256": "24be9dc13e9fbdbb7b4991a7fde2453202b6de1295314fc0e5961929659a0d9e"
+    },
+    "inclusa": {
+      "provider": "Lara Translate",
+      "it": "audio/it-832daf495b10d3edc7f1.m4a",
+      "text": "inclusa",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:35.221Z",
+      "seconds": 1.82,
+      "sha256": "8c72245d81ddcfd3c28d00205b7a20e59719d43cf5a17eb009a224f8e072e3cb"
+    },
+    "la colazione": {
+      "provider": "Lara Translate",
+      "it": "audio/it-d518303159f13f141dfd.m4a",
+      "text": "La colazione",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:35.224Z",
+      "seconds": 1.82,
+      "sha256": "9947314edb12d3c3a763cae8079378c9ee664edf83573e5df24355a7abb4d9f5"
+    },
+    "devo": {
+      "provider": "Lara Translate",
+      "it": "audio/it-99a0c2f70fc3dee76c2d.m4a",
+      "text": "devo",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:36.990Z",
+      "seconds": 0.75,
+      "sha256": "04630046b6c62072c5d773719b18418f57ededeefd86755e6a3056587fa0f96c"
+    },
+    "altro": {
+      "provider": "Lara Translate",
+      "it": "audio/it-cf35e100ea55f76130de.m4a",
+      "text": "altro",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:37.198Z",
+      "seconds": 1.82,
+      "sha256": "b9a0cef33fa483058b960b85f244c3688bd1731cc56453402245264f125574da"
+    },
+    "asciugamano": {
+      "provider": "Lara Translate",
+      "it": "audio/it-496814a212bf4312a6e6.m4a",
+      "text": "asciugamano",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:37.316Z",
+      "seconds": 1.82,
+      "sha256": "eab3bd176da4a6ef81de856e98f01a612ad6c918bc6bff4e41686eaa96eed5cf"
+    },
+    "posso avere un altro asciugamano?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-4f3916a4c39b1565fd81.m4a",
+      "text": "Posso avere un altro asciugamano?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:39.284Z",
+      "seconds": 1.9625,
+      "sha256": "491f69c171d1615771050ada0879ee0aac0509053057cf9be5be0afc2a06ea62"
+    },
+    "la colazione e inclusa nel prezzo.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-ea02cd9b0d17851ee812.m4a",
+      "text": "La colazione è inclusa nel prezzo.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:39.397Z",
+      "seconds": 2.375,
+      "sha256": "437c7fd2a36cfa9a45296ac39aa4c7b2941975e670d29a6abccdd9fcd5be04d6"
+    },
+    "a che ora devo lasciare la camera?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-e2d5b1b85fac1c84f05f.m4a",
+      "text": "A che ora devo lasciare la camera?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-03T15:48:40.911Z",
+      "seconds": 1.9875,
+      "sha256": "295e183e8e4047170bb9492f564f1c0e525113b92a83ab2840f936c93cce725e"
     }
   },
-  "updatedAt": "2026-11-30T00:09:27.391Z"
+  "updatedAt": "2026-12-03T15:48:40.911Z"
 }
