@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-02T18:46:55.091Z",
+  "updatedAt": "2026-12-03T22:30:01.179Z",
   "days": [
+    {
+      "id": 39,
+      "topic": "藝術觀光",
+      "title": "確認票券包含展覽",
+      "it": "Il biglietto include la mostra?",
+      "en": "Does the ticket include the exhibition?",
+      "zh": "這張票包含展覽嗎？",
+      "pronunciation": "/il biʎˈʎet.to inˈklu.de la ˈmɔ.stra/",
+      "words": [
+        {
+          "it": "Il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陽性單數 biglietto。",
+          "hint": ""
+        },
+        {
+          "it": "biglietto",
+          "en": "ticket",
+          "zh": "票券",
+          "ipa": "/biʎˈʎet.to/",
+          "kk": "/ˈtɪkɪt/",
+          "pos": "陽性名詞",
+          "note": "這裡指手上的門票。",
+          "hint": ""
+        },
+        {
+          "it": "include",
+          "en": "includes",
+          "zh": "包含",
+          "ipa": "/inˈklu.de/",
+          "kk": "/ɪnˈkludz/",
+          "pos": "動詞・現在式",
+          "note": "includere 的第三人稱單數，主詞是 il biglietto。",
+          "hint": ""
+        },
+        {
+          "it": "la",
+          "en": "the",
+          "zh": "陰性定冠詞",
+          "ipa": "/la/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陰性單數 mostra。",
+          "hint": ""
+        },
+        {
+          "it": "mostra",
+          "en": "exhibition",
+          "zh": "展覽",
+          "ipa": "/ˈmɔ.stra/",
+          "kk": "/ˌɛksəˈbɪʃən/",
+          "pos": "陰性名詞",
+          "note": "la mostra 可指特展；詢問是否包含在票價中。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-04",
+      "kk": "/dʌz ðə ˈtɪkɪt ɪnˈklud ðɪ ˌɛksəˈbɪʃən/"
+    },
     {
       "id": 38,
       "topic": "旅遊交通",
