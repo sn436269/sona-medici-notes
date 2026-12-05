@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-03T22:30:01.179Z",
+  "updatedAt": "2026-12-05T00:39:53.442Z",
   "days": [
+    {
+      "id": 40,
+      "topic": "藝術觀光",
+      "title": "詢問是否需要預約",
+      "it": "È possibile entrare senza prenotazione?",
+      "en": "Is it possible to enter without a reservation?",
+      "zh": "沒有預約可以入場嗎？",
+      "pronunciation": "/ɛ posˈsi.bi.le enˈtra.re ˈsɛn.tsa pre.no.tatˈtsjo.ne/",
+      "words": [
+        {
+          "it": "È",
+          "en": "is",
+          "zh": "是",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞・現在式",
+          "note": "essere 的第三人稱單數，重音符號不可省略。",
+          "hint": ""
+        },
+        {
+          "it": "possibile",
+          "en": "possible",
+          "zh": "可能的、可行的",
+          "ipa": "/posˈsi.bi.le/",
+          "kk": "/ˈpɑsəbəl/",
+          "pos": "形容詞",
+          "note": "È possibile 加不定式，可詢問某事是否可行。",
+          "hint": ""
+        },
+        {
+          "it": "entrare",
+          "en": "to enter",
+          "zh": "進入、入場",
+          "ipa": "/enˈtra.re/",
+          "kk": "/tə ˈɛntɚ/",
+          "pos": "動詞・不定式",
+          "note": "在此詢問能否進入展場或景點。",
+          "hint": ""
+        },
+        {
+          "it": "senza",
+          "en": "without",
+          "zh": "沒有",
+          "ipa": "/ˈsɛn.tsa/",
+          "kk": "/wɪˈðaʊt/",
+          "pos": "介系詞",
+          "note": "後面直接接名詞。",
+          "hint": ""
+        },
+        {
+          "it": "prenotazione",
+          "en": "reservation",
+          "zh": "預約",
+          "ipa": "/pre.no.tatˈtsjo.ne/",
+          "kk": "/ˌrɛzɚˈveʃən/",
+          "pos": "陰性名詞",
+          "note": "senza prenotazione 表示沒有事先預約。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-05",
+      "kk": "/ɪz ɪt ˈpɑsəbəl tə ˈɛntɚ wɪˈðaʊt ə ˌrɛzɚˈveʃən/"
+    },
     {
       "id": 39,
       "topic": "藝術觀光",

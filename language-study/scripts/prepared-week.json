@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2026-12-10",
+  "preparedThrough": "2026-12-12",
   "days": [
     {
       "id": 28,
@@ -1135,6 +1135,132 @@
       ],
       "date": "2026-12-10",
       "kk": "/wɑt taɪm mʌst aɪ liv ðə rum/"
+    },
+    {
+      "id": 46,
+      "topic": "餐廳日常",
+      "title": "預訂明天的餐桌",
+      "it": "Posso prenotare un tavolo per domani?",
+      "en": "May I book a table for tomorrow?",
+      "zh": "我可以預訂明天的餐桌嗎？",
+      "pronunciation": "/ˈpɔs.so pre.noˈta.re un ˈta.vo.lo per doˈma.ni/",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・第一人稱單數",
+          "note": "句首用 Posso 加不定詞，禮貌地提出請求。",
+          "hint": ""
+        },
+        {
+          "it": "prenotare",
+          "en": "book",
+          "zh": "預訂",
+          "ipa": "/pre.noˈta.re/",
+          "kk": "/bʊk/",
+          "pos": "動詞・不定詞",
+          "note": "可用於預訂餐桌、房間或門票；這裡 book 是動詞，不是書本。",
+          "hint": ""
+        },
+        {
+          "it": "un tavolo",
+          "en": "a table",
+          "zh": "一張餐桌",
+          "ipa": "/un ˈta.vo.lo/",
+          "kk": "/ə ˈtebəl/",
+          "pos": "陽性名詞詞組",
+          "note": "在餐廳預約情境中，un tavolo 指一桌座位。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為、預定於",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per domani 指安排在明天。",
+          "hint": ""
+        },
+        {
+          "it": "domani",
+          "en": "tomorrow",
+          "zh": "明天",
+          "ipa": "/doˈma.ni/",
+          "kk": "/təˈmɑro/",
+          "pos": "時間副詞",
+          "note": "可用於說明預約或行程的日期。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-11",
+      "kk": "/me aɪ bʊk ə ˈtebəl fɔr təˈmɑro/"
+    },
+    {
+      "id": 47,
+      "topic": "藝術觀光",
+      "title": "看懂每週休館的說法",
+      "it": "Il museo è chiuso il lunedì.",
+      "en": "The museum is closed on Mondays.",
+      "zh": "博物館每逢週一休館。",
+      "pronunciation": "/il muˈzɛ.o ɛ ˈkju.zo il lu.neˈdi/",
+      "words": [
+        {
+          "it": "Il museo",
+          "en": "the museum",
+          "zh": "博物館",
+          "ipa": "/il muˈzɛ.o/",
+          "kk": "/ðə mjuˈziəm/",
+          "pos": "陽性名詞詞組",
+          "note": "museo 是陽性單數名詞，搭配 il。",
+          "hint": ""
+        },
+        {
+          "it": "è",
+          "en": "is",
+          "zh": "是、處於",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞・第三人稱單數",
+          "note": "è chiuso 用來描述關閉的狀態。",
+          "hint": ""
+        },
+        {
+          "it": "chiuso",
+          "en": "closed",
+          "zh": "關閉的、休館的",
+          "ipa": "/ˈkju.zo/",
+          "kk": "/klozd/",
+          "pos": "形容詞・陽性單數",
+          "note": "chiuso 與陽性單數 museo 呼應；句子是練習休館說法的例句。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "星期前加 il，表示每週該日固定發生的事。",
+          "hint": ""
+        },
+        {
+          "it": "lunedì",
+          "en": "Monday",
+          "zh": "星期一",
+          "ipa": "/lu.neˈdi/",
+          "kk": "/ˈmʌnde/",
+          "pos": "星期名詞",
+          "note": "單獨 lunedì 可指某個星期一；il lunedì 表示每週一。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-12",
+      "kk": "/ðə mjuˈziəm ɪz klozd ɑn ˈmʌndez/"
     }
   ]
 }

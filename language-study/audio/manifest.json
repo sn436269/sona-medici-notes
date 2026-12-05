@@ -1842,7 +1842,77 @@
       "generatedAt": "2026-12-03T15:48:40.911Z",
       "seconds": 1.9875,
       "sha256": "295e183e8e4047170bb9492f564f1c0e525113b92a83ab2840f936c93cce725e"
+    },
+    "un tavolo": {
+      "provider": "Lara Translate",
+      "it": "audio/it-628f8914f625a0298abb.m4a",
+      "text": "un tavolo",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:00.182Z",
+      "seconds": 1.82,
+      "sha256": "1c4ab05b4ef8d96a9ac6ecbe34bec0149a5b952b3684d849acf7ec33f293a4e7"
+    },
+    "il museo": {
+      "provider": "Lara Translate",
+      "it": "audio/it-71dcc8d7b7e68be2364a.m4a",
+      "text": "Il museo",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:00.185Z",
+      "seconds": 1.82,
+      "sha256": "b66c52ef6fb7e08adbb80be7a08e40440a6c52591aa7a1deac18c373963ed22b"
+    },
+    "prenotare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9ef1083a3451aceedff0.m4a",
+      "text": "prenotare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:00.252Z",
+      "seconds": 1.82,
+      "sha256": "ba89d32615aba535515eabc57d8ce7fbaf9d7eff18e2ba6ad8426ade27709d59"
+    },
+    "lunedi": {
+      "provider": "Lara Translate",
+      "it": "audio/it-d6eb12a0a0d2b6687efa.m4a",
+      "text": "lunedì",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:02.434Z",
+      "seconds": 1.82,
+      "sha256": "a23d589e29b30db3afc6bad0a47c8a096e33d9c8b4acab32f83dda5ebb1ccd91"
+    },
+    "chiuso": {
+      "provider": "Lara Translate",
+      "it": "audio/it-cc934d9cb92fca7b1a58.m4a",
+      "text": "chiuso",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:02.606Z",
+      "seconds": 1.82,
+      "sha256": "454e8743d8712b858c4ce81b784ea81fedaa526daade559b5c7a283def820c98"
+    },
+    "posso prenotare un tavolo per domani?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-8a066c0a2a22a74eea9f.m4a",
+      "text": "Posso prenotare un tavolo per domani?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:02.607Z",
+      "seconds": 2.2875,
+      "sha256": "a9415d358f76fed2c6d28fcfd2b6fa9863657d9fae3332d8627b929574396cc4"
+    },
+    "il museo e chiuso il lunedi.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-32d1e22fcdf31a68a254.m4a",
+      "text": "Il museo è chiuso il lunedì.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-05T00:40:04.582Z",
+      "seconds": 2.05,
+      "sha256": "5e4ec68ed04fd8f693653ba7ea229f4506876f3ca2a7fe32c683883020045380"
     }
   },
-  "updatedAt": "2026-12-03T15:48:40.911Z"
+  "updatedAt": "2026-12-05T00:40:04.583Z"
 }
