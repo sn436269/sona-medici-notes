@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-05T00:39:53.442Z",
+  "updatedAt": "2026-12-06T04:29:43.495Z",
   "days": [
+    {
+      "id": 41,
+      "topic": "旅遊交通",
+      "title": "找到買票的地方",
+      "it": "Scusi, dove si compra il biglietto?",
+      "en": "Excuse me, where can I buy the ticket?",
+      "zh": "不好意思，請問在哪裡買票？",
+      "pronunciation": "/ˈsku.zi ˈdo.ve si ˈkom.pra il biʎˈʎet.to/",
+      "words": [
+        {
+          "it": "Scusi",
+          "en": "excuse me",
+          "zh": "不好意思、請問",
+          "ipa": "/ˈsku.zi/",
+          "kk": "/ɪkˈskjuz mi/",
+          "pos": "禮貌用語",
+          "note": "對不熟識的人，用正式稱呼 Lei 的 scusi 開口。",
+          "hint": ""
+        },
+        {
+          "it": "dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "詢問購票地點。",
+          "hint": ""
+        },
+        {
+          "it": "si compra",
+          "en": "one buys",
+          "zh": "可以買、一般人買",
+          "ipa": "/si ˈkom.pra/",
+          "kk": "/wʌn baɪz/",
+          "pos": "動詞詞組",
+          "note": "這裡用 si 的一般人稱用法，詢問一般要到哪裡買票。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "對應陽性單數 biglietto。",
+          "hint": ""
+        },
+        {
+          "it": "biglietto",
+          "en": "ticket",
+          "zh": "票",
+          "ipa": "/biʎˈʎet.to/",
+          "kk": "/ˈtɪkɪt/",
+          "pos": "陽性名詞",
+          "note": "依現場情境，可指車票或門票。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-06",
+      "kk": "/ɪkˈskjuz mi wɛr kæn aɪ baɪ ðə ˈtɪkɪt/"
+    },
     {
       "id": 40,
       "topic": "藝術觀光",
