@@ -1912,7 +1912,57 @@
       "generatedAt": "2026-12-05T00:40:04.582Z",
       "seconds": 2.05,
       "sha256": "5e4ec68ed04fd8f693653ba7ea229f4506876f3ca2a7fe32c683883020045380"
+    },
+    "c'e": {
+      "provider": "Lara Translate",
+      "it": "audio/it-ec5d415e41e8c7f25d7c.m4a",
+      "text": "C'è",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-07T13:12:05.684Z",
+      "seconds": 0.625,
+      "sha256": "41ef946683356b2cee0a698420dcffd4ea1d5bb884a8e14e760427eec09c6f34"
+    },
+    "telefono": {
+      "provider": "Lara Translate",
+      "it": "audio/it-5c3a3460637ba0c9ef3e.m4a",
+      "text": "telefono",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-07T13:12:05.936Z",
+      "seconds": 1.82,
+      "sha256": "d5044e212053a18ffd97ebb15e891eec080e2072d0ebad928f5b9a957e006942"
+    },
+    "supermercato": {
+      "provider": "Lara Translate",
+      "it": "audio/it-a353867b49397a01b7a1.m4a",
+      "text": "supermercato",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-07T13:12:06.009Z",
+      "seconds": 1.82,
+      "sha256": "d0931f3271a21c920facdd3ec34460afcf60af89bda7c98db5e7b3c952490525"
+    },
+    "c'e un supermercato qui vicino?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-b92c1e95fb586043af5e.m4a",
+      "text": "C'è un supermercato qui vicino?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-07T13:12:07.760Z",
+      "seconds": 1.9875,
+      "sha256": "a475d7745e036085e0beb6f4ddd61d19e7ab23dd7c2c9eb0cfcc283719a6b0a3"
+    },
+    "posso pagare con il telefono?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-7308048c3fbc63589ea6.m4a",
+      "text": "Posso pagare con il telefono?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-07T13:12:08.750Z",
+      "seconds": 1.875,
+      "sha256": "e7eec0fd0010989fd77e425d55ce110ed7b56471c93e90b154d0f078133cba0c"
     }
   },
-  "updatedAt": "2026-12-05T00:40:04.583Z"
+  "updatedAt": "2026-12-07T13:12:08.750Z"
 }

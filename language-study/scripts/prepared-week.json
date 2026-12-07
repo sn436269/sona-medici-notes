@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2026-12-12",
+  "preparedThrough": "2026-12-14",
   "days": [
     {
       "id": 28,
@@ -1261,6 +1261,132 @@
       ],
       "date": "2026-12-12",
       "kk": "/ðə mjuˈziəm ɪz klozd ɑn ˈmʌndez/"
+    },
+    {
+      "id": 48,
+      "topic": "購物生活",
+      "title": "詢問附近的超級市場",
+      "it": "C'è un supermercato qui vicino?",
+      "en": "Is there a supermarket nearby?",
+      "zh": "這附近有超級市場嗎？",
+      "pronunciation": "/tʃɛ un su.per.merˈka.to kwi viˈtʃi.no/",
+      "words": [
+        {
+          "it": "C'è",
+          "en": "is there",
+          "zh": "有……嗎",
+          "ipa": "/tʃɛ/",
+          "kk": "/ɪz ðɛr/",
+          "pos": "存在句・第三人稱單數",
+          "note": "c’è 是 ci è 的省音形式。以疑問語調朗讀，就能詢問某個地方有沒有一樣東西。",
+          "hint": ""
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "supermercato 是陽性單數名詞，前面用 un。",
+          "hint": ""
+        },
+        {
+          "it": "supermercato",
+          "en": "supermarket",
+          "zh": "超級市場",
+          "ipa": "/su.per.merˈka.to/",
+          "kk": "/ˈsupɚˌmɑrkɪt/",
+          "pos": "陽性名詞",
+          "note": "重音在 ca；可用來詢問購買日用品或食物的地方。",
+          "hint": ""
+        },
+        {
+          "it": "qui",
+          "en": "here",
+          "zh": "這裡",
+          "ipa": "/kwi/",
+          "kk": "/hɪr/",
+          "pos": "地方副詞",
+          "note": "qui 指說話者所在的這裡。qui vicino 可連在一起理解為「這附近」。",
+          "hint": ""
+        },
+        {
+          "it": "vicino",
+          "en": "nearby",
+          "zh": "附近、靠近",
+          "ipa": "/viˈtʃi.no/",
+          "kk": "/ˈnɪrˌbaɪ/",
+          "pos": "地方副詞",
+          "note": "這句的 vicino 表示地點接近；完整詢問是 C’è un supermercato qui vicino?。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-13",
+      "kk": "/ɪz ðɛr ə ˈsupɚˌmɑrkɪt ˈnɪrˌbaɪ/"
+    },
+    {
+      "id": 49,
+      "topic": "購物生活",
+      "title": "詢問能否使用手機付款",
+      "it": "Posso pagare con il telefono?",
+      "en": "Can I pay with my phone?",
+      "zh": "我可以用手機付款嗎？",
+      "pronunciation": "/ˈpɔs.so paˈɡa.re kon il teˈlɛ.fo.no/",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "can I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞・現在式第一人稱單數",
+          "note": "posso 是 potere 的第一人稱單數，後接原形動詞；句尾上揚可用來詢問是否允許。",
+          "hint": ""
+        },
+        {
+          "it": "pagare",
+          "en": "pay",
+          "zh": "付款",
+          "ipa": "/paˈɡa.re/",
+          "kk": "/pe/",
+          "pos": "動詞原形",
+          "note": "放在 posso 後面時維持原形：posso pagare。",
+          "hint": ""
+        },
+        {
+          "it": "con",
+          "en": "with",
+          "zh": "使用、用",
+          "ipa": "/kon/",
+          "kk": "/wɪð/",
+          "pos": "介系詞",
+          "note": "con 可以引出使用的工具；con il telefono 是用手機。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "telefono 是陽性單數名詞，前面搭配 il。",
+          "hint": ""
+        },
+        {
+          "it": "telefono",
+          "en": "phone",
+          "zh": "電話、手機",
+          "ipa": "/teˈlɛ.fo.no/",
+          "kk": "/fon/",
+          "pos": "陽性名詞",
+          "note": "這個付款情境中的 il telefono 指手機；義大利文常在語境清楚時使用定冠詞，英文自然說 my phone。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-14",
+      "kk": "/kæn aɪ pe wɪð maɪ fon/"
     }
   ]
 }
