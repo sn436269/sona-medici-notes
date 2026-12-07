@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-06T04:29:43.495Z",
+  "updatedAt": "2026-12-07T04:50:44.273Z",
   "days": [
+    {
+      "id": 42,
+      "topic": "住宿日常",
+      "title": "預訂兩張床的房間",
+      "it": "Vorrei una camera con due letti.",
+      "en": "I would like a room with two beds.",
+      "zh": "我想要一間有兩張床的房間。",
+      "pronunciation": "/vorˈrɛi ˈu.na ˈka.me.ra kon ˈdu.e ˈlɛt.ti/",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "用於禮貌地表達住宿需求。",
+          "hint": ""
+        },
+        {
+          "it": "una camera",
+          "en": "a room",
+          "zh": "一間房間",
+          "ipa": "/ˈu.na ˈka.me.ra/",
+          "kk": "/ə rum/",
+          "pos": "名詞詞組",
+          "note": "camera 是陰性名詞，搭配 una。",
+          "hint": ""
+        },
+        {
+          "it": "con",
+          "en": "with",
+          "zh": "有、附有",
+          "ipa": "/kon/",
+          "kk": "/wɪð/",
+          "pos": "介系詞",
+          "note": "在房間描述中，表示房間配有什麼。",
+          "hint": ""
+        },
+        {
+          "it": "due",
+          "en": "two",
+          "zh": "二、兩個",
+          "ipa": "/ˈdu.e/",
+          "kk": "/tu/",
+          "pos": "數詞",
+          "note": "due 的詞形不隨名詞性別改變。",
+          "hint": ""
+        },
+        {
+          "it": "letti",
+          "en": "beds",
+          "zh": "床（複數）",
+          "ipa": "/ˈlɛt.ti/",
+          "kk": "/bɛdz/",
+          "pos": "陽性複數名詞",
+          "note": "letto 的複數是 letti；due letti 表示兩張床。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-07",
+      "kk": "/aɪ wʊd laɪk ə rum wɪð tu bɛdz/"
+    },
     {
       "id": 41,
       "topic": "旅遊交通",
