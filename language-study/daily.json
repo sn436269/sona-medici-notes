@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-07T04:50:44.273Z",
+  "updatedAt": "2026-12-08T08:47:58.785Z",
   "days": [
+    {
+      "id": 43,
+      "topic": "住宿日常",
+      "title": "確認房價包含早餐",
+      "it": "La colazione è inclusa nel prezzo.",
+      "en": "Breakfast is included in the price.",
+      "zh": "早餐包含在價格裡。",
+      "pronunciation": "/la ko.latˈtsjo.ne ɛ inˈklu.za nel ˈprɛt.tso/",
+      "words": [
+        {
+          "it": "La colazione",
+          "en": "breakfast",
+          "zh": "早餐",
+          "ipa": "/la ko.latˈtsjo.ne/",
+          "kk": "/ˈbrɛkfəst/",
+          "pos": "陰性名詞詞組",
+          "note": "colazione 是陰性單數名詞，這裡搭配定冠詞 la。",
+          "hint": ""
+        },
+        {
+          "it": "è",
+          "en": "is",
+          "zh": "是",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞・第三人稱單數",
+          "note": "essere 的第三人稱單數形式，重音符號不可省略。",
+          "hint": ""
+        },
+        {
+          "it": "inclusa",
+          "en": "included",
+          "zh": "包含的",
+          "ipa": "/inˈklu.za/",
+          "kk": "/ɪnˈkludɪd/",
+          "pos": "過去分詞・陰性單數",
+          "note": "inclusa 與陰性名詞 colazione 呼應；è inclusa 表示已包含。",
+          "hint": ""
+        },
+        {
+          "it": "nel",
+          "en": "in the",
+          "zh": "在……裡",
+          "ipa": "/nel/",
+          "kk": "/ɪn ðə/",
+          "pos": "冠詞化介系詞",
+          "note": "in 加陽性單數定冠詞 il 合成 nel。",
+          "hint": ""
+        },
+        {
+          "it": "prezzo",
+          "en": "price",
+          "zh": "價格",
+          "ipa": "/ˈprɛt.tso/",
+          "kk": "/praɪs/",
+          "pos": "陽性名詞",
+          "note": "nel prezzo 指包含在房價或所報價格之內。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-08",
+      "kk": "/ˈbrɛkfəst ɪz ɪnˈkludɪd ɪn ðə praɪs/"
+    },
     {
       "id": 42,
       "topic": "住宿日常",
