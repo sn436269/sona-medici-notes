@@ -1962,7 +1962,27 @@
       "generatedAt": "2026-12-07T13:12:08.750Z",
       "seconds": 1.875,
       "sha256": "e7eec0fd0010989fd77e425d55ce110ed7b56471c93e90b154d0f078133cba0c"
+    },
+    "dove posso ricaricare il telefono?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-b1410686eeb313c1aaae.m4a",
+      "text": "Dove posso ricaricare il telefono?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-08T06:18:25.727Z",
+      "seconds": 2.075,
+      "sha256": "c03a973b1636a7f96b235202a8dcc43b117ae34303822984275b2c8d6ae75cee"
+    },
+    "ricaricare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-bdcee1b0fd4f0d4917b9.m4a",
+      "text": "ricaricare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-08T06:18:30.542Z",
+      "seconds": 1.82,
+      "sha256": "84207c63ed15845f1b436461ffda014e1565b9b6c7e92dc0707dc9b92b539890"
     }
   },
-  "updatedAt": "2026-12-07T13:12:08.750Z"
+  "updatedAt": "2026-12-08T06:18:30.542Z"
 }

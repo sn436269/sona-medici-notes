@@ -1395,3 +1395,65 @@ window.LESSONS.push({
     }
   ]
 });
+
+window.LESSONS.push({
+  "id": 50,
+  "topic": "旅行生活",
+  "title": "詢問哪裡能替手機充電",
+  "it": "Dove posso ricaricare il telefono?",
+  "en": "Where can I charge my phone?",
+  "zh": "我可以在哪裡替手機充電？",
+  "pronunciation": "/ˈdo.ve ˈpɔs.so ri.ka.riˈka.re il teˈlɛ.fo.no/",
+  "words": [
+    {
+      "it": "Dove",
+      "en": "where",
+      "zh": "哪裡",
+      "ipa": "/ˈdo.ve/",
+      "kk": "/wɛr/",
+      "pos": "疑問副詞",
+      "note": "dove 放在句首，詢問地點。這句用 Dove posso…? 詢問自己可以在哪裡做某件事。",
+      "hint": ""
+    },
+    {
+      "it": "posso",
+      "en": "can I",
+      "zh": "我可以",
+      "ipa": "/ˈpɔs.so/",
+      "kk": "/kæn aɪ/",
+      "pos": "動詞・現在式第一人稱單數",
+      "note": "potere 的第一人稱單數，後接動詞原形 ricaricare；主詞 io 通常省略。",
+      "hint": ""
+    },
+    {
+      "it": "ricaricare",
+      "en": "charge",
+      "zh": "充電、重新充電",
+      "ipa": "/ri.ka.riˈka.re/",
+      "kk": "/tʃɑrdʒ/",
+      "pos": "動詞原形",
+      "note": "ricaricare il telefono 是替手機充電。這裡不是購買通話額度；語境不同時，ricaricare 也可指儲值。",
+      "hint": ""
+    },
+    {
+      "it": "il",
+      "en": "the",
+      "zh": "陽性定冠詞",
+      "ipa": "/il/",
+      "kk": "/ðə/",
+      "pos": "定冠詞",
+      "note": "telefono 是陽性單數，前面用 il；英文在此情境自然說 my phone。",
+      "hint": ""
+    },
+    {
+      "it": "telefono",
+      "en": "phone",
+      "zh": "電話、手機",
+      "ipa": "/teˈlɛ.fo.no/",
+      "kk": "/fon/",
+      "pos": "陽性名詞",
+      "note": "重音在 le。手機電量不足時，可以用這句詢問可充電的地點。",
+      "hint": ""
+    }
+  ]
+});
