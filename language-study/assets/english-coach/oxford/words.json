@@ -731,6 +731,188 @@
       "en": "suitcase",
       "zh": "行李箱",
       "kk": "[ˈsutˌkes]"
+    },
+    {
+      "id": "oxford-105",
+      "week": 17,
+      "en": "disbelief",
+      "zh": "不相信、難以置信",
+      "kk": "[ˌdɪsbɪˈlif]"
+    },
+    {
+      "id": "oxford-106",
+      "week": 17,
+      "en": "dismay",
+      "zh": "驚愕、沮喪",
+      "kk": "[dɪsˈme]"
+    },
+    {
+      "id": "oxford-107",
+      "week": 17,
+      "en": "fabulous",
+      "zh": "極好的",
+      "kk": "[ˈfæbjələs]"
+    },
+    {
+      "id": "oxford-108",
+      "week": 17,
+      "en": "features",
+      "zh": "特徵、特色",
+      "kk": "[ˈfitʃɚz]"
+    },
+    {
+      "id": "oxford-109",
+      "week": 17,
+      "en": "offered",
+      "zh": "提供（offer 的過去式）",
+      "kk": "[ˈɔfɚd]"
+    },
+    {
+      "id": "oxford-110",
+      "week": 17,
+      "en": "splendid",
+      "zh": "極好的、壯麗的",
+      "kk": "[ˈsplɛndɪd]"
+    },
+    {
+      "id": "oxford-111",
+      "week": 17,
+      "en": "unique",
+      "zh": "獨特的",
+      "kk": "[juˈnik]"
+    },
+    {
+      "id": "oxford-112",
+      "week": 18,
+      "en": "watchful",
+      "zh": "警覺的、留心的",
+      "kk": "[ˈwɑtʃfəl]"
+    },
+    {
+      "id": "oxford-113",
+      "week": 18,
+      "en": "exhausted",
+      "zh": "筋疲力盡的",
+      "kk": "[ɪgˈzɔstɪd]"
+    },
+    {
+      "id": "oxford-114",
+      "week": 18,
+      "en": "mysterious",
+      "zh": "神秘的",
+      "kk": "[mɪˈstɪriəs]"
+    },
+    {
+      "id": "oxford-115",
+      "week": 18,
+      "en": "enthusiasm",
+      "zh": "熱情",
+      "kk": "[ɪnˈθuziˌæzəm]"
+    },
+    {
+      "id": "oxford-116",
+      "week": 18,
+      "en": "advice",
+      "zh": "建議",
+      "kk": "[ədˈvaɪs]"
+    },
+    {
+      "id": "oxford-117",
+      "week": 18,
+      "en": "cockroach",
+      "zh": "蟑螂",
+      "kk": "[ˈkɑkˌrotʃ]"
+    },
+    {
+      "id": "oxford-118",
+      "week": 19,
+      "en": "reflection",
+      "zh": "倒影、反射、反思",
+      "kk": "[rɪˈflɛkʃən]"
+    },
+    {
+      "id": "oxford-119",
+      "week": 19,
+      "en": "hesitated",
+      "zh": "猶豫（hesitate 的過去式）",
+      "kk": "[ˈhɛzəˌtetɪd]"
+    },
+    {
+      "id": "oxford-120",
+      "week": 19,
+      "en": "tragedy",
+      "zh": "悲劇",
+      "kk": "[ˈtrædʒədɪ]"
+    },
+    {
+      "id": "oxford-121",
+      "week": 19,
+      "en": "refuse",
+      "zh": "拒絕",
+      "kk": "[rɪˈfjuz]"
+    },
+    {
+      "id": "oxford-122",
+      "week": 19,
+      "en": "adorable",
+      "zh": "可愛的",
+      "kk": "[əˈdɔrəbəl]"
+    },
+    {
+      "id": "oxford-123",
+      "week": 19,
+      "en": "excellent",
+      "zh": "優秀的、極好的",
+      "kk": "[ˈɛksələnt]"
+    },
+    {
+      "id": "oxford-124",
+      "week": 19,
+      "en": "perfect",
+      "zh": "完美的",
+      "kk": "[ˈpɝfɪkt]"
+    },
+    {
+      "id": "oxford-125",
+      "week": 20,
+      "en": "appeared",
+      "zh": "出現（appear 的過去式）",
+      "kk": "[əˈpɪrd]"
+    },
+    {
+      "id": "oxford-126",
+      "week": 20,
+      "en": "glance",
+      "zh": "瞥一眼",
+      "kk": "[glæns]"
+    },
+    {
+      "id": "oxford-127",
+      "week": 20,
+      "en": "spotless",
+      "zh": "一塵不染的",
+      "kk": "[ˈspɑtlɪs]"
+    },
+    {
+      "id": "oxford-128",
+      "week": 20,
+      "en": "furious",
+      "zh": "非常生氣的",
+      "kk": "[ˈfjʊriəs]"
+    },
+    {
+      "id": "oxford-129",
+      "week": 20,
+      "en": "cocky",
+      "zh": "自大的、過度自信的",
+      "kk": "[ˈkɑkɪ]"
+    },
+    {
+      "id": "oxford-130",
+      "week": 20,
+      "en": "snorted",
+      "zh": "哼了一聲、噴鼻息",
+      "kk": "[ˈsnɔrtɪd]"
     }
   ],
   "phonetics": {
@@ -744,5 +926,9 @@
       "https://dictionary.cambridge.org/pronunciation/english/refuse"
     ],
     "note": "依詞性與本頁中文意思整理 KK；英式音檔維持原設定。"
-  }
+  },
+  "documentTitles": [
+    "114-1 SK6A Spelling List Week 13 ~ 16",
+    "115-1 SK6A Spelling List Week17~20"
+  ]
 }

@@ -267,6 +267,356 @@
         "[sʌŋk]"
       ],
       "audioText": "sink. sank. sunk."
+    },
+    {
+      "id": "oxford-verb-20",
+      "week": 17,
+      "base": "be",
+      "past": "was / were",
+      "participle": "been",
+      "zh": "是、存在",
+      "kk": [
+        "[bi]",
+        "[wʌz / wɝ]",
+        "[bɪn]"
+      ],
+      "audioText": "be. was. were. been."
+    },
+    {
+      "id": "oxford-verb-21",
+      "week": 17,
+      "base": "become",
+      "past": "became",
+      "participle": "become",
+      "zh": "變成",
+      "kk": [
+        "[bɪˈkʌm]",
+        "[bɪˈkem]",
+        "[bɪˈkʌm]"
+      ],
+      "audioText": "become. became. become."
+    },
+    {
+      "id": "oxford-verb-22",
+      "week": 17,
+      "base": "begin",
+      "past": "began",
+      "participle": "begun",
+      "zh": "開始",
+      "kk": [
+        "[bɪˈgɪn]",
+        "[bɪˈgæn]",
+        "[bɪˈgʌn]"
+      ],
+      "audioText": "begin. began. begun."
+    },
+    {
+      "id": "oxford-verb-23",
+      "week": 17,
+      "base": "bite",
+      "past": "bit",
+      "participle": "bitten",
+      "zh": "咬",
+      "kk": [
+        "[baɪt]",
+        "[bɪt]",
+        "[ˈbɪtən]"
+      ],
+      "audioText": "bite. bit. bitten."
+    },
+    {
+      "id": "oxford-verb-24",
+      "week": 17,
+      "base": "blow",
+      "past": "blew",
+      "participle": "blown",
+      "zh": "吹",
+      "kk": [
+        "[blo]",
+        "[blu]",
+        "[blon]"
+      ],
+      "audioText": "blow. blew. blown."
+    },
+    {
+      "id": "oxford-verb-25",
+      "week": 17,
+      "base": "break",
+      "past": "broke",
+      "participle": "broken",
+      "zh": "打破、弄壞",
+      "kk": [
+        "[brek]",
+        "[brok]",
+        "[ˈbrokən]"
+      ],
+      "audioText": "break. broke. broken."
+    },
+    {
+      "id": "oxford-verb-26",
+      "week": 18,
+      "base": "bring",
+      "past": "brought",
+      "participle": "brought",
+      "zh": "帶來",
+      "kk": [
+        "[brɪŋ]",
+        "[brɔt]",
+        "[brɔt]"
+      ],
+      "audioText": "bring. brought. brought."
+    },
+    {
+      "id": "oxford-verb-27",
+      "week": 18,
+      "base": "build",
+      "past": "built",
+      "participle": "built",
+      "zh": "建造",
+      "kk": [
+        "[bɪld]",
+        "[bɪlt]",
+        "[bɪlt]"
+      ],
+      "audioText": "build. built. built."
+    },
+    {
+      "id": "oxford-verb-28",
+      "week": 18,
+      "base": "burn",
+      "past": "burnt / burned",
+      "participle": "burnt / burned",
+      "zh": "燃燒、燒傷",
+      "kk": [
+        "[bɝn]",
+        "[bɝnt / bɝnd]",
+        "[bɝnt / bɝnd]"
+      ],
+      "audioText": "burn. burnt. burned. burnt. burned."
+    },
+    {
+      "id": "oxford-verb-29",
+      "week": 18,
+      "base": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "zh": "買",
+      "kk": [
+        "[baɪ]",
+        "[bɔt]",
+        "[bɔt]"
+      ],
+      "audioText": "buy. bought. bought."
+    },
+    {
+      "id": "oxford-verb-30",
+      "week": 18,
+      "base": "catch",
+      "past": "caught",
+      "participle": "caught",
+      "zh": "抓住、接住",
+      "kk": [
+        "[kætʃ]",
+        "[kɔt]",
+        "[kɔt]"
+      ],
+      "audioText": "catch. caught. caught."
+    },
+    {
+      "id": "oxford-verb-31",
+      "week": 18,
+      "base": "choose",
+      "past": "chose",
+      "participle": "chosen",
+      "zh": "選擇",
+      "kk": [
+        "[tʃuz]",
+        "[tʃoz]",
+        "[ˈtʃozən]"
+      ],
+      "audioText": "choose. chose. chosen."
+    },
+    {
+      "id": "oxford-verb-32",
+      "week": 19,
+      "base": "come",
+      "past": "came",
+      "participle": "come",
+      "zh": "來",
+      "kk": [
+        "[kʌm]",
+        "[kem]",
+        "[kʌm]"
+      ],
+      "audioText": "come. came. come."
+    },
+    {
+      "id": "oxford-verb-33",
+      "week": 19,
+      "base": "creep",
+      "past": "crept",
+      "participle": "crept",
+      "zh": "爬行、悄悄移動",
+      "kk": [
+        "[krip]",
+        "[krɛpt]",
+        "[krɛpt]"
+      ],
+      "audioText": "creep. crept. crept."
+    },
+    {
+      "id": "oxford-verb-34",
+      "week": 19,
+      "base": "cut",
+      "past": "cut",
+      "participle": "cut",
+      "zh": "切、割",
+      "kk": [
+        "[kʌt]",
+        "[kʌt]",
+        "[kʌt]"
+      ],
+      "audioText": "cut. cut. cut."
+    },
+    {
+      "id": "oxford-verb-35",
+      "week": 19,
+      "base": "dig",
+      "past": "dug",
+      "participle": "dug",
+      "zh": "挖",
+      "kk": [
+        "[dɪg]",
+        "[dʌg]",
+        "[dʌg]"
+      ],
+      "audioText": "dig. dug. dug."
+    },
+    {
+      "id": "oxford-verb-36",
+      "week": 19,
+      "base": "do",
+      "past": "did",
+      "participle": "done",
+      "zh": "做",
+      "kk": [
+        "[du]",
+        "[dɪd]",
+        "[dʌn]"
+      ],
+      "audioText": "do. did. done."
+    },
+    {
+      "id": "oxford-verb-37",
+      "week": 19,
+      "base": "draw",
+      "past": "drew",
+      "participle": "drawn",
+      "zh": "畫、拉",
+      "kk": [
+        "[drɔ]",
+        "[dru]",
+        "[drɔn]"
+      ],
+      "audioText": "draw. drew. drawn."
+    },
+    {
+      "id": "oxford-verb-38",
+      "week": 19,
+      "base": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "zh": "喝",
+      "kk": [
+        "[drɪŋk]",
+        "[dræŋk]",
+        "[drʌŋk]"
+      ],
+      "audioText": "drink. drank. drunk."
+    },
+    {
+      "id": "oxford-verb-39",
+      "week": 20,
+      "base": "drive",
+      "past": "drove",
+      "participle": "driven",
+      "zh": "駕駛",
+      "kk": [
+        "[draɪv]",
+        "[drov]",
+        "[ˈdrɪvən]"
+      ],
+      "audioText": "drive. drove. driven."
+    },
+    {
+      "id": "oxford-verb-40",
+      "week": 20,
+      "base": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "zh": "吃",
+      "kk": [
+        "[it]",
+        "[et]",
+        "[ˈitən]"
+      ],
+      "audioText": "eat. ate. eaten."
+    },
+    {
+      "id": "oxford-verb-41",
+      "week": 20,
+      "base": "fall",
+      "past": "fell",
+      "participle": "fallen",
+      "zh": "落下、跌倒",
+      "kk": [
+        "[fɔl]",
+        "[fɛl]",
+        "[ˈfɔlən]"
+      ],
+      "audioText": "fall. fell. fallen."
+    },
+    {
+      "id": "oxford-verb-42",
+      "week": 20,
+      "base": "feed",
+      "past": "fed",
+      "participle": "fed",
+      "zh": "餵食",
+      "kk": [
+        "[fid]",
+        "[fɛd]",
+        "[fɛd]"
+      ],
+      "audioText": "feed. fed. fed."
+    },
+    {
+      "id": "oxford-verb-43",
+      "week": 20,
+      "base": "feel",
+      "past": "felt",
+      "participle": "felt",
+      "zh": "感覺",
+      "kk": [
+        "[fil]",
+        "[fɛlt]",
+        "[fɛlt]"
+      ],
+      "audioText": "feel. felt. felt."
+    },
+    {
+      "id": "oxford-verb-44",
+      "week": 20,
+      "base": "fight",
+      "past": "fought",
+      "participle": "fought",
+      "zh": "打鬥、奮鬥",
+      "kk": [
+        "[faɪt]",
+        "[fɔt]",
+        "[fɔt]"
+      ],
+      "audioText": "fight. fought. fought."
     }
   ]
 }
