@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-08T08:47:58.785Z",
+  "updatedAt": "2026-12-09T08:10:44.961Z",
   "days": [
+    {
+      "id": 44,
+      "topic": "住宿日常",
+      "title": "請多給一條毛巾",
+      "it": "Posso avere un altro asciugamano?",
+      "en": "May I have another towel?",
+      "zh": "可以再給我一條毛巾嗎？",
+      "pronunciation": "/ˈpɔs.so aˈve.re un ˈal.tro aʃ.ʃu.ɡaˈma.no/",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・第一人稱單數",
+          "note": "potere 的第一人稱單數，句首搭配疑問語調可提出請求。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "有、取得",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞・不定詞",
+          "note": "Posso 後面的動詞使用不定詞 avere。",
+          "hint": ""
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一條",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "不定冠詞",
+          "note": "asciugamano 是陽性名詞，使用 un。",
+          "hint": ""
+        },
+        {
+          "it": "altro",
+          "en": "another",
+          "zh": "另一個、再一個",
+          "ipa": "/ˈal.tro/",
+          "kk": "/əˈnʌðɚ/",
+          "pos": "形容詞・陽性單數",
+          "note": "un altro 表示再一個，陽性形式不加撇號。",
+          "hint": ""
+        },
+        {
+          "it": "asciugamano",
+          "en": "towel",
+          "zh": "毛巾",
+          "ipa": "/aʃ.ʃu.ɡaˈma.no/",
+          "kk": "/ˈtaʊəl/",
+          "pos": "陽性名詞",
+          "note": "可向住宿人員提出再拿一條毛巾的需求。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-09",
+      "kk": "/me aɪ hæv əˈnʌðɚ ˈtaʊəl/"
+    },
     {
       "id": 43,
       "topic": "住宿日常",
