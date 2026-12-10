@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-09T08:10:44.961Z",
+  "updatedAt": "2026-12-10T11:45:12.022Z",
   "days": [
+    {
+      "id": 45,
+      "topic": "住宿日常",
+      "title": "詢問退房時間",
+      "it": "A che ora devo lasciare la camera?",
+      "en": "What time must I leave the room?",
+      "zh": "我必須在幾點離開房間？",
+      "pronunciation": "/a ke ˈo.ra ˈdɛ.vo laʃˈʃa.re la ˈka.me.ra/",
+      "words": [
+        {
+          "it": "A che ora",
+          "en": "what time",
+          "zh": "幾點",
+          "ipa": "/a ke ˈo.ra/",
+          "kk": "/wɑt taɪm/",
+          "pos": "疑問詞組",
+          "note": "用於詢問確切時間；住宿情境中可詢問退房時間。",
+          "hint": ""
+        },
+        {
+          "it": "devo",
+          "en": "I must",
+          "zh": "我必須",
+          "ipa": "/ˈdɛ.vo/",
+          "kk": "/aɪ mʌst/",
+          "pos": "動詞・第一人稱單數",
+          "note": "dovere 的第一人稱單數，後接不定詞。",
+          "hint": ""
+        },
+        {
+          "it": "lasciare",
+          "en": "leave",
+          "zh": "離開、留下",
+          "ipa": "/laʃˈʃa.re/",
+          "kk": "/liv/",
+          "pos": "動詞・不定詞",
+          "note": "這裡指離開並交還住宿房間。",
+          "hint": ""
+        },
+        {
+          "it": "la",
+          "en": "the",
+          "zh": "陰性定冠詞",
+          "ipa": "/la/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "與陰性單數名詞 camera 搭配。",
+          "hint": ""
+        },
+        {
+          "it": "camera",
+          "en": "room",
+          "zh": "房間",
+          "ipa": "/ˈka.me.ra/",
+          "kk": "/rum/",
+          "pos": "陰性名詞",
+          "note": "住宿情境的 camera 指客房，不是照相機。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-10",
+      "kk": "/wɑt taɪm mʌst aɪ liv ðə rum/"
+    },
     {
       "id": 44,
       "topic": "住宿日常",
