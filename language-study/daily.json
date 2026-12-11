@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-10T11:45:12.022Z",
+  "updatedAt": "2026-12-11T12:29:22.138Z",
   "days": [
+    {
+      "id": 46,
+      "topic": "餐廳日常",
+      "title": "預訂明天的餐桌",
+      "it": "Posso prenotare un tavolo per domani?",
+      "en": "May I book a table for tomorrow?",
+      "zh": "我可以預訂明天的餐桌嗎？",
+      "pronunciation": "/ˈpɔs.so pre.noˈta.re un ˈta.vo.lo per doˈma.ni/",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・第一人稱單數",
+          "note": "句首用 Posso 加不定詞，禮貌地提出請求。",
+          "hint": ""
+        },
+        {
+          "it": "prenotare",
+          "en": "book",
+          "zh": "預訂",
+          "ipa": "/pre.noˈta.re/",
+          "kk": "/bʊk/",
+          "pos": "動詞・不定詞",
+          "note": "可用於預訂餐桌、房間或門票；這裡 book 是動詞，不是書本。",
+          "hint": ""
+        },
+        {
+          "it": "un tavolo",
+          "en": "a table",
+          "zh": "一張餐桌",
+          "ipa": "/un ˈta.vo.lo/",
+          "kk": "/ə ˈtebəl/",
+          "pos": "陽性名詞詞組",
+          "note": "在餐廳預約情境中，un tavolo 指一桌座位。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為、預定於",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per domani 指安排在明天。",
+          "hint": ""
+        },
+        {
+          "it": "domani",
+          "en": "tomorrow",
+          "zh": "明天",
+          "ipa": "/doˈma.ni/",
+          "kk": "/təˈmɑro/",
+          "pos": "時間副詞",
+          "note": "可用於說明預約或行程的日期。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-11",
+      "kk": "/me aɪ bʊk ə ˈtebəl fɔr təˈmɑro/"
+    },
     {
       "id": 45,
       "topic": "住宿日常",
