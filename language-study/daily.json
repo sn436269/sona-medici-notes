@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-11T12:29:22.138Z",
+  "updatedAt": "2026-12-12T09:14:45.395Z",
   "days": [
+    {
+      "id": 47,
+      "topic": "藝術觀光",
+      "title": "看懂每週休館的說法",
+      "it": "Il museo è chiuso il lunedì.",
+      "en": "The museum is closed on Mondays.",
+      "zh": "博物館每逢週一休館。",
+      "pronunciation": "/il muˈzɛ.o ɛ ˈkju.zo il lu.neˈdi/",
+      "words": [
+        {
+          "it": "Il museo",
+          "en": "the museum",
+          "zh": "博物館",
+          "ipa": "/il muˈzɛ.o/",
+          "kk": "/ðə mjuˈziəm/",
+          "pos": "陽性名詞詞組",
+          "note": "museo 是陽性單數名詞，搭配 il。",
+          "hint": ""
+        },
+        {
+          "it": "è",
+          "en": "is",
+          "zh": "是、處於",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞・第三人稱單數",
+          "note": "è chiuso 用來描述關閉的狀態。",
+          "hint": ""
+        },
+        {
+          "it": "chiuso",
+          "en": "closed",
+          "zh": "關閉的、休館的",
+          "ipa": "/ˈkju.zo/",
+          "kk": "/klozd/",
+          "pos": "形容詞・陽性單數",
+          "note": "chiuso 與陽性單數 museo 呼應；句子是練習休館說法的例句。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "星期前加 il，表示每週該日固定發生的事。",
+          "hint": ""
+        },
+        {
+          "it": "lunedì",
+          "en": "Monday",
+          "zh": "星期一",
+          "ipa": "/lu.neˈdi/",
+          "kk": "/ˈmʌnde/",
+          "pos": "星期名詞",
+          "note": "單獨 lunedì 可指某個星期一；il lunedì 表示每週一。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-12",
+      "kk": "/ðə mjuˈziəm ɪz klozd ɑn ˈmʌndez/"
+    },
     {
       "id": 46,
       "topic": "餐廳日常",

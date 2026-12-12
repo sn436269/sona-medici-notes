@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2026-12-15",
+  "preparedThrough": "2026-12-19",
   "days": [
     {
       "id": 28,
@@ -1450,6 +1450,258 @@
       ],
       "date": "2026-12-15",
       "kk": "/wɛr kæn aɪ tʃɑrdʒ maɪ fon/"
+    },
+    {
+      "id": 51,
+      "topic": "住宿生活",
+      "title": "詢問房間無線網路是否免費",
+      "it": "Il Wi-Fi è gratuito in camera?",
+      "en": "Is Wi-Fi free in the room?",
+      "zh": "房間裡的無線網路免費嗎？",
+      "pronunciation": "/il ˈwai fai ɛ ɡraˈtu.i.to iŋ ˈka.me.ra/",
+      "words": [
+        {
+          "it": "Il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "Wi-Fi 在這裡作陽性單數名詞，前面用 il。",
+          "hint": ""
+        },
+        {
+          "it": "Wi-Fi",
+          "en": "Wi-Fi",
+          "zh": "無線網路",
+          "ipa": "/ˈwai fai/",
+          "kk": "/ˈwaɪˌfaɪ/",
+          "pos": "陽性名詞",
+          "note": "義大利文常沿用 Wi-Fi。詢問連線或密碼時可直接使用。",
+          "hint": ""
+        },
+        {
+          "it": "è",
+          "en": "is",
+          "zh": "是",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞・現在式第三人稱單數",
+          "note": "essere 的現在式。è 的重音符號不可省略；不帶符號的 e 是「和」。",
+          "hint": ""
+        },
+        {
+          "it": "gratuito",
+          "en": "free",
+          "zh": "免費的",
+          "ipa": "/ɡraˈtu.i.to/",
+          "kk": "/fri/",
+          "pos": "形容詞・陽性單數",
+          "note": "與陽性單數 Wi-Fi 配合，用 gratuito。這裡 free 表示不收費。",
+          "hint": ""
+        },
+        {
+          "it": "in camera",
+          "en": "in the room",
+          "zh": "在房間裡",
+          "ipa": "/iŋ ˈka.me.ra/",
+          "kk": "/ɪn ðə rum/",
+          "pos": "介詞片語",
+          "note": "旅館情境中 camera 指客房；in camera 表示在房間裡。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-16",
+      "kk": "/ɪz ˈwaɪˌfaɪ fri ɪn ðə rum/"
+    },
+    {
+      "id": 52,
+      "topic": "住宿生活",
+      "title": "向櫃檯詢問無線網路密碼",
+      "it": "Posso avere la password del Wi-Fi?",
+      "en": "May I have the Wi-Fi password?",
+      "zh": "可以給我無線網路的密碼嗎？",
+      "pronunciation": "/ˈpɔs.so aˈve.re la ˈpas.word del ˈwai fai/",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式第一人稱單數",
+          "note": "Posso avere…? 是禮貌索取東西或資訊的常用句型。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "取得、擁有",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞原形",
+          "note": "接在 posso 後面用原形 avere，不能再變化為 ho。",
+          "hint": ""
+        },
+        {
+          "it": "la password",
+          "en": "the password",
+          "zh": "密碼",
+          "ipa": "/la ˈpas.word/",
+          "kk": "/ðə ˈpæsˌwɝd/",
+          "pos": "陰性名詞片語",
+          "note": "password 是外來字，這裡作陰性名詞，所以搭配 la。",
+          "hint": ""
+        },
+        {
+          "it": "del",
+          "en": "of the",
+          "zh": "……的",
+          "ipa": "/del/",
+          "kk": "/əv ðə/",
+          "pos": "介詞與冠詞縮合",
+          "note": "del 是 di＋il 的縮合。la password del Wi-Fi 表示無線網路的密碼。",
+          "hint": ""
+        },
+        {
+          "it": "Wi-Fi",
+          "en": "Wi-Fi",
+          "zh": "無線網路",
+          "ipa": "/ˈwai fai/",
+          "kk": "/ˈwaɪˌfaɪ/",
+          "pos": "陽性名詞",
+          "note": "在飯店櫃檯詢問。這句只學習如何索取密碼，不填入任何實際密碼。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-17",
+      "kk": "/me aɪ hæv ðə ˈwaɪˌfaɪ ˈpæsˌwɝd/"
+    },
+    {
+      "id": 53,
+      "topic": "住宿生活",
+      "title": "說明插座運作不正常",
+      "it": "Questa presa non funziona bene.",
+      "en": "This socket does not work properly.",
+      "zh": "這個插座運作不正常。",
+      "pronunciation": "/ˈkwɛs.ta ˈprɛ.za non funˈtsjo.na ˈbɛ.ne/",
+      "words": [
+        {
+          "it": "Questa",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "presa 是陰性單數，這個要用 questa，不能用 questo。",
+          "hint": ""
+        },
+        {
+          "it": "presa",
+          "en": "socket",
+          "zh": "插座",
+          "ipa": "/ˈprɛ.za/",
+          "kk": "/ˈsɑkɪt/",
+          "pos": "陰性名詞",
+          "note": "在用電情境中 presa 指插座；這裡採英式常用的 socket。",
+          "hint": ""
+        },
+        {
+          "it": "non",
+          "en": "not",
+          "zh": "不",
+          "ipa": "/non/",
+          "kk": "/nɑt/",
+          "pos": "否定副詞",
+          "note": "放在動詞前面：non funziona。英文則用 does not work。",
+          "hint": ""
+        },
+        {
+          "it": "funziona",
+          "en": "works",
+          "zh": "運作、發揮作用",
+          "ipa": "/funˈtsjo.na/",
+          "kk": "/wɝks/",
+          "pos": "動詞・現在式第三人稱單數",
+          "note": "原形 funzionare。主詞 questa presa 是單數，使用 funziona。",
+          "hint": ""
+        },
+        {
+          "it": "bene",
+          "en": "properly",
+          "zh": "良好地、正常地",
+          "ipa": "/ˈbɛ.ne/",
+          "kk": "/ˈprɑpɚlɪ/",
+          "pos": "副詞",
+          "note": "non funziona bene 表示運作不佳，不一定代表完全不能使用。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-18",
+      "kk": "/ðɪs ˈsɑkɪt dʌz nɑt wɝk ˈprɑpɚlɪ/"
+    },
+    {
+      "id": 54,
+      "topic": "旅行生活",
+      "title": "詢問旅館附近的洗衣店",
+      "it": "C'è una lavanderia vicino all'albergo?",
+      "en": "Is there a laundry near the hotel?",
+      "zh": "旅館附近有洗衣店嗎？",
+      "pronunciation": "/tʃɛ ˈu.na la.van.deˈri.a viˈtʃi.no al.lalˈbɛr.ɡo/",
+      "words": [
+        {
+          "it": "C'è",
+          "en": "is there",
+          "zh": "有……嗎",
+          "ipa": "/tʃɛ/",
+          "kk": "/ɪz ðɛr/",
+          "pos": "存在句型",
+          "note": "c’è 表示「有」。加上疑問語調與問號，就能詢問某處是否有一個地方。",
+          "hint": ""
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一間",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "不定冠詞・陰性單數",
+          "note": "lavanderia 是陰性單數名詞，搭配 una。",
+          "hint": ""
+        },
+        {
+          "it": "lavanderia",
+          "en": "laundry",
+          "zh": "洗衣店",
+          "ipa": "/la.van.deˈri.a/",
+          "kk": "/ˈlɔndrɪ/",
+          "pos": "陰性名詞",
+          "note": "可指洗衣店。是否為自助洗衣店、營業時間與服務項目需另行詢問。",
+          "hint": ""
+        },
+        {
+          "it": "vicino",
+          "en": "near",
+          "zh": "在……附近",
+          "ipa": "/viˈtʃi.no/",
+          "kk": "/nɪr/",
+          "pos": "副詞・位置片語的一部分",
+          "note": "vicino a 表示靠近某處；後接定冠詞時，a 與冠詞會縮合。",
+          "hint": ""
+        },
+        {
+          "it": "all'albergo",
+          "en": "the hotel",
+          "zh": "旅館（接在 vicino 後）",
+          "ipa": "/al.lalˈbɛr.ɡo/",
+          "kk": "/ðə hoˈtɛl/",
+          "pos": "介詞與冠詞縮合＋名詞",
+          "note": "albergo 是以母音開頭的陽性名詞；a＋l’albergo 變成 all’albergo。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-19",
+      "kk": "/ɪz ðɛr ə ˈlɔndrɪ nɪr ðə hoˈtɛl/"
     }
   ]
 }

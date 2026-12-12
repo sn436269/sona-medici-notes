@@ -1982,7 +1982,147 @@
       "generatedAt": "2026-12-08T06:18:30.542Z",
       "seconds": 1.82,
       "sha256": "84207c63ed15845f1b436461ffda014e1565b9b6c7e92dc0707dc9b92b539890"
+    },
+    "gratuito": {
+      "provider": "Lara Translate",
+      "it": "audio/it-c46ab691decc585b5893.m4a",
+      "text": "gratuito",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:49.610Z",
+      "seconds": 1.82,
+      "sha256": "07bd6a4e511693d950054eac5cf59276a668a8b8f9b48a67288f44e43eaac328"
+    },
+    "wi-fi": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1c656a4883d66935671a.m4a",
+      "text": "Wi-Fi",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:49.634Z",
+      "seconds": 1.82,
+      "sha256": "050b7aeb52bd881b6f1f4a716c7855d04f20be7a2591e6b3927b1afb5985502a"
+    },
+    "in camera": {
+      "provider": "Lara Translate",
+      "it": "audio/it-de1beb7d90d5ce173b77.m4a",
+      "text": "in camera",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:49.716Z",
+      "seconds": 1.82,
+      "sha256": "24244030626581b5ac6af286dd9e8da37b4d73a6cd8f7a8ea9e7ad1587929a4f"
+    },
+    "la password": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1fab27ac2d7eb62357b9.m4a",
+      "text": "la password",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:52.073Z",
+      "seconds": 1.82,
+      "sha256": "780db6c08c89b98d92bbef8efb01429b7590a087aace4566388ff09f1c4b0193"
+    },
+    "del": {
+      "provider": "Lara Translate",
+      "it": "audio/it-fa6a855e11917c55bf78.m4a",
+      "text": "del",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:52.093Z",
+      "seconds": 0.775,
+      "sha256": "8562047c4c61532b55a6b4cf971e2707ad0d88a5f76122ceb4e5fb9a543ba40d"
+    },
+    "presa": {
+      "provider": "Lara Translate",
+      "it": "audio/it-805960f5288806fc5088.m4a",
+      "text": "presa",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:52.507Z",
+      "seconds": 1.82,
+      "sha256": "989515f5e4cb64455cb11ef1cd59a925bc8d71c1a11a681bc3949876220f6fb3"
+    },
+    "bene": {
+      "provider": "Lara Translate",
+      "it": "audio/it-81d2ce0219b6f23ef653.m4a",
+      "text": "bene",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:55.067Z",
+      "seconds": 0.7875,
+      "sha256": "46de1c23dc0aed3551592954d87c5bf696a671247a20ef3ce0543877d8a70357"
+    },
+    "funziona": {
+      "provider": "Lara Translate",
+      "it": "audio/it-14d36bcf87acf081d342.m4a",
+      "text": "funziona",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:55.683Z",
+      "seconds": 1.82,
+      "sha256": "5726b5de95efac3ba18a14066e5fa3ac8c55dcddc44e9b16eb04352ebbf882bd"
+    },
+    "lavanderia": {
+      "provider": "Lara Translate",
+      "it": "audio/it-55ce61677c8c59806588.m4a",
+      "text": "lavanderia",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:56.052Z",
+      "seconds": 1.82,
+      "sha256": "443707609a0c9704e20061193011cbb822d5020cc0edd207550a5b8ffc2972c2"
+    },
+    "all'albergo": {
+      "provider": "Lara Translate",
+      "it": "audio/it-fdd0ceb4210449da8d41.m4a",
+      "text": "all'albergo",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:58.093Z",
+      "seconds": 1.82,
+      "sha256": "0b56f60f2adf041fde00b6308c6502baa1e903a99f50c947e48f6a09b39893e7"
+    },
+    "il wi-fi e gratuito in camera?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-70e8fe5005d8224a2980.m4a",
+      "text": "Il Wi-Fi è gratuito in camera?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:58.662Z",
+      "seconds": 2.1625,
+      "sha256": "626bf2eb424fa3e675c388d4be5175dbc65e5de3a7ff10e1bf68b3d4e069b0d6"
+    },
+    "posso avere la password del wi-fi?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-4421a37baa47a2ab1d00.m4a",
+      "text": "Posso avere la password del Wi-Fi?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:14:58.838Z",
+      "seconds": 2.1875,
+      "sha256": "9eab03f566f399c50a4dbd3fd65873e90047b6f3d0a6ce0268b7f07235f21ad8"
+    },
+    "questa presa non funziona bene.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-02594a11fdfa100af611.m4a",
+      "text": "Questa presa non funziona bene.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:15:01.137Z",
+      "seconds": 1.9875,
+      "sha256": "3038e627febfd876bae96d3a0fabb5f7acd143e45770d354e3535167dfd7f683"
+    },
+    "c'e una lavanderia vicino all'albergo?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-dfb265ccb97346df61dc.m4a",
+      "text": "C'è una lavanderia vicino all'albergo?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-12T09:15:02.419Z",
+      "seconds": 2.3,
+      "sha256": "3d57a9553fa94a8e90b32ecc12bb17c4572dcf4296fafd38189360ccc4857183"
     }
   },
-  "updatedAt": "2026-12-08T06:18:30.542Z"
+  "updatedAt": "2026-12-12T09:15:02.420Z"
 }
