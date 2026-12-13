@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-12T09:14:45.395Z",
+  "updatedAt": "2026-12-13T02:15:31.679Z",
   "days": [
+    {
+      "id": 48,
+      "topic": "購物生活",
+      "title": "詢問附近的超級市場",
+      "it": "C'è un supermercato qui vicino?",
+      "en": "Is there a supermarket nearby?",
+      "zh": "這附近有超級市場嗎？",
+      "pronunciation": "/tʃɛ un su.per.merˈka.to kwi viˈtʃi.no/",
+      "words": [
+        {
+          "it": "C'è",
+          "en": "is there",
+          "zh": "有……嗎",
+          "ipa": "/tʃɛ/",
+          "kk": "/ɪz ðɛr/",
+          "pos": "存在句・第三人稱單數",
+          "note": "c’è 是 ci è 的省音形式。以疑問語調朗讀，就能詢問某個地方有沒有一樣東西。",
+          "hint": ""
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "supermercato 是陽性單數名詞，前面用 un。",
+          "hint": ""
+        },
+        {
+          "it": "supermercato",
+          "en": "supermarket",
+          "zh": "超級市場",
+          "ipa": "/su.per.merˈka.to/",
+          "kk": "/ˈsupɚˌmɑrkɪt/",
+          "pos": "陽性名詞",
+          "note": "重音在 ca；可用來詢問購買日用品或食物的地方。",
+          "hint": ""
+        },
+        {
+          "it": "qui",
+          "en": "here",
+          "zh": "這裡",
+          "ipa": "/kwi/",
+          "kk": "/hɪr/",
+          "pos": "地方副詞",
+          "note": "qui 指說話者所在的這裡。qui vicino 可連在一起理解為「這附近」。",
+          "hint": ""
+        },
+        {
+          "it": "vicino",
+          "en": "nearby",
+          "zh": "附近、靠近",
+          "ipa": "/viˈtʃi.no/",
+          "kk": "/ˈnɪrˌbaɪ/",
+          "pos": "地方副詞",
+          "note": "這句的 vicino 表示地點接近；完整詢問是 C’è un supermercato qui vicino?。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-13",
+      "kk": "/ɪz ðɛr ə ˈsupɚˌmɑrkɪt ˈnɪrˌbaɪ/"
+    },
     {
       "id": 47,
       "topic": "藝術觀光",

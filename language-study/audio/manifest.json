@@ -2122,7 +2122,37 @@
       "generatedAt": "2026-12-12T09:15:02.419Z",
       "seconds": 2.3,
       "sha256": "3d57a9553fa94a8e90b32ecc12bb17c4572dcf4296fafd38189360ccc4857183"
+    },
+    "camicia": {
+      "provider": "Lara Translate",
+      "it": "audio/it-6406ef3f95eed8445463.m4a",
+      "text": "camicia",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-13T02:15:44.726Z",
+      "seconds": 1.82,
+      "sha256": "42aa4023acd5892e43017b1dfae1a66e780888085685dd76b087805bc697ed27"
+    },
+    "lavare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-a3c9c7e0179f6eeb758e.m4a",
+      "text": "lavare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-13T02:15:44.727Z",
+      "seconds": 1.82,
+      "sha256": "7e305786b9df37e8f2961f78d5a12ea68e1f98685ba04f0a13d70b515ab7a22e"
+    },
+    "quanto costa lavare questa camicia?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-69e879fa7d27cab1f2a2.m4a",
+      "text": "Quanto costa lavare questa camicia?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-13T02:15:44.727Z",
+      "seconds": 2.1875,
+      "sha256": "0dee472ae9fbd97b7ca48406af8d9356513ce2e33c083d888c1cd4206da5f229"
     }
   },
-  "updatedAt": "2026-12-12T09:15:02.420Z"
+  "updatedAt": "2026-12-13T02:15:44.728Z"
 }
