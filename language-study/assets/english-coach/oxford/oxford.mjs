@@ -61,6 +61,7 @@ function openPanel(panel) {
   syncWeekCards();
 }
 for (const panel of panels) panel.addEventListener('toggle', () => {
+  if (!panel.open && active && panel.contains(active)) { player.pause(); idle(); }
   if (panel.open && !document.querySelector('#search').value.trim()) for (const other of panels) if (other !== panel) other.open = false;
   syncWeekCards();
 });
@@ -76,9 +77,9 @@ for (const link of document.querySelectorAll('a[href^="#"]')) link.addEventListe
   history.replaceState(null, '', link.getAttribute('href'));
   panel.scrollIntoView({block:'start'});
 });
-if (/^#(?:week-\d+|reading)$/.test(location.hash)) {
+if (/^#(?:week-\d+|reading(?:-[a-z0-9-]+)?)$/.test(location.hash)) {
   const initial = document.querySelector(location.hash);
-  if (initial) openPanel(initial);
+  if (initial) { const root=initial.classList.contains('study-panel')?initial:initial.closest('.study-panel'); if(root)openPanel(root); }
 }
 
 for (const day of document.querySelectorAll('.day-panel')) day.addEventListener('toggle', () => {
@@ -86,3 +87,16 @@ for (const day of document.querySelectorAll('.day-panel')) day.addEventListener(
     for (const other of day.parentElement.querySelectorAll('.day-panel')) if (other !== day) other.open = false;
   }
 });
+
+for (const panel of document.querySelectorAll('.reading-section')) panel.addEventListener('toggle', () => { if (!panel.open && active && panel.contains(active)) { player.pause(); idle(); } });
+for (const input of document.querySelectorAll('[data-reading-search]')) input.addEventListener('input', () => { const q=input.value.trim().toLowerCase(); let count=0; for (const row of document.getElementById(input.dataset.readingSearch).children) { row.hidden=!row.textContent.toLowerCase().includes(q); if(!row.hidden)count++; } document.getElementById('inchworm-results').textContent=count+' 個單字'; });
+
+const articleSelect=document.querySelector('#reading-article-select');
+function selectReadingArticle(value,writeHash=true){
+  if(!document.getElementById(value)?.classList.contains('reading-article'))return;
+  player.pause();idle();
+  for(const article of document.querySelectorAll('.reading-article'))article.hidden=article.id!==value;
+  articleSelect.value=value;
+  if(writeHash)history.replaceState(null,'','#'+value);
+}
+if(articleSelect){articleSelect.addEventListener('change',()=>selectReadingArticle(articleSelect.value));const target=location.hash.slice(1);selectReadingArticle(document.getElementById(target)?.classList.contains('reading-article')?target:articleSelect.value,false);}

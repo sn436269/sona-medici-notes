@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "id": "the-pepper-palace",
+      "title": "The Pepper Palace",
+      "zhTitle": "辣椒宮殿餐廳",
+      "file": "reading.json"
+    },
+    {
+      "id": "inchworms-tale",
+      "title": "Inchworm’s Tale",
+      "zhTitle": "尺蠖的故事",
+      "file": "readings/inchworms-tale.json"
+    }
+  ]
+}
