@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-15T17:15:18.839Z",
+  "updatedAt": "2026-12-17T03:40:05.387Z",
   "days": [
+    {
+      "id": 52,
+      "topic": "住宿生活",
+      "title": "向櫃檯詢問無線網路密碼",
+      "it": "Posso avere la password del Wi-Fi?",
+      "en": "May I have the Wi-Fi password?",
+      "zh": "可以給我無線網路的密碼嗎？",
+      "pronunciation": "/ˈpɔs.so aˈve.re la ˈpas.word del ˈwai fai/",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式第一人稱單數",
+          "note": "Posso avere…? 是禮貌索取東西或資訊的常用句型。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "取得、擁有",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞原形",
+          "note": "接在 posso 後面用原形 avere，不能再變化為 ho。",
+          "hint": ""
+        },
+        {
+          "it": "la password",
+          "en": "the password",
+          "zh": "密碼",
+          "ipa": "/la ˈpas.word/",
+          "kk": "/ðə ˈpæsˌwɝd/",
+          "pos": "陰性名詞片語",
+          "note": "password 是外來字，這裡作陰性名詞，所以搭配 la。",
+          "hint": ""
+        },
+        {
+          "it": "del",
+          "en": "of the",
+          "zh": "……的",
+          "ipa": "/del/",
+          "kk": "/əv ðə/",
+          "pos": "介詞與冠詞縮合",
+          "note": "del 是 di＋il 的縮合。la password del Wi-Fi 表示無線網路的密碼。",
+          "hint": ""
+        },
+        {
+          "it": "Wi-Fi",
+          "en": "Wi-Fi",
+          "zh": "無線網路",
+          "ipa": "/ˈwai fai/",
+          "kk": "/ˈwaɪˌfaɪ/",
+          "pos": "陽性名詞",
+          "note": "在飯店櫃檯詢問。這句只學習如何索取密碼，不填入任何實際密碼。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-17",
+      "kk": "/me aɪ hæv ðə ˈwaɪˌfaɪ ˈpæsˌwɝd/"
+    },
     {
       "id": 51,
       "topic": "住宿生活",
