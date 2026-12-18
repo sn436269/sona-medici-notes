@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-17T03:40:05.387Z",
+  "updatedAt": "2026-12-18T02:54:19.913Z",
   "days": [
+    {
+      "id": 53,
+      "topic": "住宿生活",
+      "title": "說明插座運作不正常",
+      "it": "Questa presa non funziona bene.",
+      "en": "This socket does not work properly.",
+      "zh": "這個插座運作不正常。",
+      "pronunciation": "/ˈkwɛs.ta ˈprɛ.za non funˈtsjo.na ˈbɛ.ne/",
+      "words": [
+        {
+          "it": "Questa",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "presa 是陰性單數，這個要用 questa，不能用 questo。",
+          "hint": ""
+        },
+        {
+          "it": "presa",
+          "en": "socket",
+          "zh": "插座",
+          "ipa": "/ˈprɛ.za/",
+          "kk": "/ˈsɑkɪt/",
+          "pos": "陰性名詞",
+          "note": "在用電情境中 presa 指插座；這裡採英式常用的 socket。",
+          "hint": ""
+        },
+        {
+          "it": "non",
+          "en": "not",
+          "zh": "不",
+          "ipa": "/non/",
+          "kk": "/nɑt/",
+          "pos": "否定副詞",
+          "note": "放在動詞前面：non funziona。英文則用 does not work。",
+          "hint": ""
+        },
+        {
+          "it": "funziona",
+          "en": "works",
+          "zh": "運作、發揮作用",
+          "ipa": "/funˈtsjo.na/",
+          "kk": "/wɝks/",
+          "pos": "動詞・現在式第三人稱單數",
+          "note": "原形 funzionare。主詞 questa presa 是單數，使用 funziona。",
+          "hint": ""
+        },
+        {
+          "it": "bene",
+          "en": "properly",
+          "zh": "良好地、正常地",
+          "ipa": "/ˈbɛ.ne/",
+          "kk": "/ˈprɑpɚlɪ/",
+          "pos": "副詞",
+          "note": "non funziona bene 表示運作不佳，不一定代表完全不能使用。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-18",
+      "kk": "/ðɪs ˈsɑkɪt dʌz nɑt wɝk ˈprɑpɚlɪ/"
+    },
     {
       "id": 52,
       "topic": "住宿生活",
