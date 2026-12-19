@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-18T02:54:19.913Z",
+  "updatedAt": "2026-12-19T02:50:37.309Z",
   "days": [
+    {
+      "id": 54,
+      "topic": "旅行生活",
+      "title": "詢問旅館附近的洗衣店",
+      "it": "C'è una lavanderia vicino all'albergo?",
+      "en": "Is there a laundry near the hotel?",
+      "zh": "旅館附近有洗衣店嗎？",
+      "pronunciation": "/tʃɛ ˈu.na la.van.deˈri.a viˈtʃi.no al.lalˈbɛr.ɡo/",
+      "words": [
+        {
+          "it": "C'è",
+          "en": "is there",
+          "zh": "有……嗎",
+          "ipa": "/tʃɛ/",
+          "kk": "/ɪz ðɛr/",
+          "pos": "存在句型",
+          "note": "c’è 表示「有」。加上疑問語調與問號，就能詢問某處是否有一個地方。",
+          "hint": ""
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一間",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "不定冠詞・陰性單數",
+          "note": "lavanderia 是陰性單數名詞，搭配 una。",
+          "hint": ""
+        },
+        {
+          "it": "lavanderia",
+          "en": "laundry",
+          "zh": "洗衣店",
+          "ipa": "/la.van.deˈri.a/",
+          "kk": "/ˈlɔndrɪ/",
+          "pos": "陰性名詞",
+          "note": "可指洗衣店。是否為自助洗衣店、營業時間與服務項目需另行詢問。",
+          "hint": ""
+        },
+        {
+          "it": "vicino",
+          "en": "near",
+          "zh": "在……附近",
+          "ipa": "/viˈtʃi.no/",
+          "kk": "/nɪr/",
+          "pos": "副詞・位置片語的一部分",
+          "note": "vicino a 表示靠近某處；後接定冠詞時，a 與冠詞會縮合。",
+          "hint": ""
+        },
+        {
+          "it": "all'albergo",
+          "en": "the hotel",
+          "zh": "旅館（接在 vicino 後）",
+          "ipa": "/al.lalˈbɛr.ɡo/",
+          "kk": "/ðə hoˈtɛl/",
+          "pos": "介詞與冠詞縮合＋名詞",
+          "note": "albergo 是以母音開頭的陽性名詞；a＋l’albergo 變成 all’albergo。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-19",
+      "kk": "/ɪz ðɛr ə ˈlɔndrɪ nɪr ðə hoˈtɛl/"
+    },
     {
       "id": 53,
       "topic": "住宿生活",
