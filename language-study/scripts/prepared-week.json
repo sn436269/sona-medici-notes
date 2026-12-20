@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2026-12-20",
+  "preparedThrough": "2026-12-27",
   "days": [
     {
       "id": 28,
@@ -1765,6 +1765,447 @@
       ],
       "date": "2026-12-20",
       "kk": "/haʊ mʌtʃ dʌz ɪt kɔst tə wɑʃ ðɪs ʃɝt/"
+    },
+    {
+      "id": 56,
+      "topic": "旅行生活",
+      "title": "請協助叫計程車",
+      "it": "Può chiamare un taxi per favore?",
+      "en": "Could you call a taxi, please?",
+      "zh": "可以請您幫忙叫一輛計程車嗎？",
+      "pronunciation": "/pwɔ kjaˈma.re un ˈtak.si per faˈvo.re/",
+      "words": [
+        {
+          "it": "Può",
+          "en": "could you",
+          "zh": "您可以",
+          "ipa": "/pwɔ/",
+          "kk": "/kʊd ju/",
+          "pos": "動詞・禮貌請求",
+          "note": "potere 的第三人稱單數，對不熟悉的人使用禮貌稱呼 Lei。",
+          "hint": ""
+        },
+        {
+          "it": "chiamare",
+          "en": "call",
+          "zh": "叫、打電話",
+          "ipa": "/kjaˈma.re/",
+          "kk": "/kɔl/",
+          "pos": "動詞原形",
+          "note": "接在 può 後維持原形；chiamare un taxi 是叫計程車。",
+          "hint": ""
+        },
+        {
+          "it": "un taxi",
+          "en": "a taxi",
+          "zh": "一輛計程車",
+          "ipa": "/un ˈtak.si/",
+          "kk": "/ə ˈtæksɪ/",
+          "pos": "名詞片語",
+          "note": "taxi 是陽性名詞，單複數字形相同。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "與 favore 合用成 per favore，整體表示請。",
+          "hint": ""
+        },
+        {
+          "it": "favore",
+          "en": "favour",
+          "zh": "幫忙、好意",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 是完整禮貌用語，不逐字翻成為了好意。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-21",
+      "kk": "/kʊd ju kɔl ə ˈtæksɪ pliz/"
+    },
+    {
+      "id": 57,
+      "topic": "旅行生活",
+      "title": "購買當地SIM卡",
+      "it": "Vorrei comprare una scheda SIM locale.",
+      "en": "I would like to buy a local SIM card.",
+      "zh": "我想買一張當地的SIM卡。",
+      "pronunciation": "/vorˈrɛi komˈpra.re ˈu.na ˈskɛ.da sim loˈka.le/",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "volere 的第一人稱單數條件式，用來禮貌表達需求。",
+          "hint": ""
+        },
+        {
+          "it": "comprare",
+          "en": "buy",
+          "zh": "購買",
+          "ipa": "/komˈpra.re/",
+          "kk": "/baɪ/",
+          "pos": "動詞原形",
+          "note": "接在 vorrei 後面使用動詞原形。",
+          "hint": ""
+        },
+        {
+          "it": "una scheda",
+          "en": "a card",
+          "zh": "一張卡",
+          "ipa": "/ˈu.na ˈskɛ.da/",
+          "kk": "/ə kɑrd/",
+          "pos": "陰性名詞片語",
+          "note": "scheda 是陰性，因此搭配 una。",
+          "hint": ""
+        },
+        {
+          "it": "SIM",
+          "en": "SIM",
+          "zh": "用戶識別卡",
+          "ipa": "/sim/",
+          "kk": "/sɪm/",
+          "pos": "縮寫",
+          "note": "scheda SIM 是手機使用的 SIM 卡；確認裝置是否支援實體卡。",
+          "hint": ""
+        },
+        {
+          "it": "locale",
+          "en": "local",
+          "zh": "當地的",
+          "ipa": "/loˈka.le/",
+          "kk": "/ˈlokəl/",
+          "pos": "形容詞",
+          "note": "在這裡修飾 scheda SIM；單數陰陽性皆用 locale。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-22",
+      "kk": "/aɪ wʊd laɪk tə baɪ ə ˈlokəl sɪm kɑrd/"
+    },
+    {
+      "id": 58,
+      "topic": "旅行生活",
+      "title": "遺失錢包",
+      "it": "Ho perso il mio portafoglio.",
+      "en": "I have lost my wallet.",
+      "zh": "我的錢包不見了。",
+      "pronunciation": "/ɔ ˈpɛr.so il ˈmi.o por.taˈfɔʎ.ʎo/",
+      "words": [
+        {
+          "it": "Ho",
+          "en": "I have",
+          "zh": "我有",
+          "ipa": "/ɔ/",
+          "kk": "/aɪ hæv/",
+          "pos": "助動詞",
+          "note": "avere 的第一人稱單數，在這裡幫助構成近過去時。",
+          "hint": ""
+        },
+        {
+          "it": "perso",
+          "en": "lost",
+          "zh": "弄丟了",
+          "ipa": "/ˈpɛr.so/",
+          "kk": "/lɔst/",
+          "pos": "過去分詞",
+          "note": "perdere 的過去分詞；ho perso 表示我弄丟了。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "義大利文一般會在所有格 mio 前保留定冠詞。",
+          "hint": ""
+        },
+        {
+          "it": "mio",
+          "en": "my",
+          "zh": "我的",
+          "ipa": "/ˈmi.o/",
+          "kk": "/maɪ/",
+          "pos": "所有格形容詞",
+          "note": "配合陽性單數 portafoglio 使用 mio。",
+          "hint": ""
+        },
+        {
+          "it": "portafoglio",
+          "en": "wallet",
+          "zh": "錢包",
+          "ipa": "/por.taˈfɔʎ.ʎo/",
+          "kk": "/ˈwɑlɪt/",
+          "pos": "陽性名詞",
+          "note": "重音在 fo；gli 的發音不同於英文字母 g。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-23",
+      "kk": "/aɪ hæv lɔst maɪ ˈwɑlɪt/"
+    },
+    {
+      "id": 59,
+      "topic": "旅行生活",
+      "title": "尋找最近的藥局",
+      "it": "Dove si trova la farmacia più vicina?",
+      "en": "Where is the nearest pharmacy?",
+      "zh": "最近的藥局在哪裡？",
+      "pronunciation": "/ˈdo.ve si ˈtrɔ.va la far.maˈtʃi.a pju vviˈtʃi.na/",
+      "words": [
+        {
+          "it": "Dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "詢問位置時放在句首。",
+          "hint": ""
+        },
+        {
+          "it": "si trova",
+          "en": "is located",
+          "zh": "位於",
+          "ipa": "/si ˈtrɔ.va/",
+          "kk": "/ɪz ˈloketɪd/",
+          "pos": "動詞片語",
+          "note": "trovarsi 的第三人稱單數，詢問地點在哪裡。",
+          "hint": ""
+        },
+        {
+          "it": "la farmacia",
+          "en": "the pharmacy",
+          "zh": "藥局",
+          "ipa": "/la far.maˈtʃi.a/",
+          "kk": "/ðə ˈfɑrməsɪ/",
+          "pos": "陰性名詞片語",
+          "note": "farmacia 的重音在 ci；cia 在這裡分讀 /tʃi.a/。",
+          "hint": ""
+        },
+        {
+          "it": "più",
+          "en": "more",
+          "zh": "更",
+          "ipa": "/pju/",
+          "kk": "/mɔr/",
+          "pos": "副詞",
+          "note": "與定冠詞及 vicina 合用，形成最近的意思。",
+          "hint": ""
+        },
+        {
+          "it": "vicina",
+          "en": "near",
+          "zh": "近的",
+          "ipa": "/viˈtʃi.na/",
+          "kk": "/nɪr/",
+          "pos": "形容詞・陰性單數",
+          "note": "配合陰性單數 farmacia；陽性單數是 vicino。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-24",
+      "kk": "/wɛr ɪz ðə ˈnɪrɪst ˈfɑrməsɪ/"
+    },
+    {
+      "id": 60,
+      "topic": "旅行生活",
+      "title": "緊急需要醫師",
+      "it": "Ho bisogno di un medico subito.",
+      "en": "I need a doctor immediately.",
+      "zh": "我現在立刻需要一位醫師。",
+      "pronunciation": "/ɔ biˈzoɲ.ɲo di un ˈmɛ.di.ko ˈsu.bi.to/",
+      "words": [
+        {
+          "it": "Ho bisogno",
+          "en": "I need",
+          "zh": "我需要",
+          "ipa": "/ɔ biˈzoɲ.ɲo/",
+          "kk": "/aɪ nid/",
+          "pos": "動詞片語",
+          "note": "avere bisogno di 是需要某人或某物的固定搭配。",
+          "hint": ""
+        },
+        {
+          "it": "di",
+          "en": "of",
+          "zh": "介系詞di",
+          "ipa": "/di/",
+          "kk": "/əv/",
+          "pos": "介系詞",
+          "note": "bisogno 後用 di 連接需要的人或事物；英語 need 後不加 of。",
+          "hint": ""
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一位",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "不定冠詞",
+          "note": "放在陽性單數名詞 medico 前。",
+          "hint": ""
+        },
+        {
+          "it": "medico",
+          "en": "doctor",
+          "zh": "醫師",
+          "ipa": "/ˈmɛ.di.ko/",
+          "kk": "/ˈdɑktɚ/",
+          "pos": "陽性名詞",
+          "note": "指醫師；也可以用醫師的姓名加上禮貌稱呼。",
+          "hint": ""
+        },
+        {
+          "it": "subito",
+          "en": "immediately",
+          "zh": "立刻",
+          "ipa": "/ˈsu.bi.to/",
+          "kk": "/ɪˈmidɪətlɪ/",
+          "pos": "副詞",
+          "note": "重音在第一音節；用來強調需要即時協助。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-25",
+      "kk": "/aɪ nid ə ˈdɑktɚ ɪˈmidɪətlɪ/"
+    },
+    {
+      "id": 61,
+      "topic": "旅行生活",
+      "title": "詢問隔天雨勢",
+      "it": "Domani ci sarà molta pioggia?",
+      "en": "Will there be a lot of rain tomorrow?",
+      "zh": "明天會下很多雨嗎？",
+      "pronunciation": "/doˈma.ni tʃi saˈra ˈmol.ta ˈpjɔd.dʒa/",
+      "words": [
+        {
+          "it": "Domani",
+          "en": "tomorrow",
+          "zh": "明天",
+          "ipa": "/doˈma.ni/",
+          "kk": "/təˈmɑro/",
+          "pos": "時間副詞",
+          "note": "可放句首或句尾，表示事情發生的時間。",
+          "hint": ""
+        },
+        {
+          "it": "ci",
+          "en": "there",
+          "zh": "那裡、存在用語ci",
+          "ipa": "/tʃi/",
+          "kk": "/ðɛr/",
+          "pos": "存在句小詞",
+          "note": "與 essere 搭配形成存在句，不宜單獨逐字翻譯。",
+          "hint": ""
+        },
+        {
+          "it": "sarà",
+          "en": "will be",
+          "zh": "將會是、將會有",
+          "ipa": "/saˈra/",
+          "kk": "/wɪl bi/",
+          "pos": "動詞・未來式",
+          "note": "essere 的第三人稱單數未來式；ci sarà 表示將會有。",
+          "hint": ""
+        },
+        {
+          "it": "molta",
+          "en": "a lot of",
+          "zh": "很多",
+          "ipa": "/ˈmol.ta/",
+          "kk": "/ə lɑt əv/",
+          "pos": "數量形容詞・陰性單數",
+          "note": "pioggia 在這裡作不可數概念，使用陰性單數 molta。",
+          "hint": ""
+        },
+        {
+          "it": "pioggia",
+          "en": "rain",
+          "zh": "雨",
+          "ipa": "/ˈpjɔd.dʒa/",
+          "kk": "/ren/",
+          "pos": "陰性名詞",
+          "note": "重音在第一音節；gg 讀成較長的 /dʒ/。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-26",
+      "kk": "/wɪl ðɛr bi ə lɑt əv ren təˈmɑro/"
+    },
+    {
+      "id": 62,
+      "topic": "旅行生活",
+      "title": "請對方寫下地址",
+      "it": "Può scrivere questo indirizzo qui?",
+      "en": "Could you write this address here?",
+      "zh": "可以請您把這個地址寫在這裡嗎？",
+      "pronunciation": "/pwɔ ˈskri.ve.re ˈkwɛs.to in.diˈrit.tso kwi/",
+      "words": [
+        {
+          "it": "Può",
+          "en": "could you",
+          "zh": "您可以",
+          "ipa": "/pwɔ/",
+          "kk": "/kʊd ju/",
+          "pos": "動詞・禮貌請求",
+          "note": "用 Lei 的動詞形式禮貌請對方協助。",
+          "hint": ""
+        },
+        {
+          "it": "scrivere",
+          "en": "write",
+          "zh": "書寫",
+          "ipa": "/ˈskri.ve.re/",
+          "kk": "/raɪt/",
+          "pos": "動詞原形",
+          "note": "在 può 後使用動詞原形，重音在 scri。",
+          "hint": ""
+        },
+        {
+          "it": "questo",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.to/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陽性單數",
+          "note": "修飾陽性單數 indirizzo。",
+          "hint": ""
+        },
+        {
+          "it": "indirizzo",
+          "en": "address",
+          "zh": "地址",
+          "ipa": "/in.diˈrit.tso/",
+          "kk": "/əˈdrɛs/",
+          "pos": "陽性名詞",
+          "note": "在這裡指街道地址，也可用於電子郵件地址。",
+          "hint": ""
+        },
+        {
+          "it": "qui",
+          "en": "here",
+          "zh": "這裡",
+          "ipa": "/kwi/",
+          "kk": "/hɪr/",
+          "pos": "地點副詞",
+          "note": "可配合指著紙張，請對方在指定位置寫下。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-27",
+      "kk": "/kʊd ju raɪt ðɪs əˈdrɛs hɪr/"
     }
   ]
 }

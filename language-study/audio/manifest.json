@@ -2152,7 +2152,267 @@
       "generatedAt": "2026-12-13T02:15:44.727Z",
       "seconds": 2.1875,
       "sha256": "0dee472ae9fbd97b7ca48406af8d9356513ce2e33c083d888c1cd4206da5f229"
+    },
+    "una scheda": {
+      "provider": "Lara Translate",
+      "it": "audio/it-2da9006981fcd9e81a10.m4a",
+      "text": "una scheda",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:39.017Z",
+      "seconds": 1.82,
+      "sha256": "84268c8e9674cb1d50ea2e6a8de46978e10e207ca83b81ba5a5d11a9075d13af"
+    },
+    "un taxi": {
+      "provider": "Lara Translate",
+      "it": "audio/it-ad4144cf2e9ed198f859.m4a",
+      "text": "un taxi",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:39.019Z",
+      "seconds": 1.82,
+      "sha256": "fe2fe182c77b1e689272a758fb237a776971553724882f41fd1b555e8ecbd875"
+    },
+    "chiamare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9dc3c3e4b0144be12d15.m4a",
+      "text": "chiamare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:39.019Z",
+      "seconds": 1.82,
+      "sha256": "04fa16ddc35987abe6993306f7f07e9a3e6a8843ae183bb71e748a1600ccc08f"
+    },
+    "sim": {
+      "provider": "Lara Translate",
+      "it": "audio/it-3fa6de293d5f3be00012.m4a",
+      "text": "SIM",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:41.061Z",
+      "seconds": 0.8,
+      "sha256": "869ff433b928f5999f5d335fd47b5a639b40a9f8528126a795415148630cf7fb"
+    },
+    "perso": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1c59c816340187e48ccf.m4a",
+      "text": "perso",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:41.236Z",
+      "seconds": 1.82,
+      "sha256": "89debe3f5e1125d6fb21d04acdd2d59d8be9f09c3fe378d0585c164264a77967"
+    },
+    "locale": {
+      "provider": "Lara Translate",
+      "it": "audio/it-c7ab935246fa118e471b.m4a",
+      "text": "locale",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:41.266Z",
+      "seconds": 1.82,
+      "sha256": "d6a2dd70f8aca0d4b67b72ae62ef57517c4dc2356a8e07bb1797e9d05598a6b6"
+    },
+    "mio": {
+      "provider": "Lara Translate",
+      "it": "audio/it-098dd0923dc7cf9e6abd.m4a",
+      "text": "mio",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:43.205Z",
+      "seconds": 0.7625,
+      "sha256": "478f523214c5482bb32035c2ed5c10c40cd76e485543afd71cede75eca27289f"
+    },
+    "portafoglio": {
+      "provider": "Lara Translate",
+      "it": "audio/it-0aabf55b6001e33d5b1b.m4a",
+      "text": "portafoglio",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:43.529Z",
+      "seconds": 1.82,
+      "sha256": "d75e2ef552c21d57dea73c0b282e2ebb3fdd228c688eaaff19983f9276c33cf4"
+    },
+    "si trova": {
+      "provider": "Lara Translate",
+      "it": "audio/it-acf7db39e92afdae975e.m4a",
+      "text": "si trova",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:43.548Z",
+      "seconds": 1.82,
+      "sha256": "702b85120deb881fa2039e97f3d40e06ef80d30dfdfa8671801d9ab9d7590724"
+    },
+    "la farmacia": {
+      "provider": "Lara Translate",
+      "it": "audio/it-dfa7cc31488537b0f274.m4a",
+      "text": "la farmacia",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:45.594Z",
+      "seconds": 1.82,
+      "sha256": "9849fc7773ed9f49e93346d1d55d0e17760bceae5b5c54291eeec9f98ea7fd2a"
+    },
+    "medico": {
+      "provider": "Lara Translate",
+      "it": "audio/it-907c36a9f4058b93b8ab.m4a",
+      "text": "medico",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:45.849Z",
+      "seconds": 1.82,
+      "sha256": "809d4edd4fbd9745ad664453e47c9604465eec28981d4e8ad2a3abf53977cb6d"
+    },
+    "ho bisogno": {
+      "provider": "Lara Translate",
+      "it": "audio/it-4230c845a6a01ee4d7fd.m4a",
+      "text": "Ho bisogno",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:45.922Z",
+      "seconds": 1.82,
+      "sha256": "58c08b7a8e4cfb149602bf2e23212f9cf5e000b840c471fe75069b594c28d323"
+    },
+    "ci": {
+      "provider": "Lara Translate",
+      "it": "audio/it-bbee6fa62e7b702fbb97.m4a",
+      "text": "ci",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:47.861Z",
+      "seconds": 0.6125,
+      "sha256": "c81208e5c7e927270e0f0ec642088ef2cfb02c2b284b767229e7505b315590a5"
+    },
+    "subito": {
+      "provider": "Lara Translate",
+      "it": "audio/it-14f67d070d7f8ca67cb1.m4a",
+      "text": "subito",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:47.876Z",
+      "seconds": 1.82,
+      "sha256": "333aadf7d00b09b3d14d9b14484848ed631a5c3f117bbe0a95f2652d2821d889"
+    },
+    "sara": {
+      "provider": "Lara Translate",
+      "it": "audio/it-98ba58d8aed7d9341c63.m4a",
+      "text": "sarà",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:48.242Z",
+      "seconds": 1.82,
+      "sha256": "c9f689f4bd9802cc562a6ad77fa998c4a778671af0a1a751cc1cf9feb18e68e6"
+    },
+    "molta": {
+      "provider": "Lara Translate",
+      "it": "audio/it-98d1220408586d14abf8.m4a",
+      "text": "molta",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:50.394Z",
+      "seconds": 1.82,
+      "sha256": "41cb2b1b7f4d467c98eeacbd39ddf548e91512135b4b8a47e41f4c3453335e2e"
+    },
+    "pioggia": {
+      "provider": "Lara Translate",
+      "it": "audio/it-0b30d02c9179917d420f.m4a",
+      "text": "pioggia",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:50.479Z",
+      "seconds": 1.82,
+      "sha256": "72eea9a43c11b2b21f1be7fde80f9decb5310df354402629cc75eae521645d14"
+    },
+    "scrivere": {
+      "provider": "Lara Translate",
+      "it": "audio/it-f72e3e06703f7cf53eb2.m4a",
+      "text": "scrivere",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:50.855Z",
+      "seconds": 1.82,
+      "sha256": "7ac8666f7b2d53711dd5a45a36a36976de23657cb4a153536bc25d7ca34f87c8"
+    },
+    "indirizzo": {
+      "provider": "Lara Translate",
+      "it": "audio/it-227a399bd6d5e50ef027.m4a",
+      "text": "indirizzo",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:52.886Z",
+      "seconds": 1.82,
+      "sha256": "004385918e73ae621e391bad05f835841e25d440d7133dd3beccc56491931c40"
+    },
+    "puo chiamare un taxi per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-7e9ad08cdb1c4816ec0a.m4a",
+      "text": "Può chiamare un taxi per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:52.926Z",
+      "seconds": 1.8375,
+      "sha256": "99c0cc32981eeafcc7197e6191ef4fb637e58dd761fdcc24b360867f38270728"
+    },
+    "vorrei comprare una scheda sim locale.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-5ddff35b90950827ffd0.m4a",
+      "text": "Vorrei comprare una scheda SIM locale.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:53.316Z",
+      "seconds": 2.45,
+      "sha256": "48039136970173e2df988f380ea92cdb6dbe9e32035adc1a5bf1475b1d223d14"
+    },
+    "ho perso il mio portafoglio.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9f19c306b2877414e8b5.m4a",
+      "text": "Ho perso il mio portafoglio.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:55.544Z",
+      "seconds": 1.9,
+      "sha256": "ffceddf72fc0a55c14cef5afc99e61b21b7915f546d83eb4899b2ca30a3e367d"
+    },
+    "dove si trova la farmacia piu vicina?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-64f8257af231797df95d.m4a",
+      "text": "Dove si trova la farmacia più vicina?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:55.596Z",
+      "seconds": 2.2875,
+      "sha256": "7e49903d1c89703bab748ded186e83ecbd4244070644f870062ee209e9a96a5e"
+    },
+    "ho bisogno di un medico subito.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-c46ffa25c5c73e9b6028.m4a",
+      "text": "Ho bisogno di un medico subito.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:56.627Z",
+      "seconds": 1.975,
+      "sha256": "47c58eb29db39b1778826031e8c1698fc54d3686e2089b1165185a265c96ef36"
+    },
+    "domani ci sara molta pioggia?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-5d5ccb48ab94e8a9d18d.m4a",
+      "text": "Domani ci sarà molta pioggia?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:57.801Z",
+      "seconds": 1.8875,
+      "sha256": "cf0cf0312f1b2fbe3e7a2e5375afe9690f6f064161b0a40607f649ea069f2141"
+    },
+    "puo scrivere questo indirizzo qui?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-5ebe1ecbaecc5a667ced.m4a",
+      "text": "Può scrivere questo indirizzo qui?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-19T18:08:57.846Z",
+      "seconds": 2,
+      "sha256": "7fa45722290ae694d9ec118d17d015e0e4dba5c82077409d49d656d6adff2fc4"
     }
   },
-  "updatedAt": "2026-12-13T02:15:44.728Z"
+  "updatedAt": "2026-12-19T18:08:57.846Z"
 }

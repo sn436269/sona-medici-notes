@@ -1,0 +1,618 @@
+{
+  "version": 1,
+  "title": "情境練習",
+  "cards": [
+    {
+      "id": "conversation-001",
+      "topic": "日常互動",
+      "role": "提問",
+      "prompt": "朋友正在吃飯，你想問他需不需要多一點時間，並表示不用急。",
+      "answers": [
+        {
+          "en": "Would you like more time? Take your time eating.",
+          "zh": "你需要多一點時間嗎？慢慢吃。"
+        },
+        {
+          "en": "There is no rush. Enjoy your meal.",
+          "zh": "不用急，慢慢享用。"
+        }
+      ],
+      "hint": "take your time 是不用急；不必逐字翻成「吃得很慢」。"
+    },
+    {
+      "id": "conversation-002",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "對方問你為什麼想知道那件事。你其實只是好奇，沒有別的意思。",
+      "answers": [
+        {
+          "en": "I was just curious.",
+          "zh": "我只是好奇。"
+        },
+        {
+          "en": "I just wanted to know, that is all.",
+          "zh": "我只是想知道，僅此而已。"
+        }
+      ],
+      "hint": "用 just 降低語氣的強度。"
+    },
+    {
+      "id": "conversation-003",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "朋友說今天無法參加活動。你想表達覺得很可惜。",
+      "answers": [
+        {
+          "en": "What a pity!",
+          "zh": "真可惜！"
+        },
+        {
+          "en": "That is a shame.",
+          "zh": "真可惜。"
+        }
+      ],
+      "hint": "pity 和 shame 在這個情境都能表達惋惜。"
+    },
+    {
+      "id": "conversation-004",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "朋友推薦一款飲料，但你一點也不喜歡。請自然表達你的感受。",
+      "answers": [
+        {
+          "en": "I do not like it at all.",
+          "zh": "我一點也不喜歡。"
+        },
+        {
+          "en": "It is really not my thing.",
+          "zh": "這真的不是我喜歡的類型。"
+        }
+      ],
+      "hint": "not … at all 表示完全不；談偏好也可以用 not my thing。"
+    },
+    {
+      "id": "conversation-005",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "你暫時不能通話，想告訴朋友等一下會回電。",
+      "answers": [
+        {
+          "en": "I will call you back soon.",
+          "zh": "我很快會回電給你。"
+        },
+        {
+          "en": "Can I call you back in a little while?",
+          "zh": "我可以過一會兒再回電給你嗎？"
+        }
+      ],
+      "hint": "call someone back 表示回電。"
+    },
+    {
+      "id": "conversation-006",
+      "topic": "日常互動",
+      "role": "提問",
+      "prompt": "你準備了一個驚喜，想先問朋友要不要提前知道內容。",
+      "answers": [
+        {
+          "en": "Do you want me to spoil the surprise?",
+          "zh": "你要我提前揭曉驚喜嗎？"
+        },
+        {
+          "en": "Would you like to know the surprise now?",
+          "zh": "你現在就想知道這個驚喜嗎？"
+        }
+      ],
+      "hint": "spoil the surprise 是提前揭曉驚喜，不是把事情弄壞。"
+    },
+    {
+      "id": "conversation-007",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "有人問你今天為什麼心情不好，你想說自己醒來時就有點不高興。",
+      "answers": [
+        {
+          "en": "I woke up a little bit grumpy.",
+          "zh": "我醒來時有點不高興。"
+        },
+        {
+          "en": "I was in a bad mood when I woke up.",
+          "zh": "我醒來的時候心情不好。"
+        }
+      ],
+      "hint": "woke up 是 wake up 的過去式；grumpy 指脾氣有些不好的。"
+    },
+    {
+      "id": "conversation-008",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "朋友告訴你一件事是假的，你剛才完全相信了。請說你被騙了。",
+      "answers": [
+        {
+          "en": "I did not know. I was tricked!",
+          "zh": "我不知道，我被騙了！"
+        },
+        {
+          "en": "You fooled me!",
+          "zh": "你騙到我了！"
+        }
+      ],
+      "hint": "已經發生的事用 was tricked；不要用 I am tricked 來描述剛才。"
+    },
+    {
+      "id": "conversation-009",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "大家早就知道某件事，卻一直沒有告訴你。請表達自己被蒙在鼓裡。",
+      "answers": [
+        {
+          "en": "I was kept in the dark.",
+          "zh": "我被蒙在鼓裡。"
+        },
+        {
+          "en": "Nobody told me what was going on.",
+          "zh": "沒有人告訴我發生了什麼事。"
+        }
+      ],
+      "hint": "慣用語是 kept in the dark；不是 behind the light。"
+    },
+    {
+      "id": "conversation-010",
+      "topic": "日常互動",
+      "role": "回答",
+      "prompt": "朋友一直稱讚你，你有點害羞，想說自己臉紅了。",
+      "answers": [
+        {
+          "en": "You are making me blush.",
+          "zh": "你讓我臉紅了。"
+        },
+        {
+          "en": "I am blushing!",
+          "zh": "我臉紅了！"
+        }
+      ],
+      "hint": "blush 是因害羞或不好意思而臉紅。"
+    },
+    {
+      "id": "conversation-011",
+      "topic": "朋友與關係",
+      "role": "回答",
+      "prompt": "朋友說很期待下次見面。你也有相同的感受，想簡短回應。",
+      "answers": [
+        {
+          "en": "Same here. I am looking forward to it too.",
+          "zh": "我也是，我也很期待。"
+        },
+        {
+          "en": "Me too. I cannot wait to see you.",
+          "zh": "我也是，真想趕快見到你。"
+        }
+      ],
+      "hint": "same here 可以回應相同的感受；期待用 look forward to。"
+    },
+    {
+      "id": "conversation-012",
+      "topic": "朋友與關係",
+      "role": "提問",
+      "prompt": "你想知道朋友對未來見面的計畫是否感到開心。",
+      "answers": [
+        {
+          "en": "Are you happy that we might meet one day?",
+          "zh": "想到有一天我們可能會見面，你開心嗎？"
+        },
+        {
+          "en": "Are you excited about meeting in person?",
+          "zh": "你對親自見面感到期待嗎？"
+        }
+      ],
+      "hint": "might 表示可能；meeting in person 是親自見面。"
+    },
+    {
+      "id": "conversation-013",
+      "topic": "朋友與關係",
+      "role": "回答",
+      "prompt": "朋友最近覺得孤單。你想鼓勵他，說你們可以互相支持、一起度過。",
+      "answers": [
+        {
+          "en": "We will get through it and help each other.",
+          "zh": "我們會一起度過，也會互相幫助。"
+        },
+        {
+          "en": "We can support each other when things get difficult.",
+          "zh": "遇到困難時，我們可以互相支持。"
+        }
+      ],
+      "hint": "get through it 表示撐過或度過一段困難。"
+    },
+    {
+      "id": "conversation-014",
+      "topic": "朋友與關係",
+      "role": "回答",
+      "prompt": "一位朋友的話讓你受傷了，你想清楚但不責怪地說明感受。",
+      "answers": [
+        {
+          "en": "What you said hurt me.",
+          "zh": "你說的話讓我受傷了。"
+        },
+        {
+          "en": "I felt hurt by that comment.",
+          "zh": "那句話讓我覺得受傷。"
+        }
+      ],
+      "hint": "說明自己的感受即可，不必把對方描述成危險的人。"
+    },
+    {
+      "id": "conversation-015",
+      "topic": "朋友與關係",
+      "role": "回答",
+      "prompt": "聊天結束前，你想自然地祝朋友晚安、睡得好。",
+      "answers": [
+        {
+          "en": "Good night. Sleep well and sweet dreams.",
+          "zh": "晚安，祝你好眠，做個好夢。"
+        },
+        {
+          "en": "Have a good night and sleep well.",
+          "zh": "晚安，睡個好覺。"
+        }
+      ],
+      "hint": "sleep well 和 sweet dreams 都是自然的祝福。"
+    },
+    {
+      "id": "conversation-016",
+      "topic": "工作與家庭",
+      "role": "提問",
+      "prompt": "你想認識新朋友的工作，不假設他從事任何特定職業。",
+      "answers": [
+        {
+          "en": "What do you do for work?",
+          "zh": "你從事什麼工作？"
+        },
+        {
+          "en": "What kind of work do you do?",
+          "zh": "你的工作性質是什麼？"
+        }
+      ],
+      "hint": "用 work 作一般問法，不需要猜測對方的職業。"
+    },
+    {
+      "id": "conversation-017",
+      "topic": "工作與家庭",
+      "role": "回答",
+      "prompt": "對方問你以前的工作。練習以「協助長者日常生活」描述工作內容，不必說出真實年資。",
+      "answers": [
+        {
+          "en": "I used to help older people with their daily living.",
+          "zh": "我以前協助長者的日常生活。"
+        },
+        {
+          "en": "My work involved helping older people with everyday tasks.",
+          "zh": "我的工作包括協助長者處理日常事務。"
+        }
+      ],
+      "hint": "help someone with something；used to 表示過去做過、現在未必還做。"
+    },
+    {
+      "id": "conversation-018",
+      "topic": "工作與家庭",
+      "role": "提問",
+      "prompt": "朋友最近工作很忙。你想關心他是否承受很多壓力。",
+      "answers": [
+        {
+          "en": "Are you under a lot of pressure at work?",
+          "zh": "你的工作壓力很大嗎？"
+        },
+        {
+          "en": "Has work been stressful lately?",
+          "zh": "最近工作讓你壓力很大嗎？"
+        }
+      ],
+      "hint": "under pressure 是承受壓力；stressful 形容令人有壓力的事情。"
+    },
+    {
+      "id": "conversation-019",
+      "topic": "工作與家庭",
+      "role": "回答",
+      "prompt": "有人問你希望怎麼教育孩子。你想說，希望把孩子教養成善良的人。",
+      "answers": [
+        {
+          "en": "I want to raise my child to be a good person.",
+          "zh": "我希望把孩子教養成一個好人。"
+        },
+        {
+          "en": "I want to teach my child to be kind.",
+          "zh": "我想教孩子善待別人。"
+        }
+      ],
+      "hint": "raise someone to be …；不要漏掉 to be。"
+    },
+    {
+      "id": "conversation-020",
+      "topic": "興趣與休閒",
+      "role": "提問",
+      "prompt": "你想知道新朋友以前有沒有玩過某款遊戲。可以用文件裡的遊戲名稱作例子。",
+      "answers": [
+        {
+          "en": "Did you use to play League of Legends?",
+          "zh": "你以前有玩英雄聯盟嗎？"
+        },
+        {
+          "en": "Have you ever played League of Legends?",
+          "zh": "你有玩過英雄聯盟嗎？"
+        }
+      ],
+      "hint": "第一句問以前的習慣；第二句問是否有過經驗，兩種都能開啟話題。"
+    },
+    {
+      "id": "conversation-021",
+      "topic": "興趣與休閒",
+      "role": "回答",
+      "prompt": "朋友問你最近在學什麼新技能。情境設定：你正在學潛水。",
+      "answers": [
+        {
+          "en": "I am learning to dive.",
+          "zh": "我正在學潛水。"
+        },
+        {
+          "en": "I have started taking diving lessons.",
+          "zh": "我開始上潛水課了。"
+        }
+      ],
+      "hint": "learn to 加動詞原形；diving lessons 是潛水課。"
+    },
+    {
+      "id": "conversation-022",
+      "topic": "興趣與休閒",
+      "role": "提問",
+      "prompt": "你看到朋友分享游泳照片，想接著問他是不是喜歡游泳。",
+      "answers": [
+        {
+          "en": "I see that you like swimming. Do you swim often?",
+          "zh": "我看你很喜歡游泳，你常游嗎？"
+        },
+        {
+          "en": "Do you enjoy swimming?",
+          "zh": "你喜歡游泳嗎？"
+        }
+      ],
+      "hint": "like 或 enjoy 後可接 swimming。"
+    },
+    {
+      "id": "conversation-023",
+      "topic": "飲食與旅行",
+      "role": "提問",
+      "prompt": "你在店裡選餐點，想問有沒有比較健康的選擇。",
+      "answers": [
+        {
+          "en": "Do you have any healthy options?",
+          "zh": "你們有健康一點的選擇嗎？"
+        },
+        {
+          "en": "Are there any healthier choices on the menu?",
+          "zh": "菜單上有比較健康的選擇嗎？"
+        }
+      ],
+      "hint": "options 與 choices 都是選擇；比較時可用 healthier。"
+    },
+    {
+      "id": "conversation-024",
+      "topic": "飲食與旅行",
+      "role": "回答",
+      "prompt": "朋友問你通常會點什麼甜點口味。練習回答巧克力榛果口味。",
+      "answers": [
+        {
+          "en": "I usually have the chocolate hazelnut one.",
+          "zh": "我通常點巧克力榛果口味的。"
+        },
+        {
+          "en": "Chocolate hazelnut is my usual choice.",
+          "zh": "巧克力榛果是我通常的選擇。"
+        }
+      ],
+      "hint": "one 代替已經提過的甜點，不是指數字一。"
+    },
+    {
+      "id": "conversation-025",
+      "topic": "飲食與旅行",
+      "role": "回答",
+      "prompt": "你吃到一道外觀與口感都很精緻的甜點，想簡短稱讚。",
+      "answers": [
+        {
+          "en": "What a delicate dessert!",
+          "zh": "好精緻的甜點！"
+        },
+        {
+          "en": "This dessert is beautifully made.",
+          "zh": "這道甜點做得很精美。"
+        }
+      ],
+      "hint": "dessert 是甜點，重音在後面；別和 desert 沙漠混淆。"
+    },
+    {
+      "id": "conversation-026",
+      "topic": "飲食與旅行",
+      "role": "提問",
+      "prompt": "你想知道朋友家距離父母家有多遠。",
+      "answers": [
+        {
+          "en": "How far is your place from your parents' house?",
+          "zh": "你家離你父母家有多遠？"
+        },
+        {
+          "en": "How far away do your parents live?",
+          "zh": "你父母住在多遠的地方？"
+        }
+      ],
+      "hint": "how far 問距離；parents 的所有格是 parents'。"
+    },
+    {
+      "id": "conversation-027",
+      "topic": "飲食與旅行",
+      "role": "提問",
+      "prompt": "你想知道去朋友父母家要花多少時間，而不是問公里數。",
+      "answers": [
+        {
+          "en": "How long does it take to get to your parents' house?",
+          "zh": "到你父母家需要多久？"
+        },
+        {
+          "en": "How long is the journey to your parents' place?",
+          "zh": "去你父母家這段路程要多久？"
+        }
+      ],
+      "hint": "how long 問時間；take 在這裡表示需要花費。"
+    },
+    {
+      "id": "conversation-028",
+      "topic": "飲食與旅行",
+      "role": "回答",
+      "prompt": "朋友問你父母住得遠不遠。練習情境：車程大約一小時，這不是你的真實住址資訊。",
+      "answers": [
+        {
+          "en": "My parents live about an hour away.",
+          "zh": "我父母住在大約一小時路程的地方。"
+        },
+        {
+          "en": "It takes about an hour to get there.",
+          "zh": "到那裡大約要一小時。"
+        }
+      ],
+      "hint": "about 是大約；hour 的 h 不發音，所以用 an hour。"
+    },
+    {
+      "id": "conversation-029",
+      "topic": "金錢與時間",
+      "role": "提問",
+      "prompt": "你想問一瑞典克朗相當於多少新台幣，不假設任何即時匯率。",
+      "answers": [
+        {
+          "en": "How much is one Swedish krona in Taiwan dollars?",
+          "zh": "一瑞典克朗等於多少新台幣？"
+        },
+        {
+          "en": "What is the exchange rate between the Swedish krona and the Taiwan dollar?",
+          "zh": "瑞典克朗和新台幣的匯率是多少？"
+        }
+      ],
+      "hint": "這裡練習問法，不提供或假設目前的匯率。"
+    },
+    {
+      "id": "conversation-030",
+      "topic": "金錢與時間",
+      "role": "回答",
+      "prompt": "朋友報了一個外幣價格。你想說，讓你先換算成新台幣。",
+      "answers": [
+        {
+          "en": "Let me convert that into Taiwan dollars.",
+          "zh": "讓我把那個金額換算成新台幣。"
+        },
+        {
+          "en": "I will work out how much that is in Taiwan dollars.",
+          "zh": "我來算一下那相當於多少新台幣。"
+        }
+      ],
+      "hint": "convert A into B 是把 A 換算成 B。"
+    },
+    {
+      "id": "conversation-031",
+      "topic": "金錢與時間",
+      "role": "提問",
+      "prompt": "你與朋友住在不同時區，想問彼此有多少時差。",
+      "answers": [
+        {
+          "en": "What is the time difference between us?",
+          "zh": "我們之間的時差是多少？"
+        },
+        {
+          "en": "How many hours apart are our time zones?",
+          "zh": "我們的時區相差幾小時？"
+        }
+      ],
+      "hint": "time difference 是時差；不需要公開彼此所在城市。"
+    },
+    {
+      "id": "conversation-032",
+      "topic": "語言與媒體",
+      "role": "回答",
+      "prompt": "朋友說學語言時聽起來都很平，你想提醒他要習慣這個語言的語調。",
+      "answers": [
+        {
+          "en": "You have to get used to the intonation of the language.",
+          "zh": "你需要習慣這個語言的語調。"
+        },
+        {
+          "en": "Try to become familiar with how the language rises and falls.",
+          "zh": "試著熟悉這個語言的語音起伏。"
+        }
+      ],
+      "hint": "get used to 後接名詞或動名詞；intonation 是語調。"
+    },
+    {
+      "id": "conversation-033",
+      "topic": "語言與媒體",
+      "role": "回答",
+      "prompt": "朋友想增加接觸英文的機會。你建議他讓自己沉浸在英文環境裡。",
+      "answers": [
+        {
+          "en": "Try to immerse yourself in an English-speaking environment.",
+          "zh": "試著讓自己沉浸在英語環境中。"
+        },
+        {
+          "en": "Surround yourself with English as much as possible.",
+          "zh": "盡可能讓自己多接觸英文。"
+        }
+      ],
+      "hint": "immerse yourself in 比 make yourself to soak 更自然。"
+    },
+    {
+      "id": "conversation-034",
+      "topic": "語言與媒體",
+      "role": "回答",
+      "prompt": "你們聊到很多年以後的網路平台。你想說某個平台到時可能已經不存在。",
+      "answers": [
+        {
+          "en": "Maybe that platform will not exist by then.",
+          "zh": "到那時候，那個平台可能已經不存在了。"
+        },
+        {
+          "en": "That platform might be gone by then.",
+          "zh": "那個平台到時可能就不在了。"
+        }
+      ],
+      "hint": "談未來用 will not 或 might；by then 是到那時候。"
+    },
+    {
+      "id": "conversation-035",
+      "topic": "語言與媒體",
+      "role": "回答",
+      "prompt": "有人問這群人為什麼來幫忙。你想說他們只是自願來協助。",
+      "answers": [
+        {
+          "en": "They just want to volunteer to help out.",
+          "zh": "他們只是想自願來幫忙。"
+        },
+        {
+          "en": "They are volunteering to lend a hand.",
+          "zh": "他們自願來幫忙。"
+        }
+      ],
+      "hint": "volunteer 可直接當動詞；不說 want to be volunteer。"
+    },
+    {
+      "id": "conversation-036",
+      "topic": "朋友與關係",
+      "role": "回答",
+      "prompt": "朋友們正在比較交友圈。你想說自己的朋友數量比對方少，語氣保持平和。",
+      "answers": [
+        {
+          "en": "I have fewer friends than you do.",
+          "zh": "我的朋友比你少。"
+        },
+        {
+          "en": "You have more friends than I do.",
+          "zh": "你的朋友比我多。"
+        }
+      ],
+      "hint": "friends 可數，較標準的說法用 fewer，不用 less。"
+    }
+  ]
+}
