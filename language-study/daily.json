@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-19T02:50:37.309Z",
+  "updatedAt": "2026-12-20T02:33:28.788Z",
   "days": [
+    {
+      "id": 55,
+      "topic": "旅行生活",
+      "title": "詢問洗襯衫的費用",
+      "it": "Quanto costa lavare questa camicia?",
+      "en": "How much does it cost to wash this shirt?",
+      "zh": "洗這件襯衫要多少錢？",
+      "pronunciation": "/ˈkwan.to ˈkɔs.ta laˈva.re ˈkwɛs.ta kaˈmi.tʃa/",
+      "words": [
+        {
+          "it": "Quanto",
+          "en": "how much",
+          "zh": "多少錢",
+          "ipa": "/ˈkwan.to/",
+          "kk": "/haʊ mʌtʃ/",
+          "pos": "疑問副詞",
+          "note": "Quanto costa…? 是詢問費用的常用句型；這裡詢問洗衣服務的價格。",
+          "hint": ""
+        },
+        {
+          "it": "costa",
+          "en": "costs",
+          "zh": "花費、價格是",
+          "ipa": "/ˈkɔs.ta/",
+          "kk": "/kɔsts/",
+          "pos": "動詞・現在式第三人稱單數",
+          "note": "原形 costare。後接動詞原形時，可詢問做某件事情要花多少錢。",
+          "hint": ""
+        },
+        {
+          "it": "lavare",
+          "en": "wash",
+          "zh": "清洗",
+          "ipa": "/laˈva.re/",
+          "kk": "/wɑʃ/",
+          "pos": "動詞原形",
+          "note": "lavare questa camicia 表示清洗這件襯衫；整個動詞片語是這句所詢問的服務。",
+          "hint": ""
+        },
+        {
+          "it": "questa",
+          "en": "this",
+          "zh": "這件",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "camicia 是陰性單數，所以用 questa；說一件 T 恤時通常使用 maglietta。",
+          "hint": ""
+        },
+        {
+          "it": "camicia",
+          "en": "shirt",
+          "zh": "襯衫",
+          "ipa": "/kaˈmi.tʃa/",
+          "kk": "/ʃɝt/",
+          "pos": "陰性名詞",
+          "note": "重音在 mi；cia 讀作 /tʃa/。可在洗衣店交衣物前，先詢問這項服務的費用。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-20",
+      "kk": "/haʊ mʌtʃ dʌz ɪt kɔst tə wɑʃ ðɪs ʃɝt/"
+    },
     {
       "id": 54,
       "topic": "旅行生活",
