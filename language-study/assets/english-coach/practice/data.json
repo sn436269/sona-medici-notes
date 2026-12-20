@@ -1,12 +1,18 @@
 {
-  "version": 1,
+  "version": 2,
   "title": "情境練習",
+  "sourceType": "cloud-word",
+  "sourceSha256": "38cd7af80d1b1379da4269b9f34a78c1d45998bcc159c7ad274365c5b4dc2a3b",
+  "batchSize": 10,
+  "intervalDays": 2,
   "cards": [
     {
       "id": "conversation-001",
       "topic": "日常互動",
+      "level": "A2",
       "role": "提問",
       "prompt": "朋友正在吃飯，你想問他需不需要多一點時間，並表示不用急。",
+      "hint": "take your time 是不用急；不必逐字翻成「吃得很慢」。",
       "answers": [
         {
           "en": "Would you like more time? Take your time eating.",
@@ -16,14 +22,15 @@
           "en": "There is no rush. Enjoy your meal.",
           "zh": "不用急，慢慢享用。"
         }
-      ],
-      "hint": "take your time 是不用急；不必逐字翻成「吃得很慢」。"
+      ]
     },
     {
       "id": "conversation-002",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "對方問你為什麼想知道那件事。你其實只是好奇，沒有別的意思。",
+      "hint": "用 just 降低語氣的強度。",
       "answers": [
         {
           "en": "I was just curious.",
@@ -33,14 +40,15 @@
           "en": "I just wanted to know, that is all.",
           "zh": "我只是想知道，僅此而已。"
         }
-      ],
-      "hint": "用 just 降低語氣的強度。"
+      ]
     },
     {
       "id": "conversation-003",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友說今天無法參加活動。你想表達覺得很可惜。",
+      "hint": "pity 和 shame 在這個情境都能表達惋惜。",
       "answers": [
         {
           "en": "What a pity!",
@@ -50,14 +58,15 @@
           "en": "That is a shame.",
           "zh": "真可惜。"
         }
-      ],
-      "hint": "pity 和 shame 在這個情境都能表達惋惜。"
+      ]
     },
     {
       "id": "conversation-004",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友推薦一款飲料，但你一點也不喜歡。請自然表達你的感受。",
+      "hint": "not … at all 表示完全不；談偏好也可以用 not my thing。",
       "answers": [
         {
           "en": "I do not like it at all.",
@@ -67,14 +76,15 @@
           "en": "It is really not my thing.",
           "zh": "這真的不是我喜歡的類型。"
         }
-      ],
-      "hint": "not … at all 表示完全不；談偏好也可以用 not my thing。"
+      ]
     },
     {
       "id": "conversation-005",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "你暫時不能通話，想告訴朋友等一下會回電。",
+      "hint": "call someone back 表示回電。",
       "answers": [
         {
           "en": "I will call you back soon.",
@@ -84,14 +94,15 @@
           "en": "Can I call you back in a little while?",
           "zh": "我可以過一會兒再回電給你嗎？"
         }
-      ],
-      "hint": "call someone back 表示回電。"
+      ]
     },
     {
       "id": "conversation-006",
       "topic": "日常互動",
+      "level": "A2",
       "role": "提問",
       "prompt": "你準備了一個驚喜，想先問朋友要不要提前知道內容。",
+      "hint": "spoil the surprise 是提前揭曉驚喜，不是把事情弄壞。",
       "answers": [
         {
           "en": "Do you want me to spoil the surprise?",
@@ -101,14 +112,15 @@
           "en": "Would you like to know the surprise now?",
           "zh": "你現在就想知道這個驚喜嗎？"
         }
-      ],
-      "hint": "spoil the surprise 是提前揭曉驚喜，不是把事情弄壞。"
+      ]
     },
     {
       "id": "conversation-007",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "有人問你今天為什麼心情不好，你想說自己醒來時就有點不高興。",
+      "hint": "woke up 是 wake up 的過去式；grumpy 指脾氣有些不好的。",
       "answers": [
         {
           "en": "I woke up a little bit grumpy.",
@@ -118,14 +130,15 @@
           "en": "I was in a bad mood when I woke up.",
           "zh": "我醒來的時候心情不好。"
         }
-      ],
-      "hint": "woke up 是 wake up 的過去式；grumpy 指脾氣有些不好的。"
+      ]
     },
     {
       "id": "conversation-008",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友告訴你一件事是假的，你剛才完全相信了。請說你被騙了。",
+      "hint": "已經發生的事用 was tricked；不要用 I am tricked 來描述剛才。",
       "answers": [
         {
           "en": "I did not know. I was tricked!",
@@ -135,14 +148,15 @@
           "en": "You fooled me!",
           "zh": "你騙到我了！"
         }
-      ],
-      "hint": "已經發生的事用 was tricked；不要用 I am tricked 來描述剛才。"
+      ]
     },
     {
       "id": "conversation-009",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "大家早就知道某件事，卻一直沒有告訴你。請表達自己被蒙在鼓裡。",
+      "hint": "慣用語是 kept in the dark；不是 behind the light。",
       "answers": [
         {
           "en": "I was kept in the dark.",
@@ -152,14 +166,15 @@
           "en": "Nobody told me what was going on.",
           "zh": "沒有人告訴我發生了什麼事。"
         }
-      ],
-      "hint": "慣用語是 kept in the dark；不是 behind the light。"
+      ]
     },
     {
       "id": "conversation-010",
       "topic": "日常互動",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友一直稱讚你，你有點害羞，想說自己臉紅了。",
+      "hint": "blush 是因害羞或不好意思而臉紅。",
       "answers": [
         {
           "en": "You are making me blush.",
@@ -169,14 +184,15 @@
           "en": "I am blushing!",
           "zh": "我臉紅了！"
         }
-      ],
-      "hint": "blush 是因害羞或不好意思而臉紅。"
+      ]
     },
     {
       "id": "conversation-011",
       "topic": "朋友與關係",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友說很期待下次見面。你也有相同的感受，想簡短回應。",
+      "hint": "same here 可以回應相同的感受；期待用 look forward to。",
       "answers": [
         {
           "en": "Same here. I am looking forward to it too.",
@@ -186,14 +202,15 @@
           "en": "Me too. I cannot wait to see you.",
           "zh": "我也是，真想趕快見到你。"
         }
-      ],
-      "hint": "same here 可以回應相同的感受；期待用 look forward to。"
+      ]
     },
     {
       "id": "conversation-012",
       "topic": "朋友與關係",
+      "level": "A2",
       "role": "提問",
       "prompt": "你想知道朋友對未來見面的計畫是否感到開心。",
+      "hint": "might 表示可能；meeting in person 是親自見面。",
       "answers": [
         {
           "en": "Are you happy that we might meet one day?",
@@ -203,14 +220,15 @@
           "en": "Are you excited about meeting in person?",
           "zh": "你對親自見面感到期待嗎？"
         }
-      ],
-      "hint": "might 表示可能；meeting in person 是親自見面。"
+      ]
     },
     {
       "id": "conversation-013",
       "topic": "朋友與關係",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友最近覺得孤單。你想鼓勵他，說你們可以互相支持、一起度過。",
+      "hint": "get through it 表示撐過或度過一段困難。",
       "answers": [
         {
           "en": "We will get through it and help each other.",
@@ -220,14 +238,15 @@
           "en": "We can support each other when things get difficult.",
           "zh": "遇到困難時，我們可以互相支持。"
         }
-      ],
-      "hint": "get through it 表示撐過或度過一段困難。"
+      ]
     },
     {
       "id": "conversation-014",
       "topic": "朋友與關係",
+      "level": "A2",
       "role": "回答",
       "prompt": "一位朋友的話讓你受傷了，你想清楚但不責怪地說明感受。",
+      "hint": "說明自己的感受即可，不必把對方描述成危險的人。",
       "answers": [
         {
           "en": "What you said hurt me.",
@@ -237,14 +256,15 @@
           "en": "I felt hurt by that comment.",
           "zh": "那句話讓我覺得受傷。"
         }
-      ],
-      "hint": "說明自己的感受即可，不必把對方描述成危險的人。"
+      ]
     },
     {
       "id": "conversation-015",
       "topic": "朋友與關係",
+      "level": "A2",
       "role": "回答",
       "prompt": "聊天結束前，你想自然地祝朋友晚安、睡得好。",
+      "hint": "sleep well 和 sweet dreams 都是自然的祝福。",
       "answers": [
         {
           "en": "Good night. Sleep well and sweet dreams.",
@@ -254,14 +274,15 @@
           "en": "Have a good night and sleep well.",
           "zh": "晚安，睡個好覺。"
         }
-      ],
-      "hint": "sleep well 和 sweet dreams 都是自然的祝福。"
+      ]
     },
     {
       "id": "conversation-016",
       "topic": "工作與家庭",
+      "level": "A2",
       "role": "提問",
       "prompt": "你想認識新朋友的工作，不假設他從事任何特定職業。",
+      "hint": "用 work 作一般問法，不需要猜測對方的職業。",
       "answers": [
         {
           "en": "What do you do for work?",
@@ -271,14 +292,15 @@
           "en": "What kind of work do you do?",
           "zh": "你的工作性質是什麼？"
         }
-      ],
-      "hint": "用 work 作一般問法，不需要猜測對方的職業。"
+      ]
     },
     {
       "id": "conversation-017",
       "topic": "工作與家庭",
+      "level": "A2",
       "role": "回答",
       "prompt": "對方問你以前的工作。練習以「協助長者日常生活」描述工作內容，不必說出真實年資。",
+      "hint": "help someone with something；used to 表示過去做過、現在未必還做。",
       "answers": [
         {
           "en": "I used to help older people with their daily living.",
@@ -288,14 +310,15 @@
           "en": "My work involved helping older people with everyday tasks.",
           "zh": "我的工作包括協助長者處理日常事務。"
         }
-      ],
-      "hint": "help someone with something；used to 表示過去做過、現在未必還做。"
+      ]
     },
     {
       "id": "conversation-018",
       "topic": "工作與家庭",
+      "level": "A2",
       "role": "提問",
       "prompt": "朋友最近工作很忙。你想關心他是否承受很多壓力。",
+      "hint": "under pressure 是承受壓力；stressful 形容令人有壓力的事情。",
       "answers": [
         {
           "en": "Are you under a lot of pressure at work?",
@@ -305,14 +328,15 @@
           "en": "Has work been stressful lately?",
           "zh": "最近工作讓你壓力很大嗎？"
         }
-      ],
-      "hint": "under pressure 是承受壓力；stressful 形容令人有壓力的事情。"
+      ]
     },
     {
       "id": "conversation-019",
       "topic": "工作與家庭",
+      "level": "A2",
       "role": "回答",
       "prompt": "有人問你希望怎麼教育孩子。你想說，希望把孩子教養成善良的人。",
+      "hint": "raise someone to be …；不要漏掉 to be。",
       "answers": [
         {
           "en": "I want to raise my child to be a good person.",
@@ -322,14 +346,15 @@
           "en": "I want to teach my child to be kind.",
           "zh": "我想教孩子善待別人。"
         }
-      ],
-      "hint": "raise someone to be …；不要漏掉 to be。"
+      ]
     },
     {
       "id": "conversation-020",
       "topic": "興趣與休閒",
+      "level": "A2",
       "role": "提問",
       "prompt": "你想知道新朋友以前有沒有玩過某款遊戲。可以用文件裡的遊戲名稱作例子。",
+      "hint": "第一句問以前的習慣；第二句問是否有過經驗，兩種都能開啟話題。",
       "answers": [
         {
           "en": "Did you use to play League of Legends?",
@@ -339,14 +364,15 @@
           "en": "Have you ever played League of Legends?",
           "zh": "你有玩過英雄聯盟嗎？"
         }
-      ],
-      "hint": "第一句問以前的習慣；第二句問是否有過經驗，兩種都能開啟話題。"
+      ]
     },
     {
       "id": "conversation-021",
       "topic": "興趣與休閒",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友問你最近在學什麼新技能。情境設定：你正在學潛水。",
+      "hint": "learn to 加動詞原形；diving lessons 是潛水課。",
       "answers": [
         {
           "en": "I am learning to dive.",
@@ -356,14 +382,15 @@
           "en": "I have started taking diving lessons.",
           "zh": "我開始上潛水課了。"
         }
-      ],
-      "hint": "learn to 加動詞原形；diving lessons 是潛水課。"
+      ]
     },
     {
       "id": "conversation-022",
       "topic": "興趣與休閒",
+      "level": "A2",
       "role": "提問",
       "prompt": "你看到朋友分享游泳照片，想接著問他是不是喜歡游泳。",
+      "hint": "like 或 enjoy 後可接 swimming。",
       "answers": [
         {
           "en": "I see that you like swimming. Do you swim often?",
@@ -373,14 +400,15 @@
           "en": "Do you enjoy swimming?",
           "zh": "你喜歡游泳嗎？"
         }
-      ],
-      "hint": "like 或 enjoy 後可接 swimming。"
+      ]
     },
     {
       "id": "conversation-023",
       "topic": "飲食與旅行",
+      "level": "A2",
       "role": "提問",
       "prompt": "你在店裡選餐點，想問有沒有比較健康的選擇。",
+      "hint": "options 與 choices 都是選擇；比較時可用 healthier。",
       "answers": [
         {
           "en": "Do you have any healthy options?",
@@ -390,14 +418,15 @@
           "en": "Are there any healthier choices on the menu?",
           "zh": "菜單上有比較健康的選擇嗎？"
         }
-      ],
-      "hint": "options 與 choices 都是選擇；比較時可用 healthier。"
+      ]
     },
     {
       "id": "conversation-024",
       "topic": "飲食與旅行",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友問你通常會點什麼甜點口味。練習回答巧克力榛果口味。",
+      "hint": "one 代替已經提過的甜點，不是指數字一。",
       "answers": [
         {
           "en": "I usually have the chocolate hazelnut one.",
@@ -407,14 +436,15 @@
           "en": "Chocolate hazelnut is my usual choice.",
           "zh": "巧克力榛果是我通常的選擇。"
         }
-      ],
-      "hint": "one 代替已經提過的甜點，不是指數字一。"
+      ]
     },
     {
       "id": "conversation-025",
       "topic": "飲食與旅行",
+      "level": "A2",
       "role": "回答",
       "prompt": "你吃到一道外觀與口感都很精緻的甜點，想簡短稱讚。",
+      "hint": "dessert 是甜點，重音在後面；別和 desert 沙漠混淆。",
       "answers": [
         {
           "en": "What a delicate dessert!",
@@ -424,14 +454,15 @@
           "en": "This dessert is beautifully made.",
           "zh": "這道甜點做得很精美。"
         }
-      ],
-      "hint": "dessert 是甜點，重音在後面；別和 desert 沙漠混淆。"
+      ]
     },
     {
       "id": "conversation-026",
       "topic": "飲食與旅行",
+      "level": "A2",
       "role": "提問",
       "prompt": "你想知道朋友家距離父母家有多遠。",
+      "hint": "how far 問距離；parents 的所有格是 parents'。",
       "answers": [
         {
           "en": "How far is your place from your parents' house?",
@@ -441,14 +472,15 @@
           "en": "How far away do your parents live?",
           "zh": "你父母住在多遠的地方？"
         }
-      ],
-      "hint": "how far 問距離；parents 的所有格是 parents'。"
+      ]
     },
     {
       "id": "conversation-027",
       "topic": "飲食與旅行",
+      "level": "A2",
       "role": "提問",
       "prompt": "你想知道去朋友父母家要花多少時間，而不是問公里數。",
+      "hint": "how long 問時間；take 在這裡表示需要花費。",
       "answers": [
         {
           "en": "How long does it take to get to your parents' house?",
@@ -458,14 +490,15 @@
           "en": "How long is the journey to your parents' place?",
           "zh": "去你父母家這段路程要多久？"
         }
-      ],
-      "hint": "how long 問時間；take 在這裡表示需要花費。"
+      ]
     },
     {
       "id": "conversation-028",
       "topic": "飲食與旅行",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友問你父母住得遠不遠。練習情境：車程大約一小時，這不是你的真實住址資訊。",
+      "hint": "about 是大約；hour 的 h 不發音，所以用 an hour。",
       "answers": [
         {
           "en": "My parents live about an hour away.",
@@ -475,14 +508,15 @@
           "en": "It takes about an hour to get there.",
           "zh": "到那裡大約要一小時。"
         }
-      ],
-      "hint": "about 是大約；hour 的 h 不發音，所以用 an hour。"
+      ]
     },
     {
       "id": "conversation-029",
       "topic": "金錢與時間",
+      "level": "A2",
       "role": "提問",
       "prompt": "你想問一瑞典克朗相當於多少新台幣，不假設任何即時匯率。",
+      "hint": "這裡練習問法，不提供或假設目前的匯率。",
       "answers": [
         {
           "en": "How much is one Swedish krona in Taiwan dollars?",
@@ -492,14 +526,15 @@
           "en": "What is the exchange rate between the Swedish krona and the Taiwan dollar?",
           "zh": "瑞典克朗和新台幣的匯率是多少？"
         }
-      ],
-      "hint": "這裡練習問法，不提供或假設目前的匯率。"
+      ]
     },
     {
       "id": "conversation-030",
       "topic": "金錢與時間",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友報了一個外幣價格。你想說，讓你先換算成新台幣。",
+      "hint": "convert A into B 是把 A 換算成 B。",
       "answers": [
         {
           "en": "Let me convert that into Taiwan dollars.",
@@ -509,14 +544,15 @@
           "en": "I will work out how much that is in Taiwan dollars.",
           "zh": "我來算一下那相當於多少新台幣。"
         }
-      ],
-      "hint": "convert A into B 是把 A 換算成 B。"
+      ]
     },
     {
       "id": "conversation-031",
       "topic": "金錢與時間",
+      "level": "A2",
       "role": "提問",
       "prompt": "你與朋友住在不同時區，想問彼此有多少時差。",
+      "hint": "time difference 是時差；不需要公開彼此所在城市。",
       "answers": [
         {
           "en": "What is the time difference between us?",
@@ -526,14 +562,15 @@
           "en": "How many hours apart are our time zones?",
           "zh": "我們的時區相差幾小時？"
         }
-      ],
-      "hint": "time difference 是時差；不需要公開彼此所在城市。"
+      ]
     },
     {
       "id": "conversation-032",
       "topic": "語言與媒體",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友說學語言時聽起來都很平，你想提醒他要習慣這個語言的語調。",
+      "hint": "get used to 後接名詞或動名詞；intonation 是語調。",
       "answers": [
         {
           "en": "You have to get used to the intonation of the language.",
@@ -543,14 +580,15 @@
           "en": "Try to become familiar with how the language rises and falls.",
           "zh": "試著熟悉這個語言的語音起伏。"
         }
-      ],
-      "hint": "get used to 後接名詞或動名詞；intonation 是語調。"
+      ]
     },
     {
       "id": "conversation-033",
       "topic": "語言與媒體",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友想增加接觸英文的機會。你建議他讓自己沉浸在英文環境裡。",
+      "hint": "immerse yourself in 比 make yourself to soak 更自然。",
       "answers": [
         {
           "en": "Try to immerse yourself in an English-speaking environment.",
@@ -560,14 +598,15 @@
           "en": "Surround yourself with English as much as possible.",
           "zh": "盡可能讓自己多接觸英文。"
         }
-      ],
-      "hint": "immerse yourself in 比 make yourself to soak 更自然。"
+      ]
     },
     {
       "id": "conversation-034",
       "topic": "語言與媒體",
+      "level": "A2",
       "role": "回答",
       "prompt": "你們聊到很多年以後的網路平台。你想說某個平台到時可能已經不存在。",
+      "hint": "談未來用 will not 或 might；by then 是到那時候。",
       "answers": [
         {
           "en": "Maybe that platform will not exist by then.",
@@ -577,14 +616,15 @@
           "en": "That platform might be gone by then.",
           "zh": "那個平台到時可能就不在了。"
         }
-      ],
-      "hint": "談未來用 will not 或 might；by then 是到那時候。"
+      ]
     },
     {
       "id": "conversation-035",
       "topic": "語言與媒體",
+      "level": "A2",
       "role": "回答",
       "prompt": "有人問這群人為什麼來幫忙。你想說他們只是自願來協助。",
+      "hint": "volunteer 可直接當動詞；不說 want to be volunteer。",
       "answers": [
         {
           "en": "They just want to volunteer to help out.",
@@ -594,14 +634,15 @@
           "en": "They are volunteering to lend a hand.",
           "zh": "他們自願來幫忙。"
         }
-      ],
-      "hint": "volunteer 可直接當動詞；不說 want to be volunteer。"
+      ]
     },
     {
       "id": "conversation-036",
       "topic": "朋友與關係",
+      "level": "A2",
       "role": "回答",
       "prompt": "朋友們正在比較交友圈。你想說自己的朋友數量比對方少，語氣保持平和。",
+      "hint": "friends 可數，較標準的說法用 fewer，不用 less。",
       "answers": [
         {
           "en": "I have fewer friends than you do.",
@@ -611,8 +652,1519 @@
           "en": "You have more friends than I do.",
           "zh": "你的朋友比我多。"
         }
-      ],
-      "hint": "friends 可數，較標準的說法用 fewer，不用 less。"
+      ]
+    },
+    {
+      "id": "conversation-037",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "到飯店後發現房間沒有熱水。請說明問題，並請櫃台協助。",
+      "hint": "先說問題，再用 Could you…? 請求協助。",
+      "answers": [
+        {
+          "en": "There is no hot water in my room. Could you help me, please?",
+          "zh": "我的房間沒有熱水，可以幫我處理嗎？"
+        },
+        {
+          "en": "The hot water is not working. Could someone check it?",
+          "zh": "我的房間沒有熱水，可以幫我處理嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-038",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想知道房價是否包含早餐，若沒有，想再問加購價格。",
+      "hint": "include 表示包含；不要只問 yes/no，要補一個追問。",
+      "answers": [
+        {
+          "en": "Is breakfast included in the room rate? If not, how much does it cost?",
+          "zh": "房價包含早餐嗎？如果沒有，要額外多少錢？"
+        },
+        {
+          "en": "Does the price include breakfast? What is the extra charge if it does not?",
+          "zh": "房價包含早餐嗎？如果沒有，要額外多少錢？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-039",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你搭錯公車，想問司機該在哪裡下車才能轉車。",
+      "hint": "get on 上車；get off 下車。",
+      "answers": [
+        {
+          "en": "I think I am on the wrong bus. Where should I get off to change buses?",
+          "zh": "我可能搭錯公車了，要在哪一站下車轉車？"
+        },
+        {
+          "en": "I may have taken the wrong bus. Which stop should I use to transfer?",
+          "zh": "我可能搭錯公車了，要在哪一站下車轉車？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-040",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "火車誤點讓你趕不上下一班。請詢問能不能改搭稍晚的班次。",
+      "hint": "connection 在這裡是轉乘班次，不是網路連線。",
+      "answers": [
+        {
+          "en": "My train is delayed, so I will miss my connection. Can I take a later train?",
+          "zh": "我的火車誤點，會趕不上轉乘，可以改搭晚一點的嗎？"
+        },
+        {
+          "en": "Because of the delay, I cannot catch my next train. Could I change to a later service?",
+          "zh": "我的火車誤點，會趕不上轉乘，可以改搭晚一點的嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-041",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想請路人說慢一點，並再說一次前往車站的路線。",
+      "hint": "一個請求裡包含重說與放慢速度。",
+      "answers": [
+        {
+          "en": "Could you speak more slowly and repeat the directions to the station?",
+          "zh": "可以說慢一點，再說一次去車站的路嗎？"
+        },
+        {
+          "en": "Sorry, could you explain how to get to the station again, a little more slowly?",
+          "zh": "可以說慢一點，再說一次去車站的路嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-042",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你要退房，但下午才離開城市。請問能不能暫放行李。",
+      "hint": "luggage 通常不可數；可以說 my bags。",
+      "answers": [
+        {
+          "en": "Could I leave my luggage here after checking out? I will collect it this afternoon.",
+          "zh": "我退房後可以把行李暫放這裡，到下午再拿嗎？"
+        },
+        {
+          "en": "May I store my bags here until this afternoon after I check out?",
+          "zh": "我退房後可以把行李暫放這裡，到下午再拿嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-043",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "餐點和你點的不一樣。請禮貌說明，不要直接責怪服務生。",
+      "hint": "用 I think there may be… 讓指出錯誤的語氣柔和。",
+      "answers": [
+        {
+          "en": "Excuse me, I ordered the chicken, but this looks like fish. Could you check my order?",
+          "zh": "不好意思，我點的是雞肉，這看起來像魚，可以確認一下嗎？"
+        },
+        {
+          "en": "I think there may be a mistake with my order. I asked for the chicken.",
+          "zh": "不好意思，我點的是雞肉，這看起來像魚，可以確認一下嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-044",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你要找價格比這間便宜、又離車站近的飯店。請向朋友說明需求。",
+      "hint": "用 but 連接兩個需要平衡的條件。",
+      "answers": [
+        {
+          "en": "I am looking for a cheaper hotel that is still close to the station.",
+          "zh": "我想找比較便宜、但離車站不要太遠的飯店。"
+        },
+        {
+          "en": "I would like somewhere less expensive, but not too far from the station.",
+          "zh": "我想找比較便宜、但離車站不要太遠的飯店。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-045",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你的手機快沒電。請問店員附近哪裡可以充電。",
+      "hint": "out of battery 表示沒電；charge 是充電。",
+      "answers": [
+        {
+          "en": "My phone is nearly out of battery. Is there somewhere nearby where I can charge it?",
+          "zh": "我手機快沒電了，附近哪裡能充電？"
+        },
+        {
+          "en": "My battery is almost empty. Do you know where I could charge my phone?",
+          "zh": "我手機快沒電了，附近哪裡能充電？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-046",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想買一張當天能使用的車票。請確認是否一定要劃位。",
+      "hint": "reserve a seat 是預訂座位。",
+      "answers": [
+        {
+          "en": "I would like a ticket for today. Do I need to reserve a seat?",
+          "zh": "我想買今天的車票，需要另外劃位嗎？"
+        },
+        {
+          "en": "Can I buy a ticket for today, and is a seat reservation required?",
+          "zh": "我想買今天的車票，需要另外劃位嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-047",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你在博物館想問最晚入場時間，並確認今天何時關門。",
+      "hint": "最後入場與關門時間不一定相同，要分開問。",
+      "answers": [
+        {
+          "en": "What time is the last admission, and when does the museum close today?",
+          "zh": "最後入場是幾點？今天幾點關門？"
+        },
+        {
+          "en": "Until what time can visitors enter? What time do you close?",
+          "zh": "最後入場是幾點？今天幾點關門？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-048",
+      "topic": "旅行與問題處理",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想請店員把地址寫下來，因為你擔心自己聽錯。",
+      "hint": "write down 是寫下來；補上理由讓請求更完整。",
+      "answers": [
+        {
+          "en": "Could you write down the address? I am worried I may have heard it incorrectly.",
+          "zh": "可以把地址寫給我嗎？我擔心自己聽錯。"
+        },
+        {
+          "en": "Would you mind writing the address for me so I can check it?",
+          "zh": "可以把地址寫給我嗎？我擔心自己聽錯。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-049",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "主管給你一項新任務，但沒有說期限。請詢問何時要完成。",
+      "hint": "deadline 是截止期限。",
+      "answers": [
+        {
+          "en": "When do you need this finished? I would like to plan my work.",
+          "zh": "這項任務的期限是什麼時候？我想安排工作。"
+        },
+        {
+          "en": "What is the deadline for this task?",
+          "zh": "這項任務的期限是什麼時候？我想安排工作。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-050",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你今天有兩件急事，想請主管確認哪一件比較優先。",
+      "hint": "prioritise 是英式拼字；也可以用 do first。",
+      "answers": [
+        {
+          "en": "Which task should I prioritise? They both seem urgent.",
+          "zh": "兩項任務看起來都很急，我應該先處理哪一件？"
+        },
+        {
+          "en": "Could you tell me which of these two tasks is more important right now?",
+          "zh": "兩項任務看起來都很急，我應該先處理哪一件？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-051",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "同事寄來的檔案打不開。請說明並請他重寄。",
+      "hint": "attachment 指電子郵件附件。",
+      "answers": [
+        {
+          "en": "I cannot open the attachment. Could you send it again?",
+          "zh": "我打不開附件，可以請你再寄一次嗎？"
+        },
+        {
+          "en": "The file will not open on my computer. Could you resend it?",
+          "zh": "我打不開附件，可以請你再寄一次嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-052",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "會議時間和你的另一個行程衝突。請提出改期。",
+      "hint": "提出問題時，也提供一個替代時間。",
+      "answers": [
+        {
+          "en": "I have another meeting at that time. Could we move this one to the afternoon?",
+          "zh": "那個時間我有另一場會議，可以改到下午嗎？"
+        },
+        {
+          "en": "That time clashes with another appointment. Would the afternoon work instead?",
+          "zh": "那個時間我有另一場會議，可以改到下午嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-053",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你聽懂同事的建議，但想先確認自己理解是否正確。",
+      "hint": "用 Just to check… 核對理解，不是假裝已經懂。",
+      "answers": [
+        {
+          "en": "Just to check, do you mean we should finish the report before contacting the client?",
+          "zh": "我確認一下，你的意思是要先完成報告，再聯絡客戶嗎？"
+        },
+        {
+          "en": "Have I understood correctly that the report needs to be ready first?",
+          "zh": "我確認一下，你的意思是要先完成報告，再聯絡客戶嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-054",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你的進度落後了半天，想誠實告知並提出新的完成時間。",
+      "hint": "by tomorrow morning 表示最晚明早完成。",
+      "answers": [
+        {
+          "en": "I am running a little behind. I can finish it by tomorrow morning.",
+          "zh": "進度比預期慢一點，我可以在明天早上完成。"
+        },
+        {
+          "en": "It is taking longer than expected, but I should have it ready tomorrow morning.",
+          "zh": "進度比預期慢一點，我可以在明天早上完成。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-055",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想請同事提供一個範例，讓你知道報告預期的格式。",
+      "hint": "sample 和 example 都可以用來詢問範例。",
+      "answers": [
+        {
+          "en": "Could you show me an example of the format you would like?",
+          "zh": "可以提供一個範例，讓我知道你希望的報告格式嗎？"
+        },
+        {
+          "en": "Do you have a sample report I could use as a guide?",
+          "zh": "可以提供一個範例，讓我知道你希望的報告格式嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-056",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "同事幫了你很大的忙。請具體表達感謝，不只說 thanks。",
+      "hint": "感謝對方做了什麼，再說帶來的幫助。",
+      "answers": [
+        {
+          "en": "Thank you for checking the figures. It saved me a lot of time.",
+          "zh": "謝謝你幫我核對數字，讓我省了很多時間。"
+        },
+        {
+          "en": "I really appreciate your help with the numbers. You made this much easier.",
+          "zh": "謝謝你幫我核對數字，讓我省了很多時間。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-057",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你不同意一個建議，但想先肯定對方，再提出顧慮。",
+      "hint": "用 but 或 although 表達保留意見，不必直接說錯了。",
+      "answers": [
+        {
+          "en": "I can see why you suggested that, but I am concerned about the extra cost.",
+          "zh": "我理解你的建議，但有點擔心額外成本。"
+        },
+        {
+          "en": "That could work, although I think we need to consider the cost first.",
+          "zh": "我理解你的建議，但有點擔心額外成本。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-058",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "你想知道某個流程為什麼要做兩次，請用好奇而非指責的語氣詢問。",
+      "hint": "help me understand 比 Why are you doing that? 柔和。",
+      "answers": [
+        {
+          "en": "Could you help me understand why we need to do this twice?",
+          "zh": "可以幫我理解為什麼這個步驟需要做兩次嗎？"
+        },
+        {
+          "en": "I was wondering whether there is a reason for repeating this step.",
+          "zh": "可以幫我理解為什麼這個步驟需要做兩次嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-059",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "新同事問你平常主要負責什麼。用一般工作情境回答。",
+      "hint": "情境範例，不需要提供真實公司的機密資訊。",
+      "answers": [
+        {
+          "en": "I mainly coordinate meetings and keep track of deadlines.",
+          "zh": "我主要協調會議，並追蹤期限和任務。"
+        },
+        {
+          "en": "My role involves organising meetings and following up on tasks.",
+          "zh": "我主要協調會議，並追蹤期限和任務。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-060",
+      "topic": "工作溝通",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "你收到一封不夠清楚的信。請詢問對方需要的是摘要還是完整報告。",
+      "hint": "whether…or… 可以用來確認兩個選項。",
+      "answers": [
+        {
+          "en": "Would you prefer a short summary or the full report?",
+          "zh": "你希望我提供簡短摘要，還是完整報告？"
+        },
+        {
+          "en": "Could you clarify whether you need the main points or all the details?",
+          "zh": "你希望我提供簡短摘要，還是完整報告？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-061",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "兩間咖啡店價格差不多，但第一間比較安靜。請說明你為何選第一間。",
+      "hint": "先比較，再用 because 或 so 說明選擇。",
+      "answers": [
+        {
+          "en": "The first cafe is quieter, and it costs about the same, so I would choose that one.",
+          "zh": "第一間比較安靜、價錢也差不多，所以我會選第一間。"
+        },
+        {
+          "en": "I would go for the first one because it is just as affordable but less noisy.",
+          "zh": "第一間比較安靜、價錢也差不多，所以我會選第一間。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-062",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你試穿兩件外套，覺得第二件沒有第一件暖。請描述你的感受。",
+      "hint": "not as…as 與比較級可以表達相同的比較。",
+      "answers": [
+        {
+          "en": "The second jacket is not as warm as the first one.",
+          "zh": "第二件外套沒有第一件暖。"
+        },
+        {
+          "en": "The first jacket feels warmer than the second.",
+          "zh": "第二件外套沒有第一件暖。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-063",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想說學語言的重點不只是記單字，口說練習也一樣重要。",
+      "hint": "just as important as 是和……同樣重要。",
+      "answers": [
+        {
+          "en": "Speaking practice is just as important as learning vocabulary.",
+          "zh": "口說練習和學單字一樣重要。"
+        },
+        {
+          "en": "Learning words matters, but practising speaking is equally important.",
+          "zh": "口說練習和學單字一樣重要。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-064",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "朋友問你要多早出門。你希望越早越好，避免塞車。",
+      "hint": "可選 the earlier…the better 或 as early as possible。",
+      "answers": [
+        {
+          "en": "The earlier we leave, the better, because we can avoid the traffic.",
+          "zh": "我們越早走越好，這樣可以避開尖峰車潮。"
+        },
+        {
+          "en": "I would like to leave as early as possible so we miss the rush hour.",
+          "zh": "我們越早走越好，這樣可以避開尖峰車潮。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-065",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想知道這台筆電的電池是否和舊款撐得一樣久。",
+      "hint": "as long as 在這裡比較時間長度，不是只要。",
+      "answers": [
+        {
+          "en": "Does this laptop last as long as the older model on a single charge?",
+          "zh": "這台筆電充一次電能用得和舊款一樣久嗎？"
+        },
+        {
+          "en": "Is its battery life as good as the previous model?",
+          "zh": "這台筆電充一次電能用得和舊款一樣久嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-066",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "兩個旅遊計畫各有優點。你喜歡較便宜的方案，但不想花太多交通時間。",
+      "hint": "這裡的 as long as 表示只要，是條件。",
+      "answers": [
+        {
+          "en": "I prefer the cheaper option, as long as the journey is not too long.",
+          "zh": "我偏好較便宜的方案，只要交通時間不要太長。"
+        },
+        {
+          "en": "The lower price appeals to me, but I do not want to spend too much time travelling.",
+          "zh": "我偏好較便宜的方案，只要交通時間不要太長。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-067",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你請朋友在方便時盡快回覆，但不希望讓人覺得你在催促。",
+      "hint": "請求要和實際急迫程度相符。",
+      "answers": [
+        {
+          "en": "Could you let me know as soon as you can? There is no need to rush if you are busy.",
+          "zh": "方便時可以盡快讓我知道嗎？如果很忙也不用急。"
+        },
+        {
+          "en": "Please get back to me when you have a chance, preferably soon.",
+          "zh": "方便時可以盡快讓我知道嗎？如果很忙也不用急。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-068",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想說自己的聽力比口說好一點，但兩者都在進步。",
+      "hint": "比較自己的技能，不必套用正式考試級別。",
+      "answers": [
+        {
+          "en": "My listening is a little better than my speaking, but both are improving.",
+          "zh": "我的聽力比口說好一些，不過兩者都在進步。"
+        },
+        {
+          "en": "I understand more easily than I speak, though I am getting better at both.",
+          "zh": "我的聽力比口說好一些，不過兩者都在進步。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-069",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "朋友覺得你選的餐廳太遠。請表示它沒有看起來那麼遠。",
+      "hint": "ten-minute 作形容詞時 minute 不加 s。",
+      "answers": [
+        {
+          "en": "It is not as far away as it looks. We can walk there in ten minutes.",
+          "zh": "它沒有看起來那麼遠，走路十分鐘就到了。"
+        },
+        {
+          "en": "It looks distant, but it is only a ten-minute walk.",
+          "zh": "它沒有看起來那麼遠，走路十分鐘就到了。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-070",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想說反覆開口練習越多，就越有自信。",
+      "hint": "英式動詞用 practise，名詞用 practice。",
+      "answers": [
+        {
+          "en": "The more I practise speaking, the more confident I feel.",
+          "zh": "我越常練習說英文，就越有自信。"
+        },
+        {
+          "en": "I feel more confident when I speak English more often.",
+          "zh": "我越常練習說英文，就越有自信。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-071",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "你在比較兩門課，想問哪一門比較適合初學者。",
+      "hint": "suitable for 表示適合。",
+      "answers": [
+        {
+          "en": "Which course is more suitable for beginners?",
+          "zh": "這兩門課哪一門比較適合初學者？"
+        },
+        {
+          "en": "Which of these classes would be better for someone just starting out?",
+          "zh": "這兩門課哪一門比較適合初學者？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-072",
+      "topic": "比較與選擇",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想表達這次旅行沒有上次那麼貴，因為提早訂了房。",
+      "hint": "過去的旅行用 was；比較時交代原因。",
+      "answers": [
+        {
+          "en": "This trip was not as expensive as the last one because I booked early.",
+          "zh": "這趟旅行沒有上次那麼貴，因為我提早預訂。"
+        },
+        {
+          "en": "Booking in advance made this trip cheaper than the previous one.",
+          "zh": "這趟旅行沒有上次那麼貴，因為我提早預訂。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-073",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友邀你週六吃飯，但你週六不行。請婉拒並提出週日。",
+      "hint": "make it 可以表示能夠出席。",
+      "answers": [
+        {
+          "en": "I cannot make it on Saturday. Would Sunday work for you instead?",
+          "zh": "週六我沒辦法，改週日你方便嗎？"
+        },
+        {
+          "en": "Saturday is not possible for me, but I am free on Sunday.",
+          "zh": "週六我沒辦法，改週日你方便嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-074",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想約朋友喝咖啡，先問對方這週哪天有空。",
+      "hint": "grab a coffee 是自然的口語邀約。",
+      "answers": [
+        {
+          "en": "Which day are you free for coffee this week?",
+          "zh": "你這週哪一天有空喝杯咖啡？"
+        },
+        {
+          "en": "Would you have time to grab a coffee sometime this week?",
+          "zh": "你這週哪一天有空喝杯咖啡？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-075",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友遲到了。你不是生氣，只想知道大約還要多久。",
+      "hint": "roughly 和 about 都表示大約。",
+      "answers": [
+        {
+          "en": "No worries. About how much longer do you think you will be?",
+          "zh": "沒關係，你大概還要多久會到？"
+        },
+        {
+          "en": "That is all right. Do you know roughly when you will arrive?",
+          "zh": "沒關係，你大概還要多久會到？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-076",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你到約定地點卻找不到朋友，請描述自己站在哪裡。",
+      "hint": "by、next to、near 都能幫助描述位置。",
+      "answers": [
+        {
+          "en": "I am standing by the main entrance, next to the ticket machine.",
+          "zh": "我站在大門旁邊的售票機附近。"
+        },
+        {
+          "en": "You can find me near the ticket machine at the main entrance.",
+          "zh": "我站在大門旁邊的售票機附近。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-077",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友說自己最近很累。先表達關心，再問是否想聊聊。",
+      "hint": "不必立刻給建議，先回應感受。",
+      "answers": [
+        {
+          "en": "That sounds tiring. Would you like to talk about it?",
+          "zh": "聽起來很累，你想聊聊嗎？"
+        },
+        {
+          "en": "I am sorry things have been hard. Do you want to tell me more?",
+          "zh": "聽起來很累，你想聊聊嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-078",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "對方的玩笑讓你不舒服。請清楚表達界線，但保持禮貌。",
+      "hint": "would rather not 表達不想做某事。",
+      "answers": [
+        {
+          "en": "I know you may be joking, but that makes me uncomfortable. Could you stop?",
+          "zh": "我知道你可能在開玩笑，但我不太舒服，可以換個話題嗎？"
+        },
+        {
+          "en": "I would rather not joke about that. Can we change the subject?",
+          "zh": "我知道你可能在開玩笑，但我不太舒服，可以換個話題嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-079",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友說自己不喜歡你喜歡的電影。請接受差異，不要爭辯。",
+      "hint": "fair enough 可以表示接受對方的看法。",
+      "answers": [
+        {
+          "en": "That is fair enough. We do not have to like the same films.",
+          "zh": "我能理解，我們不一定要喜歡一樣的電影。"
+        },
+        {
+          "en": "I understand. Everyone has different tastes.",
+          "zh": "我能理解，我們不一定要喜歡一樣的電影。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-080",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想請朋友幫忙搬一個箱子，並確認對方現在是否方便。",
+      "hint": "give someone a hand 是幫忙。",
+      "answers": [
+        {
+          "en": "Could you help me carry this box, if you have a moment?",
+          "zh": "如果你現在方便，可以幫我搬這個箱子嗎？"
+        },
+        {
+          "en": "Are you free to give me a hand with this box?",
+          "zh": "如果你現在方便，可以幫我搬這個箱子嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-081",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友幫你安排活動。你想說自己很期待，但有一點緊張。",
+      "hint": "兩種感受可以同時存在，用 but 或 although 連接。",
+      "answers": [
+        {
+          "en": "I am really looking forward to it, although I am a little nervous.",
+          "zh": "我很期待，不過也有點緊張。"
+        },
+        {
+          "en": "I am excited about the plan, but also a bit nervous.",
+          "zh": "我很期待，不過也有點緊張。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-082",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你想詢問對方比較喜歡傳訊息還是講電話。",
+      "hint": "prefer A or B 與 would rather 都可以問偏好。",
+      "answers": [
+        {
+          "en": "Do you prefer texting or talking on the phone?",
+          "zh": "你比較喜歡傳訊息還是講電話？"
+        },
+        {
+          "en": "Would you rather exchange messages or have a phone call?",
+          "zh": "你比較喜歡傳訊息還是講電話？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-083",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想在聊天結束時表示今天聊得很開心，希望下次再聊。",
+      "hint": "用過去式描述剛結束的談話。",
+      "answers": [
+        {
+          "en": "I enjoyed talking with you today. Let us do this again soon.",
+          "zh": "今天聊天很開心，希望很快能再聊。"
+        },
+        {
+          "en": "It was lovely chatting with you. I hope we can talk again soon.",
+          "zh": "今天聊天很開心，希望很快能再聊。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-084",
+      "topic": "社交與安排",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友說話時你插嘴了。請道歉並讓他繼續。",
+      "hint": "cut someone off 在談話中表示打斷。",
+      "answers": [
+        {
+          "en": "Sorry, I interrupted you. Please go on.",
+          "zh": "不好意思打斷你了，請繼續。"
+        },
+        {
+          "en": "I am sorry for cutting you off. What were you going to say?",
+          "zh": "不好意思打斷你了，請繼續。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-085",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "老師問了問題，但你需要幾秒鐘思考。請自然爭取時間。",
+      "hint": "爭取時間比完全沉默更有助於維持對話。",
+      "answers": [
+        {
+          "en": "Let me think for a moment. I know what I mean, but I need to find the words.",
+          "zh": "讓我想一下，我知道想表達什麼，但需要找一下說法。"
+        },
+        {
+          "en": "Could you give me a few seconds to think about how to say it?",
+          "zh": "讓我想一下，我知道想表達什麼，但需要找一下說法。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-086",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "對方說了一個你不懂的單字。請問意思，而不是只說我不懂。",
+      "hint": "追問例句，有助於理解用法。",
+      "answers": [
+        {
+          "en": "What does that word mean? Could you give me an example?",
+          "zh": "那個字是什麼意思？可以給我一個例子嗎？"
+        },
+        {
+          "en": "Could you explain that word in a different way?",
+          "zh": "那個字是什麼意思？可以給我一個例子嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-087",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想確認一個單字的拼法。請禮貌請對方拼給你聽。",
+      "hint": "spell 是拼字，不是發音。",
+      "answers": [
+        {
+          "en": "Could you spell that for me, please?",
+          "zh": "可以請你拼一下那個字嗎？"
+        },
+        {
+          "en": "How do you spell that word?",
+          "zh": "可以請你拼一下那個字嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-088",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你聽到了兩個相似的字，想確認對方說的是哪個。",
+      "hint": "把兩個可能的字說出來，比單純要求重複更清楚。",
+      "answers": [
+        {
+          "en": "Did you say ship or sheep? I want to make sure I understood.",
+          "zh": "你剛才說的是 ship 還是 sheep？我想確認沒有聽錯。"
+        },
+        {
+          "en": "Sorry, was that ship, with a short vowel, or sheep?",
+          "zh": "你剛才說的是 ship 還是 sheep？我想確認沒有聽錯。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-089",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想請對方改用簡單一點的英文解釋。",
+      "hint": "follow 在這裡表示聽懂、跟得上。",
+      "answers": [
+        {
+          "en": "Could you explain that in simpler English?",
+          "zh": "可以用簡單一點的英文解釋嗎？"
+        },
+        {
+          "en": "Would you mind using easier words so I can follow?",
+          "zh": "可以用簡單一點的英文解釋嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-090",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你不確定自己的句子是否自然，想請老師提供更好的說法。",
+      "hint": "自然度不等於只有一個正解。",
+      "answers": [
+        {
+          "en": "Does this sound natural? How would you say it?",
+          "zh": "這樣說自然嗎？有沒有更自然的表達方式？"
+        },
+        {
+          "en": "Is there a more natural way to express this idea?",
+          "zh": "這樣說自然嗎？有沒有更自然的表達方式？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-091",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你理解文章大意，但有一個段落不太懂。請指出問題範圍。",
+      "hint": "main idea 是大意；paragraph 是段落。",
+      "answers": [
+        {
+          "en": "I understand the main idea, but I am not sure what this paragraph means.",
+          "zh": "我懂大意，但不太明白這一段的意思。"
+        },
+        {
+          "en": "The overall message is clear, though I need help with this part.",
+          "zh": "我懂大意，但不太明白這一段的意思。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-092",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "朋友以為你不同意，其實你只是沒聽清楚。請澄清。",
+      "hint": "did not catch it 可表示沒聽清楚。",
+      "answers": [
+        {
+          "en": "I am not disagreeing with you. I just did not catch the last part.",
+          "zh": "我不是不同意，只是沒聽清楚你最後說的部分。"
+        },
+        {
+          "en": "I agree with the idea; I only missed what you said at the end.",
+          "zh": "我不是不同意，只是沒聽清楚你最後說的部分。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-093",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想換個說法解釋剛才沒講清楚的事情。",
+      "hint": "用 What I mean is… 修補自己的表達。",
+      "answers": [
+        {
+          "en": "Let me put that another way. What I mean is that we need more time.",
+          "zh": "讓我換個說法，我的意思是我們需要更多時間。"
+        },
+        {
+          "en": "I did not explain that clearly. I mean we should allow a little longer.",
+          "zh": "讓我換個說法，我的意思是我們需要更多時間。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-094",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想請同事不要用縮寫，因為你剛接觸這個主題。",
+      "hint": "abbreviation 是縮寫；full term 是完整名稱。",
+      "answers": [
+        {
+          "en": "Could you avoid abbreviations for now? I am new to this topic.",
+          "zh": "可以先不要用縮寫嗎？我剛開始接觸這個主題。"
+        },
+        {
+          "en": "Would you mind saying the full terms? I am still learning them.",
+          "zh": "可以先不要用縮寫嗎？我剛開始接觸這個主題。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-095",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "你想問一個字在日常口語中常不常用。",
+      "hint": "everyday 是日常的；every day 是每天。",
+      "answers": [
+        {
+          "en": "Is this word common in everyday conversation?",
+          "zh": "這個字在日常會話裡常用嗎？"
+        },
+        {
+          "en": "Would people normally say this in casual speech?",
+          "zh": "這個字在日常會話裡常用嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-096",
+      "topic": "學習與澄清",
+      "level": "A2–B1",
+      "role": "提問或回答",
+      "prompt": "你想說自己會把答案背起來，但臨場聊天時仍然想不起來。",
+      "hint": "memorise 是記憶；come to mind 是浮現在腦中。",
+      "answers": [
+        {
+          "en": "I can memorise the answers, but I still struggle to use them in conversation.",
+          "zh": "讀書時記得句子，但聊天時還是想不起來。"
+        },
+        {
+          "en": "I remember the sentences when studying, but they do not come to mind when I speak.",
+          "zh": "讀書時記得句子，但聊天時還是想不起來。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-097",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "朋友問你為什麼想練口說。請給一個目的和一個目前的困難。",
+      "hint": "用 goal 加困難，讓答案超過一個短句。",
+      "answers": [
+        {
+          "en": "I want to have more natural conversations, but I often take too long to find the words.",
+          "zh": "我想更自然地聊天，但目前常常花太久找合適的字。"
+        },
+        {
+          "en": "My goal is to speak more comfortably, even though I still hesitate a lot.",
+          "zh": "我想更自然地聊天，但目前常常花太久找合適的字。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-098",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你偏好小班課程而不是大班。請提出理由。",
+      "hint": "since 在這裡表示因為。",
+      "answers": [
+        {
+          "en": "I prefer smaller classes because everyone has more chances to speak.",
+          "zh": "我比較喜歡小班，因為每個人都有更多開口的機會。"
+        },
+        {
+          "en": "A small class suits me better since I can get more speaking practice.",
+          "zh": "我比較喜歡小班，因為每個人都有更多開口的機會。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-099",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你認為離線教材很方便，但也想保留真人對話。請說明兩者的好處。",
+      "hint": "不要只列兩件事，說出各自帶來的幫助。",
+      "answers": [
+        {
+          "en": "Offline materials are convenient, but real conversations help me react more quickly.",
+          "zh": "離線教材很方便，但真人對話能幫助我更快自然地回應。"
+        },
+        {
+          "en": "I like studying offline, although talking to people gives me practice responding naturally.",
+          "zh": "離線教材很方便，但真人對話能幫助我更快自然地回應。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-100",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "朋友問你最近看的一篇文章。請簡短描述內容，再說自己的感受。",
+      "hint": "這是口說情境，不需要捏造真實閱讀經驗。",
+      "answers": [
+        {
+          "en": "It was about someone solving a difficult problem. I liked how they kept trying.",
+          "zh": "文章談到一個人解決難題，我喜歡他持續嘗試的態度。"
+        },
+        {
+          "en": "The article described a person facing a challenge, and I found their determination encouraging.",
+          "zh": "文章談到一個人解決難題，我喜歡他持續嘗試的態度。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-101",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你不確定自己是否同意一個看法，想保留思考空間。",
+      "hint": "不確定時可以直接表達，而不是勉強選邊。",
+      "answers": [
+        {
+          "en": "I can see both sides, so I would like to think about it a bit more.",
+          "zh": "我理解兩邊的觀點，想再想一下。"
+        },
+        {
+          "en": "I am not completely sure yet. There are good points on both sides.",
+          "zh": "我理解兩邊的觀點，想再想一下。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-102",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "朋友問你如果多一天假期，會想做什麼。請回答並說明理由。",
+      "hint": "假設情境可以用 If I had… I would…。",
+      "answers": [
+        {
+          "en": "I would spend the day exploring a quiet town because I enjoy walking without rushing.",
+          "zh": "如果多一天假，我會去安靜的小鎮走走，因為喜歡不趕時間地探索。"
+        },
+        {
+          "en": "If I had an extra day off, I would visit somewhere peaceful and take my time.",
+          "zh": "如果多一天假，我會去安靜的小鎮走走，因為喜歡不趕時間地探索。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-103",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你想建議朋友不要一次學太多，而是少量反覆練習。",
+      "hint": "用 might help 或 I would 讓建議不那麼強硬。",
+      "answers": [
+        {
+          "en": "It might help to learn a few useful phrases and practise them regularly.",
+          "zh": "可以先學少量實用片語並固定反覆練，不必一次記全部。"
+        },
+        {
+          "en": "I would focus on a small number of phrases instead of trying to memorise everything at once.",
+          "zh": "可以先學少量實用片語並固定反覆練，不必一次記全部。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-104",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你想描述一個原本很擔心、後來卻順利完成的任務。",
+      "hint": "用 at first、but 串起前後變化。",
+      "answers": [
+        {
+          "en": "At first, I was worried about speaking in the meeting, but it went better than I expected.",
+          "zh": "原本很擔心會議發言，但結果比預期順利。"
+        },
+        {
+          "en": "I felt nervous before the meeting, though I managed to explain my ideas clearly.",
+          "zh": "原本很擔心會議發言，但結果比預期順利。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-105",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你想說明自己為什麼選擇較慢的交通方式。",
+      "hint": "說明取捨，讓別人理解你的選擇。",
+      "answers": [
+        {
+          "en": "It takes longer, but it is less stressful and gives me time to enjoy the view.",
+          "zh": "雖然比較久，但比較放鬆，也能看風景。"
+        },
+        {
+          "en": "I chose the slower route because I wanted a more relaxed journey.",
+          "zh": "雖然比較久，但比較放鬆，也能看風景。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-106",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "朋友推薦一部片，你有興趣，但想知道是否適合正在學英文的人。",
+      "hint": "enough 放在形容詞之後：easy enough。",
+      "answers": [
+        {
+          "en": "It sounds interesting. Is the dialogue easy enough for someone learning English?",
+          "zh": "聽起來有趣，裡面的對話適合英語學習者嗎？"
+        },
+        {
+          "en": "Would the film be suitable for an English learner, or is the language quite difficult?",
+          "zh": "聽起來有趣，裡面的對話適合英語學習者嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-107",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "你想表示自己不只想答對，更希望能把意思說清楚。",
+      "hint": "重點放在意思，而不是逐字背誦。",
+      "answers": [
+        {
+          "en": "I do not just want to get the answer right. I want to express my ideas clearly.",
+          "zh": "我不只是想答對，更想清楚表達自己的意思。"
+        },
+        {
+          "en": "Being understood matters more to me than repeating a perfect sentence.",
+          "zh": "我不只是想答對，更想清楚表達自己的意思。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-108",
+      "topic": "說明理由與觀點",
+      "level": "B1起步",
+      "role": "提問或回答",
+      "prompt": "朋友問你如何知道自己進步了。請用可以觀察到的變化回答。",
+      "hint": "用具體行為描述進步，不需要用考試分數。",
+      "answers": [
+        {
+          "en": "I notice that I can respond more quickly and ask more follow-up questions.",
+          "zh": "當我能更快回應、提出追問，或比較少卡住時，就知道自己有進步。"
+        },
+        {
+          "en": "I know I am improving when I hesitate less and can keep a conversation going.",
+          "zh": "當我能更快回應、提出追問，或比較少卡住時，就知道自己有進步。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-109",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你買到的衣服尺寸不合，想問是否能換成大一號。",
+      "hint": "exchange A for B 表示把 A 換成 B。",
+      "answers": [
+        {
+          "en": "This size is a bit small. Could I exchange it for a larger one?",
+          "zh": "這件有點小，可以換大一號嗎？"
+        },
+        {
+          "en": "Would it be possible to change this for the next size up?",
+          "zh": "這件有點小，可以換大一號嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-110",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你在店裡找不到標價，想知道價格及是否有其他顏色。",
+      "hint": "come in different colours 表示有不同顏色可選。",
+      "answers": [
+        {
+          "en": "How much is this, and does it come in any other colours?",
+          "zh": "這個多少錢？還有其他顏色嗎？"
+        },
+        {
+          "en": "Could you tell me the price? I would also like to see the other colours.",
+          "zh": "這個多少錢？還有其他顏色嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-111",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想買一個物品，但想先考慮一下，請禮貌回應店員。",
+      "hint": "不需要為暫時不購買找藉口。",
+      "answers": [
+        {
+          "en": "Thank you. I would like to think about it before deciding.",
+          "zh": "謝謝，我想先想一下，或再看看其他選擇。"
+        },
+        {
+          "en": "I am going to have a look around first, if that is all right.",
+          "zh": "謝謝，我想先想一下，或再看看其他選擇。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-112",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你想訂一個兩人桌，並詢問七點是否還有位子。",
+      "hint": "book a table 是英式常見訂位說法。",
+      "answers": [
+        {
+          "en": "Could I book a table for two at seven, please?",
+          "zh": "請問今晚七點可以訂兩人桌嗎？"
+        },
+        {
+          "en": "Do you have a table available for two people at seven this evening?",
+          "zh": "請問今晚七點可以訂兩人桌嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-113",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你需要把預約時間往後延半小時，請問是否可行。",
+      "hint": "為避免時間方向混淆，可直接說 thirty minutes later。",
+      "answers": [
+        {
+          "en": "Could we move my appointment back by half an hour?",
+          "zh": "可以把我的預約延後半小時嗎？"
+        },
+        {
+          "en": "Would it be possible to start thirty minutes later?",
+          "zh": "可以把我的預約延後半小時嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-114",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友問你今天有什麼計畫。請說先辦事，再找時間休息。",
+      "hint": "run errands 是外出處理日常雜事。",
+      "answers": [
+        {
+          "en": "I need to run a few errands first, and then I will take a break.",
+          "zh": "我要先辦幾件事，之後再休息一下。"
+        },
+        {
+          "en": "I have some things to sort out this morning, but I hope to relax afterwards.",
+          "zh": "我要先辦幾件事，之後再休息一下。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-115",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你想問室友是否介意你把窗戶打開，因為房間太悶。",
+      "hint": "Would you mind if…? 是禮貌詢問是否介意。",
+      "answers": [
+        {
+          "en": "Would you mind if I opened the window? It feels a bit stuffy in here.",
+          "zh": "房間有點悶，我可以開窗透透氣嗎？"
+        },
+        {
+          "en": "Is it all right if I open the window to let some fresh air in?",
+          "zh": "房間有點悶，我可以開窗透透氣嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-116",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你收到的包裹有一個零件缺少。請向客服描述並詢問補寄方式。",
+      "hint": "missing 是缺少，不是自己不見得能找到。",
+      "answers": [
+        {
+          "en": "One part is missing from my order. How can I get a replacement?",
+          "zh": "包裹到了，但少了一個零件，可以請你們補寄嗎？"
+        },
+        {
+          "en": "The parcel arrived, but one item was not included. Could you send it to me?",
+          "zh": "包裹到了，但少了一個零件，可以請你們補寄嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-117",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想知道網購商品大約何時會送達。",
+      "hint": "estimated 表示估計的，不是保證日期。",
+      "answers": [
+        {
+          "en": "When is my order expected to arrive?",
+          "zh": "這筆訂單預計什麼時候送達？"
+        },
+        {
+          "en": "Could you give me an estimated delivery date?",
+          "zh": "這筆訂單預計什麼時候送達？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-118",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "朋友想出去散步，但你看到天氣可能下雨。請提出備案。",
+      "hint": "用 might 表示可能，再提出替代方案。",
+      "answers": [
+        {
+          "en": "It might rain later. Shall we choose somewhere indoors instead?",
+          "zh": "晚點可能下雨，要不要改去室內，或把咖啡店當備案？"
+        },
+        {
+          "en": "If the weather gets worse, we could go to a cafe rather than walk outside.",
+          "zh": "晚點可能下雨，要不要改去室內，或把咖啡店當備案？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-119",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想請朋友推薦一間不太吵、適合聊天的地方。",
+      "hint": "somewhere quiet 是一個安靜的地方。",
+      "answers": [
+        {
+          "en": "Could you recommend somewhere quiet where we can talk?",
+          "zh": "可以推薦一個不太吵、適合聊天的地方嗎？"
+        },
+        {
+          "en": "Do you know a place that is not too noisy and would be good for a chat?",
+          "zh": "可以推薦一個不太吵、適合聊天的地方嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-120",
+      "topic": "生活安排與購物",
+      "level": "A2",
+      "role": "提問或回答",
+      "prompt": "你想說自己最近太忙，打算把練習分成短短的幾次。",
+      "hint": "fit in 表示在忙碌行程中安排出時間。",
+      "answers": [
+        {
+          "en": "I have been busy lately, so I am planning to practise in short sessions.",
+          "zh": "最近很忙，所以我想分成幾次短時間練習。"
+        },
+        {
+          "en": "Rather than study for a long time at once, I will fit in a few short practice sessions.",
+          "zh": "最近很忙，所以我想分成幾次短時間練習。"
+        }
+      ]
     }
   ]
 }
