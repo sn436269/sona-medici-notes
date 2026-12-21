@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-20T02:33:28.788Z",
+  "updatedAt": "2026-12-21T02:51:40.863Z",
   "days": [
+    {
+      "id": 56,
+      "topic": "旅行生活",
+      "title": "請協助叫計程車",
+      "it": "Può chiamare un taxi per favore?",
+      "en": "Could you call a taxi, please?",
+      "zh": "可以請您幫忙叫一輛計程車嗎？",
+      "pronunciation": "/pwɔ kjaˈma.re un ˈtak.si per faˈvo.re/",
+      "words": [
+        {
+          "it": "Può",
+          "en": "could you",
+          "zh": "您可以",
+          "ipa": "/pwɔ/",
+          "kk": "/kʊd ju/",
+          "pos": "動詞・禮貌請求",
+          "note": "potere 的第三人稱單數，對不熟悉的人使用禮貌稱呼 Lei。",
+          "hint": ""
+        },
+        {
+          "it": "chiamare",
+          "en": "call",
+          "zh": "叫、打電話",
+          "ipa": "/kjaˈma.re/",
+          "kk": "/kɔl/",
+          "pos": "動詞原形",
+          "note": "接在 può 後維持原形；chiamare un taxi 是叫計程車。",
+          "hint": ""
+        },
+        {
+          "it": "un taxi",
+          "en": "a taxi",
+          "zh": "一輛計程車",
+          "ipa": "/un ˈtak.si/",
+          "kk": "/ə ˈtæksɪ/",
+          "pos": "名詞片語",
+          "note": "taxi 是陽性名詞，單複數字形相同。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "與 favore 合用成 per favore，整體表示請。",
+          "hint": ""
+        },
+        {
+          "it": "favore",
+          "en": "favour",
+          "zh": "幫忙、好意",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 是完整禮貌用語，不逐字翻成為了好意。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-21",
+      "kk": "/kʊd ju kɔl ə ˈtæksɪ pliz/"
+    },
     {
       "id": 55,
       "topic": "旅行生活",
