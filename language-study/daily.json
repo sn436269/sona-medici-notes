@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-21T02:51:40.863Z",
+  "updatedAt": "2026-12-22T04:34:03.238Z",
   "days": [
+    {
+      "id": 57,
+      "topic": "旅行生活",
+      "title": "購買當地SIM卡",
+      "it": "Vorrei comprare una scheda SIM locale.",
+      "en": "I would like to buy a local SIM card.",
+      "zh": "我想買一張當地的SIM卡。",
+      "pronunciation": "/vorˈrɛi komˈpra.re ˈu.na ˈskɛ.da sim loˈka.le/",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "volere 的第一人稱單數條件式，用來禮貌表達需求。",
+          "hint": ""
+        },
+        {
+          "it": "comprare",
+          "en": "buy",
+          "zh": "購買",
+          "ipa": "/komˈpra.re/",
+          "kk": "/baɪ/",
+          "pos": "動詞原形",
+          "note": "接在 vorrei 後面使用動詞原形。",
+          "hint": ""
+        },
+        {
+          "it": "una scheda",
+          "en": "a card",
+          "zh": "一張卡",
+          "ipa": "/ˈu.na ˈskɛ.da/",
+          "kk": "/ə kɑrd/",
+          "pos": "陰性名詞片語",
+          "note": "scheda 是陰性，因此搭配 una。",
+          "hint": ""
+        },
+        {
+          "it": "SIM",
+          "en": "SIM",
+          "zh": "用戶識別卡",
+          "ipa": "/sim/",
+          "kk": "/sɪm/",
+          "pos": "縮寫",
+          "note": "scheda SIM 是手機使用的 SIM 卡；確認裝置是否支援實體卡。",
+          "hint": ""
+        },
+        {
+          "it": "locale",
+          "en": "local",
+          "zh": "當地的",
+          "ipa": "/loˈka.le/",
+          "kk": "/ˈlokəl/",
+          "pos": "形容詞",
+          "note": "在這裡修飾 scheda SIM；單數陰陽性皆用 locale。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-22",
+      "kk": "/aɪ wʊd laɪk tə baɪ ə ˈlokəl sɪm kɑrd/"
+    },
     {
       "id": 56,
       "topic": "旅行生活",
