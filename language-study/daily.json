@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-22T04:34:03.238Z",
+  "updatedAt": "2026-12-23T03:48:05.039Z",
   "days": [
+    {
+      "id": 58,
+      "topic": "旅行生活",
+      "title": "遺失錢包",
+      "it": "Ho perso il mio portafoglio.",
+      "en": "I have lost my wallet.",
+      "zh": "我的錢包不見了。",
+      "pronunciation": "/ɔ ˈpɛr.so il ˈmi.o por.taˈfɔʎ.ʎo/",
+      "words": [
+        {
+          "it": "Ho",
+          "en": "I have",
+          "zh": "我有",
+          "ipa": "/ɔ/",
+          "kk": "/aɪ hæv/",
+          "pos": "助動詞",
+          "note": "avere 的第一人稱單數，在這裡幫助構成近過去時。",
+          "hint": ""
+        },
+        {
+          "it": "perso",
+          "en": "lost",
+          "zh": "弄丟了",
+          "ipa": "/ˈpɛr.so/",
+          "kk": "/lɔst/",
+          "pos": "過去分詞",
+          "note": "perdere 的過去分詞；ho perso 表示我弄丟了。",
+          "hint": ""
+        },
+        {
+          "it": "il",
+          "en": "the",
+          "zh": "陽性定冠詞",
+          "ipa": "/il/",
+          "kk": "/ðə/",
+          "pos": "定冠詞",
+          "note": "義大利文一般會在所有格 mio 前保留定冠詞。",
+          "hint": ""
+        },
+        {
+          "it": "mio",
+          "en": "my",
+          "zh": "我的",
+          "ipa": "/ˈmi.o/",
+          "kk": "/maɪ/",
+          "pos": "所有格形容詞",
+          "note": "配合陽性單數 portafoglio 使用 mio。",
+          "hint": ""
+        },
+        {
+          "it": "portafoglio",
+          "en": "wallet",
+          "zh": "錢包",
+          "ipa": "/por.taˈfɔʎ.ʎo/",
+          "kk": "/ˈwɑlɪt/",
+          "pos": "陽性名詞",
+          "note": "重音在 fo；gli 的發音不同於英文字母 g。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-23",
+      "kk": "/aɪ hæv lɔst maɪ ˈwɑlɪt/"
+    },
     {
       "id": 57,
       "topic": "旅行生活",
