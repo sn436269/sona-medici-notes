@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-23T03:48:05.039Z",
+  "updatedAt": "2026-12-24T03:51:07.253Z",
   "days": [
+    {
+      "id": 59,
+      "topic": "旅行生活",
+      "title": "尋找最近的藥局",
+      "it": "Dove si trova la farmacia più vicina?",
+      "en": "Where is the nearest pharmacy?",
+      "zh": "最近的藥局在哪裡？",
+      "pronunciation": "/ˈdo.ve si ˈtrɔ.va la far.maˈtʃi.a pju vviˈtʃi.na/",
+      "words": [
+        {
+          "it": "Dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "詢問位置時放在句首。",
+          "hint": ""
+        },
+        {
+          "it": "si trova",
+          "en": "is located",
+          "zh": "位於",
+          "ipa": "/si ˈtrɔ.va/",
+          "kk": "/ɪz ˈloketɪd/",
+          "pos": "動詞片語",
+          "note": "trovarsi 的第三人稱單數，詢問地點在哪裡。",
+          "hint": ""
+        },
+        {
+          "it": "la farmacia",
+          "en": "the pharmacy",
+          "zh": "藥局",
+          "ipa": "/la far.maˈtʃi.a/",
+          "kk": "/ðə ˈfɑrməsɪ/",
+          "pos": "陰性名詞片語",
+          "note": "farmacia 的重音在 ci；cia 在這裡分讀 /tʃi.a/。",
+          "hint": ""
+        },
+        {
+          "it": "più",
+          "en": "more",
+          "zh": "更",
+          "ipa": "/pju/",
+          "kk": "/mɔr/",
+          "pos": "副詞",
+          "note": "與定冠詞及 vicina 合用，形成最近的意思。",
+          "hint": ""
+        },
+        {
+          "it": "vicina",
+          "en": "near",
+          "zh": "近的",
+          "ipa": "/viˈtʃi.na/",
+          "kk": "/nɪr/",
+          "pos": "形容詞・陰性單數",
+          "note": "配合陰性單數 farmacia；陽性單數是 vicino。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-24",
+      "kk": "/wɛr ɪz ðə ˈnɪrɪst ˈfɑrməsɪ/"
+    },
     {
       "id": 58,
       "topic": "旅行生活",
