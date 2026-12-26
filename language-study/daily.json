@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-25T03:36:44.527Z",
+  "updatedAt": "2026-12-26T03:33:36.021Z",
   "days": [
+    {
+      "id": 61,
+      "topic": "旅行生活",
+      "title": "詢問隔天雨勢",
+      "it": "Domani ci sarà molta pioggia?",
+      "en": "Will there be a lot of rain tomorrow?",
+      "zh": "明天會下很多雨嗎？",
+      "pronunciation": "/doˈma.ni tʃi saˈra ˈmol.ta ˈpjɔd.dʒa/",
+      "words": [
+        {
+          "it": "Domani",
+          "en": "tomorrow",
+          "zh": "明天",
+          "ipa": "/doˈma.ni/",
+          "kk": "/təˈmɑro/",
+          "pos": "時間副詞",
+          "note": "可放句首或句尾，表示事情發生的時間。",
+          "hint": ""
+        },
+        {
+          "it": "ci",
+          "en": "there",
+          "zh": "那裡、存在用語ci",
+          "ipa": "/tʃi/",
+          "kk": "/ðɛr/",
+          "pos": "存在句小詞",
+          "note": "與 essere 搭配形成存在句，不宜單獨逐字翻譯。",
+          "hint": ""
+        },
+        {
+          "it": "sarà",
+          "en": "will be",
+          "zh": "將會是、將會有",
+          "ipa": "/saˈra/",
+          "kk": "/wɪl bi/",
+          "pos": "動詞・未來式",
+          "note": "essere 的第三人稱單數未來式；ci sarà 表示將會有。",
+          "hint": ""
+        },
+        {
+          "it": "molta",
+          "en": "a lot of",
+          "zh": "很多",
+          "ipa": "/ˈmol.ta/",
+          "kk": "/ə lɑt əv/",
+          "pos": "數量形容詞・陰性單數",
+          "note": "pioggia 在這裡作不可數概念，使用陰性單數 molta。",
+          "hint": ""
+        },
+        {
+          "it": "pioggia",
+          "en": "rain",
+          "zh": "雨",
+          "ipa": "/ˈpjɔd.dʒa/",
+          "kk": "/ren/",
+          "pos": "陰性名詞",
+          "note": "重音在第一音節；gg 讀成較長的 /dʒ/。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-26",
+      "kk": "/wɪl ðɛr bi ə lɑt əv ren təˈmɑro/"
+    },
     {
       "id": 60,
       "topic": "旅行生活",
