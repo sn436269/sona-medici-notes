@@ -1,8 +1,71 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-26T03:33:36.021Z",
+  "updatedAt": "2026-12-27T03:01:28.432Z",
   "days": [
+    {
+      "id": 62,
+      "topic": "旅行生活",
+      "title": "請對方寫下地址",
+      "it": "Può scrivere questo indirizzo qui?",
+      "en": "Could you write this address here?",
+      "zh": "可以請您把這個地址寫在這裡嗎？",
+      "pronunciation": "/pwɔ ˈskri.ve.re ˈkwɛs.to in.diˈrit.tso kwi/",
+      "words": [
+        {
+          "it": "Può",
+          "en": "could you",
+          "zh": "您可以",
+          "ipa": "/pwɔ/",
+          "kk": "/kʊd ju/",
+          "pos": "動詞・禮貌請求",
+          "note": "用 Lei 的動詞形式禮貌請對方協助。",
+          "hint": ""
+        },
+        {
+          "it": "scrivere",
+          "en": "write",
+          "zh": "書寫",
+          "ipa": "/ˈskri.ve.re/",
+          "kk": "/raɪt/",
+          "pos": "動詞原形",
+          "note": "在 può 後使用動詞原形，重音在 scri。",
+          "hint": ""
+        },
+        {
+          "it": "questo",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.to/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陽性單數",
+          "note": "修飾陽性單數 indirizzo。",
+          "hint": ""
+        },
+        {
+          "it": "indirizzo",
+          "en": "address",
+          "zh": "地址",
+          "ipa": "/in.diˈrit.tso/",
+          "kk": "/əˈdrɛs/",
+          "pos": "陽性名詞",
+          "note": "在這裡指街道地址，也可用於電子郵件地址。",
+          "hint": ""
+        },
+        {
+          "it": "qui",
+          "en": "here",
+          "zh": "這裡",
+          "ipa": "/kwi/",
+          "kk": "/hɪr/",
+          "pos": "地點副詞",
+          "note": "可配合指著紙張，請對方在指定位置寫下。",
+          "hint": ""
+        }
+      ],
+      "date": "2026-12-27",
+      "kk": "/kʊd ju raɪt ðɪs əˈdrɛs hɪr/"
+    },
     {
       "id": 61,
       "topic": "旅行生活",
