@@ -138,6 +138,198 @@
       "file": "audio/sv-lara-79a9a3349f9150f19873.m4a",
       "sha256": "79a9a3349f9150f1987351f8af698c4842ed092778d1098185bf4fd187bb3138",
       "seconds": 1.82
+    },
+    "Jag": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag",
+      "file": "audio/sv-lara-efac53dfebf9b5710854.m4a",
+      "sha256": "efac53dfebf9b5710854c9fd74c94acb3e0c247f9fdee88763f7c418502645e4",
+      "seconds": 1.82
+    },
+    "heter": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "heter",
+      "file": "audio/sv-lara-074e75b20d4596716621.m4a",
+      "sha256": "074e75b20d45967166218ad4abedadf44423d0fde5740f95196c6d2e5a003c21",
+      "seconds": 0.775
+    },
+    "bor": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "bor",
+      "file": "audio/sv-lara-c97a53b8b2cdd9aec552.m4a",
+      "sha256": "c97a53b8b2cdd9aec5525d7dd88a2fd6d8c569b3804ce6a67d85091e0f688b9f",
+      "seconds": 0.7125
+    },
+    "i": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "i",
+      "file": "audio/sv-lara-16518fd79926b4e88292.m4a",
+      "sha256": "16518fd79926b4e882925023126984a7ba3fbb824df87eee306eb5b493bc362a",
+      "seconds": 0.6875
+    },
+    "Taiwan": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Taiwan",
+      "file": "audio/sv-lara-eeaf2b69fbac027cbce5.m4a",
+      "sha256": "eeaf2b69fbac027cbce5651c8589764f4f858276ac6011093b1a1599371dc55b",
+      "seconds": 1.82
+    },
+    "Du": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Du",
+      "file": "audio/sv-lara-f30b3d89b623d91a2a3a.m4a",
+      "sha256": "f30b3d89b623d91a2a3a8aced99eaef47aedd52f8487df7b9c7f962efbd13a10",
+      "seconds": 0.675
+    },
+    "är": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "är",
+      "file": "audio/sv-lara-e9aadb425e252eda1ed4.m4a",
+      "sha256": "e9aadb425e252eda1ed49744b469496410fd34f56041e9e9a9faff9eece97cca",
+      "seconds": 0.725
+    },
+    "så": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "så",
+      "file": "audio/sv-lara-685a1d670793c6ccb904.m4a",
+      "sha256": "685a1d670793c6ccb9042f632bfc0e4bbd8ba00f377951201459740108180e92",
+      "seconds": 0.7
+    },
+    "snygg": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "snygg",
+      "file": "audio/sv-lara-61a6476f757d50610dc5.m4a",
+      "sha256": "61a6476f757d50610dc57ed066dc491b9bc75311223e22024dbe26b47b3f91b9",
+      "seconds": 0.8
+    },
+    "ser": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "ser",
+      "file": "audio/sv-lara-d061bedf64a08e123407.m4a",
+      "sha256": "d061bedf64a08e123407aa711f1189752c0e442f520074baf35433c2056204d5",
+      "seconds": 1.82
+    },
+    "bra": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "bra",
+      "file": "audio/sv-lara-6ff0f697bb75095147cc.m4a",
+      "sha256": "6ff0f697bb75095147cc722807be964b89e80d811415b6a02195e5bcdbb47425",
+      "seconds": 0.7625
+    },
+    "ut": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "ut",
+      "file": "audio/sv-lara-b2df837c35dfc4c7c64c.m4a",
+      "sha256": "b2df837c35dfc4c7c64ccdc698b4fae018367f81b83b5e00029d815984bb8c63",
+      "seconds": 0.7625
+    },
+    "ska": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "ska",
+      "file": "audio/sv-lara-0b10985f97cdcd2ccf7a.m4a",
+      "sha256": "0b10985f97cdcd2ccf7a1338196cd58b22b8479760718250b7fbb9b079bb72e4",
+      "seconds": 1.82
+    },
+    "äta": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "äta",
+      "file": "audio/sv-lara-8ba74433dbf761561427.m4a",
+      "sha256": "8ba74433dbf7615614273581990406f08f669fd97c53062ff15de71705827df2",
+      "seconds": 1.82
+    },
+    "middag": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "middag",
+      "file": "audio/sv-lara-1614ac0d506d94e5d488.m4a",
+      "sha256": "1614ac0d506d94e5d48890be471447654975ac33de6eb76118d4606cf4ba6153",
+      "seconds": 1.82
+    },
+    "lunch": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "lunch",
+      "file": "audio/sv-lara-46ebce7822a0cb1b8a69.m4a",
+      "sha256": "46ebce7822a0cb1b8a69c3b7b2515f69abe28a63c9e199ff1635dac57fbd9d2d",
+      "seconds": 1.82
+    },
+    "dricka": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "dricka",
+      "file": "audio/sv-lara-690fe043911c1cc639ed.m4a",
+      "sha256": "690fe043911c1cc639edc911692bb651444b768da113b2653af90809f2c02a3b",
+      "seconds": 1.82
+    },
+    "kaffe": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "kaffe",
+      "file": "audio/sv-lara-91050419d680c972b571.m4a",
+      "sha256": "91050419d680c972b571d3236334c23b723843f07cec72d55fb915d2648e8fef",
+      "seconds": 0.775
+    },
+    "vatten": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "vatten",
+      "file": "audio/sv-lara-2e0d020ba87f17a4b735.m4a",
+      "sha256": "2e0d020ba87f17a4b735533578e4c970cc6833151ce3cf9751bc2a6d5680a1cb",
+      "seconds": 1.82
+    },
+    "Får": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Får",
+      "file": "audio/sv-lara-2c5a1b4ab37716013a5d.m4a",
+      "sha256": "2c5a1b4ab37716013a5d2c7f3e72f186a421b498ff1aed2b64d1a5b5e038dfa7",
+      "seconds": 1.82
+    },
+    "Kan": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan",
+      "file": "audio/sv-lara-6b071b929800d57715b9.m4a",
+      "sha256": "6b071b929800d57715b9acc9c3b46d67ffe6fe1c1b634f5263c0197323c21c1b",
+      "seconds": 0.7375
+    },
+    "få": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "få",
+      "file": "audio/sv-lara-facb3f3d54897e50bb8f.m4a",
+      "sha256": "facb3f3d54897e50bb8f9d69c1338d111b8f3031c3c110b96e31f549f90d3b21",
+      "seconds": 0.7875
+    },
+    "lite": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "lite",
+      "file": "audio/sv-lara-c30fe79ae664794e0725.m4a",
+      "sha256": "c30fe79ae664794e07254fa443605eac93089d5b0ba7cf0f1cd92edfc800481b",
+      "seconds": 1.82
+    },
+    "en kopp": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "en kopp",
+      "file": "audio/sv-lara-72ab760a13ea3fabdcc0.m4a",
+      "sha256": "72ab760a13ea3fabdcc0982837a7ee604c633c20ab412a48375463ce485b91c7",
+      "seconds": 1.82
     }
   }
 }

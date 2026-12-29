@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "title": "瑞典語 · 第一課",
+  "version": 2,
+  "title": "瑞典語 · 單字與句子",
   "topic": "打招呼與基本回應",
   "words": [
     {
@@ -64,37 +64,181 @@
           "sv": "Jag heter Sona.",
           "zh": "我叫 Sona",
           "ipa": "/jɑː ˈheːtɛr ˈsoːna/",
-          "en": "My name is Sona."
+          "en": "My name is Sona.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "heter",
+              "en": "am called",
+              "zh": "叫做",
+              "ipa": "/ˈheːtɛr/"
+            }
+          ]
         },
         {
           "sv": "Jag bor i Taiwan.",
           "zh": "我住在台灣",
           "ipa": "/jɑː buːr iː tajˈwan/",
-          "en": "I live in Taiwan."
+          "en": "I live in Taiwan.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "bor",
+              "en": "live",
+              "zh": "居住",
+              "ipa": "/buːr/"
+            },
+            {
+              "sv": "i",
+              "en": "in",
+              "zh": "在……裡／在",
+              "ipa": "/iː/"
+            },
+            {
+              "sv": "Taiwan",
+              "en": "Taiwan",
+              "zh": "台灣",
+              "ipa": "/tajˈwan/"
+            }
+          ]
         },
         {
           "sv": "Du är så snygg!",
           "zh": "你好帥！",
           "ipa": "/dʉː ɛːr soː snʏɡː/",
-          "en": "You are so handsome!"
+          "en": "You are so handsome!",
+          "words": [
+            {
+              "sv": "Du",
+              "en": "you",
+              "zh": "你",
+              "ipa": "/dʉː/"
+            },
+            {
+              "sv": "är",
+              "en": "are",
+              "zh": "是",
+              "ipa": "/ɛːr/"
+            },
+            {
+              "sv": "så",
+              "en": "so",
+              "zh": "這麼／如此",
+              "ipa": "/soː/"
+            },
+            {
+              "sv": "snygg",
+              "en": "good-looking",
+              "zh": "好看的／帥氣的",
+              "ipa": "/snʏɡː/"
+            }
+          ]
         },
         {
           "sv": "Du ser bra ut!",
           "zh": "你看起來很好看！",
           "ipa": "/dʉː seːr brɑː ʉːt/",
-          "en": "You look great!"
+          "en": "You look great!",
+          "words": [
+            {
+              "sv": "Du",
+              "en": "you",
+              "zh": "你",
+              "ipa": "/dʉː/"
+            },
+            {
+              "sv": "ser",
+              "en": "look",
+              "zh": "看起來（與 ut 搭配）",
+              "ipa": "/seːr/"
+            },
+            {
+              "sv": "bra",
+              "en": "good",
+              "zh": "好",
+              "ipa": "/brɑː/"
+            },
+            {
+              "sv": "ut",
+              "en": "out",
+              "zh": "外；ser … ut 表示看起來",
+              "ipa": "/ʉːt/"
+            }
+          ]
         },
         {
           "sv": "Jag ska äta middag.",
           "zh": "我要吃晚餐",
           "ipa": "/jɑː ska ˈɛːta ˈmɪdːɑːɡ/",
-          "en": "I am going to have dinner."
+          "en": "I am going to have dinner.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "ska",
+              "en": "am going to",
+              "zh": "將要／打算",
+              "ipa": "/ska/"
+            },
+            {
+              "sv": "äta",
+              "en": "eat",
+              "zh": "吃",
+              "ipa": "/ˈɛːta/"
+            },
+            {
+              "sv": "middag",
+              "en": "dinner",
+              "zh": "晚餐",
+              "ipa": "/ˈmɪdːɑːɡ/"
+            }
+          ]
         },
         {
           "sv": "Jag ska äta lunch.",
           "zh": "我要吃午餐",
           "ipa": "/jɑː ska ˈɛːta lɵnɧ/",
-          "en": "I am going to have lunch."
+          "en": "I am going to have lunch.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "ska",
+              "en": "am going to",
+              "zh": "將要／打算",
+              "ipa": "/ska/"
+            },
+            {
+              "sv": "äta",
+              "en": "eat",
+              "zh": "吃",
+              "ipa": "/ˈɛːta/"
+            },
+            {
+              "sv": "lunch",
+              "en": "lunch",
+              "zh": "午餐",
+              "ipa": "/lɵnɧ/"
+            }
+          ]
         }
       ]
     },
@@ -106,25 +250,135 @@
           "sv": "Jag ska dricka kaffe.",
           "zh": "我要喝咖啡",
           "ipa": "/jɑː ska ˈdrɪkːa ˈkafːɛ/",
-          "en": "I am going to drink coffee."
+          "en": "I am going to drink coffee.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "ska",
+              "en": "am going to",
+              "zh": "將要／打算",
+              "ipa": "/ska/"
+            },
+            {
+              "sv": "dricka",
+              "en": "drink",
+              "zh": "喝",
+              "ipa": "/ˈdrɪkːa/"
+            },
+            {
+              "sv": "kaffe",
+              "en": "coffee",
+              "zh": "咖啡",
+              "ipa": "/ˈkafːɛ/"
+            }
+          ]
         },
         {
           "sv": "Jag ska dricka vatten.",
           "zh": "我要喝水",
           "ipa": "/jɑː ska ˈdrɪkːa ˈvatːɛn/",
-          "en": "I am going to drink water."
+          "en": "I am going to drink water.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "ska",
+              "en": "am going to",
+              "zh": "將要／打算",
+              "ipa": "/ska/"
+            },
+            {
+              "sv": "dricka",
+              "en": "drink",
+              "zh": "喝",
+              "ipa": "/ˈdrɪkːa/"
+            },
+            {
+              "sv": "vatten",
+              "en": "water",
+              "zh": "水",
+              "ipa": "/ˈvatːɛn/"
+            }
+          ]
         },
         {
           "sv": "Får jag dricka vatten?",
           "zh": "我可以喝水嗎？",
           "ipa": "/foːr jɑː ˈdrɪkːa ˈvatːɛn/",
-          "en": "May I drink some water?"
+          "en": "May I drink some water?",
+          "words": [
+            {
+              "sv": "Får",
+              "en": "may",
+              "zh": "可以（詢問許可）",
+              "ipa": "/foːr/"
+            },
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "dricka",
+              "en": "drink",
+              "zh": "喝",
+              "ipa": "/ˈdrɪkːa/"
+            },
+            {
+              "sv": "vatten",
+              "en": "water",
+              "zh": "水",
+              "ipa": "/ˈvatːɛn/"
+            }
+          ]
         },
         {
           "sv": "Kan jag få lite vatten?",
           "zh": "可以給我一點水嗎？",
           "ipa": "/kan jɑː foː ˈliːtɛ ˈvatːɛn/",
-          "en": "Could I have some water?"
+          "en": "Could I have some water?",
+          "words": [
+            {
+              "sv": "Kan",
+              "en": "can",
+              "zh": "可以／能夠",
+              "ipa": "/kan/"
+            },
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            },
+            {
+              "sv": "vatten",
+              "en": "water",
+              "zh": "水",
+              "ipa": "/ˈvatːɛn/"
+            }
+          ]
         }
       ]
     },
@@ -136,7 +390,39 @@
           "sv": "Kan jag få en kopp kaffe?",
           "zh": "可以給我一杯咖啡嗎？",
           "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ/",
-          "en": "Could I have a cup of coffee?"
+          "en": "Could I have a cup of coffee?",
+          "words": [
+            {
+              "sv": "Kan",
+              "en": "can",
+              "zh": "可以／能夠",
+              "ipa": "/kan/"
+            },
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "en kopp",
+              "en": "a cup",
+              "zh": "一杯",
+              "ipa": "/ɛn kɔpː/"
+            },
+            {
+              "sv": "kaffe",
+              "en": "coffee",
+              "zh": "咖啡",
+              "ipa": "/ˈkafːɛ/"
+            }
+          ]
         }
       ]
     }
