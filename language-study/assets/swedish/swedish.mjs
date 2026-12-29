@@ -13,9 +13,11 @@ function renderRow(item,sentence=false){
  const ipa=document.createElement('span');ipa.className='ipa';ipa.textContent=item.ipa||'';actions.append(button,ipa);row.append(zh,sv,en,actions);return row;
 }
 const supplements=document.getElementById('rows');supplements.replaceChildren(...data.words.map(w=>renderRow(w)),renderRow(data.sentence,true));
-for(const day of [...(data.days||[])].reverse()){
- const details=document.createElement('details');details.className='daily-card';details.open=day.date===data.syncedThrough;
- const summary=document.createElement('summary');summary.textContent=day.date.replaceAll('-','/')+' · '+day.title;details.append(summary);
+const newestDate=(data.days||[]).map(day=>day.date).sort().at(-1);
+for(const day of [...(data.days||[])].sort((a,b)=>b.date.localeCompare(a.date))){
+ const latest=day.date===newestDate;
+ const details=document.createElement(latest?'section':'details');details.className='daily-card';if(latest)details.dataset.current='true';
+ const summary=document.createElement(latest?'h2':'summary');summary.textContent=(latest?'最新一課 · ':'')+day.date.replaceAll('-','/')+' · '+day.title;details.append(summary);
  for(const item of day.sentences){const lesson=document.createElement('section');lesson.className='sentence-lesson';const heading=document.createElement('p');heading.className='lesson-heading';heading.textContent='單字 → 句子';const rows=document.createElement('div');rows.className='rows';rows.append(...(item.words||[]).map(w=>renderRow(w)),renderRow(item,true));lesson.append(heading,rows);details.append(lesson);}
  document.getElementById('daily-lessons').append(details);
 }
