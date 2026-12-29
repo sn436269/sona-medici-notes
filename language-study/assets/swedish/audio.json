@@ -331,6 +331,206 @@
       "sha256": "72ab760a13ea3fabdcc0982837a7ee604c633c20ab412a48375463ce485b91c7",
       "seconds": 1.82
     },
+    "te": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "te",
+      "file": "audio/sv-lara-036ad4ab0d62fb50bb19.m4a",
+      "sha256": "036ad4ab0d62fb50bb19a7d70b0928d507c7be0407bc98230abb6ab01c42fc4a",
+      "seconds": 0.7625
+    },
+    "Kan jag få en kopp te?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få en kopp te?",
+      "file": "audio/sv-lara-a7768a48eb69f170e496.m4a",
+      "sha256": "a7768a48eb69f170e496f89ca1606d89f4a00fc5d7c37ac261c35e8aaeafa202",
+      "seconds": 1.82
+    },
+    "betala": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "betala",
+      "file": "audio/sv-lara-63bb5b0acb5cc37076e0.m4a",
+      "sha256": "63bb5b0acb5cc37076e0e140c79a4a6cf7bea1d320a5b54d0e71a8dab8018922",
+      "seconds": 1.82
+    },
+    "med": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "med",
+      "file": "audio/sv-lara-12d7a033ab46bf494bd2.m4a",
+      "sha256": "12d7a033ab46bf494bd2441948e270f8e33b195b0c7b21eae4b5fbc28b6bdaaa",
+      "seconds": 0.7
+    },
+    "kort": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "kort",
+      "file": "audio/sv-lara-83c8fa58707c8978320d.m4a",
+      "sha256": "83c8fa58707c8978320dfbb54c9cbfdedd28eed1745748484409389eb0c5ecc5",
+      "seconds": 0.7625
+    },
+    "Kan jag betala med kort?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag betala med kort?",
+      "file": "audio/sv-lara-1651352a5b824675c647.m4a",
+      "sha256": "1651352a5b824675c64701670cd927b3f434d6bb2a58ba13896855919d8878c6",
+      "seconds": 1.82
+    },
+    "Finns": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Finns",
+      "file": "audio/sv-lara-2838cbf1f5764bc50eb7.m4a",
+      "sha256": "2838cbf1f5764bc50eb7781e5d954e68e2d36b5c3ef58e760069b1a66313ff71",
+      "seconds": 1.82
+    },
+    "det": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "det",
+      "file": "audio/sv-lara-8949f9e375c3563bd96d.m4a",
+      "sha256": "8949f9e375c3563bd96dde2dff5f9423f54aff6e5ddc1b5907e5e1fd24d3a67a",
+      "seconds": 0.7125
+    },
+    "en": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "en",
+      "file": "audio/sv-lara-a57d3e7a9a816429ffba.m4a",
+      "sha256": "a57d3e7a9a816429ffbabaf2c32e64ad2d8d894b4bf974da2a42846d78cfd5da",
+      "seconds": 0.6625
+    },
+    "toalett": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "toalett",
+      "file": "audio/sv-lara-eea1190954fe0de200fa.m4a",
+      "sha256": "eea1190954fe0de200fa49ea2c57aa2ffbd179c990b6b6836af9e635b949b432",
+      "seconds": 1.82
+    },
+    "här": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "här",
+      "file": "audio/sv-lara-88ca4a727610d1ff4c56.m4a",
+      "sha256": "88ca4a727610d1ff4c56aa45f494f0c147dbfaeacc66b47c99d4d5eee21d2d8e",
+      "seconds": 0.7875
+    },
+    "Finns det en toalett här?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Finns det en toalett här?",
+      "file": "audio/sv-lara-767de7beb90bf10dea34.m4a",
+      "sha256": "767de7beb90bf10dea340bd49ce674ea2bd38e5eee3576406420be47c36a283f",
+      "seconds": 1.82
+    },
+    "hjälpa": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "hjälpa",
+      "file": "audio/sv-lara-8f47eb4e7073dea297e8.m4a",
+      "sha256": "8f47eb4e7073dea297e8058254d6d3c33b7e4957e89073cdba92c0948e9ff2b9",
+      "seconds": 1.82
+    },
+    "mig": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "mig",
+      "file": "audio/sv-lara-854186cf41728ed2a6ad.m4a",
+      "sha256": "854186cf41728ed2a6ad593e0d36be5d7e4eb43dfa7e68bfda9b1082f85a83ee",
+      "seconds": 0.725
+    },
+    "Kan du hjälpa mig lite?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan du hjälpa mig lite?",
+      "file": "audio/sv-lara-415ffd4528fa91750748.m4a",
+      "sha256": "415ffd4528fa9175074899e1138408f8ceb852ea1e5bb56ee805d2979ee50d75",
+      "seconds": 1.82
+    },
+    "vill": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "vill",
+      "file": "audio/sv-lara-548fb2ca9cc789c7aa7e.m4a",
+      "sha256": "548fb2ca9cc789c7aa7e69bdf9a627b26089cda5f4034fd784cfb6c1d5c21fc3",
+      "seconds": 0.75
+    },
+    "köpa": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "köpa",
+      "file": "audio/sv-lara-d0b8f7bf16425ef5afce.m4a",
+      "sha256": "d0b8f7bf16425ef5afce0c77a68d9e1ad833ec9ac4f98aa738e8fc189b33391b",
+      "seconds": 1.82
+    },
+    "biljett": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "biljett",
+      "file": "audio/sv-lara-8c992201b4423ffc0c1c.m4a",
+      "sha256": "8c992201b4423ffc0c1ca17b2d510a0afb32adad39f2ae245f980ca495c9e446",
+      "seconds": 1.82
+    },
+    "Jag vill köpa en biljett.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag vill köpa en biljett.",
+      "file": "audio/sv-lara-d584fe8ab3813b47ab66.m4a",
+      "sha256": "d584fe8ab3813b47ab66fd4ea756f70e2a7602607ca206c7d9b390b4c4730118",
+      "seconds": 1.82
+    },
+    "När": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "När",
+      "file": "audio/sv-lara-46c99532b4c1ed812b92.m4a",
+      "sha256": "46c99532b4c1ed812b92e1eff9f39d3b6d6ffd5647d71edbc942d66b9dc8ceb6",
+      "seconds": 1.82
+    },
+    "går": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "går",
+      "file": "audio/sv-lara-2c9c4645a328754e4bd0.m4a",
+      "sha256": "2c9c4645a328754e4bd0e34f1c07922631475e8f8b7b756ce02e7aa704e33e07",
+      "seconds": 1.82
+    },
+    "nästa": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "nästa",
+      "file": "audio/sv-lara-570c0d023042359534c1.m4a",
+      "sha256": "570c0d023042359534c1ed892673f95918dd5cdda1b3a79846b1e923d2eba191",
+      "seconds": 1.82
+    },
+    "tåg": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "tåg",
+      "file": "audio/sv-lara-0849771fa5373e61001d.m4a",
+      "sha256": "0849771fa5373e61001d98ee6eab4021b63e268d60baf4843b1424d9798d9f14",
+      "seconds": 1.82
+    },
+    "till centrum": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "till centrum",
+      "file": "audio/sv-lara-b2ca34d752dad903a421.m4a",
+      "sha256": "b2ca34d752dad903a421d87e6025ac58e9e54a6ca5d48ea535b90c3e1a76ba0e",
+      "seconds": 1.82
+    },
+    "När går nästa tåg till centrum?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "När går nästa tåg till centrum?",
+      "file": "audio/sv-lara-1be75499d107fa33620a.m4a",
+      "sha256": "1be75499d107fa33620aa61c91242e2c7bc17ea6d5b812302da62eed40c01c27",
+      "seconds": 1.975
+    },
     "Kan jag": {
       "provider": "Lara Translate",
       "language": "sv-SE",
@@ -354,6 +554,190 @@
       "file": "audio/sv-lara-520c9632597d6fc4c4c6.m4a",
       "sha256": "520c9632597d6fc4c4c65305f474da5a41fa8825a514a9aa047bf9d652c7b882",
       "seconds": 2.3125
+    },
+    "Kan jag få en kopp te, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få en kopp te, tack?",
+      "file": "audio/sv-lara-cd2c0e9f90ba2ab0b8bb.m4a",
+      "sha256": "cd2c0e9f90ba2ab0b8bb9b1e12eb26a732cf1d5e034d01c5e54644e2617df75a",
+      "seconds": 2.05
+    },
+    "Ursäkta": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Ursäkta",
+      "file": "audio/sv-lara-66090eb8dd1f02c776fb.m4a",
+      "sha256": "66090eb8dd1f02c776fb5e8bd8d466472db26d08fc14d1aefc44244c20783ed9",
+      "seconds": 1.82
+    },
+    "finns det": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "finns det",
+      "file": "audio/sv-lara-8ac0eee75d82b905a164.m4a",
+      "sha256": "8ac0eee75d82b905a164341837de770ea8a0264e91b9b56e3338fae1e153661f",
+      "seconds": 1.82
+    },
+    "Ursäkta, finns det en toalett här?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Ursäkta, finns det en toalett här?",
+      "file": "audio/sv-lara-4194faef18d2689e666d.m4a",
+      "sha256": "4194faef18d2689e666de7996d1cd911a2fb13d0b2fe9db378e0005441349aa7",
+      "seconds": 2.575
+    },
+    "Skulle": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Skulle",
+      "file": "audio/sv-lara-c813e9479fee797d245e.m4a",
+      "sha256": "c813e9479fee797d245e95cee5b454687349430d81e826e3e94fb1ac19c25818",
+      "seconds": 0.725
+    },
+    "kunna": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "kunna",
+      "file": "audio/sv-lara-6d32ff71bb649b109541.m4a",
+      "sha256": "6d32ff71bb649b1095410d87d08ea6300638774c61e1af51506259b2ebdf2617",
+      "seconds": 0.7625
+    },
+    "Skulle du kunna hjälpa mig?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Skulle du kunna hjälpa mig?",
+      "file": "audio/sv-lara-63fa6f06d80de6e959a7.m4a",
+      "sha256": "63fa6f06d80de6e959a7b597ed8bac7b91e350fef9d4ff65c741e678c3edf648",
+      "seconds": 1.82
+    },
+    "skulle vilja": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "skulle vilja",
+      "file": "audio/sv-lara-5bc0ecf5f680c9f225f2.m4a",
+      "sha256": "5bc0ecf5f680c9f225f220babfb043258c742eb58af291b0cf08b7a03b290a9c",
+      "seconds": 1.82
+    },
+    "Jag skulle vilja köpa en biljett.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag skulle vilja köpa en biljett.",
+      "file": "audio/sv-lara-112021b571b829077869.m4a",
+      "sha256": "112021b571b8290778692d55c2592d61916f8837b5a4f7d583e383ef5aadbc0e",
+      "seconds": 1.95
+    },
+    "Ursäkta, när går nästa tåg?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Ursäkta, när går nästa tåg?",
+      "file": "audio/sv-lara-ef06d7df4392167af57d.m4a",
+      "sha256": "ef06d7df4392167af57d1f79d0e11cf1aa8b3a75759fc329d301e2db529ffea6",
+      "seconds": 2.4
+    },
+    "Kan jag få lite te, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få lite te, tack?",
+      "file": "audio/sv-lara-df9893436dce3918f830.m4a",
+      "sha256": "df9893436dce3918f830d970e9ac3be7d583065c97a54056d6fbeca1977ada9f",
+      "seconds": 2.05
+    },
+    "Kan jag få lite kaffe, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få lite kaffe, tack?",
+      "file": "audio/sv-lara-9a48589f6da0de731c01.m4a",
+      "sha256": "9a48589f6da0de731c0157c7c4284e0e5f4164be4a21934a3d46dc840f5a5708",
+      "seconds": 2.1875
+    },
+    "Kan jag få en biljett, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få en biljett, tack?",
+      "file": "audio/sv-lara-d1d96def30e9e916d3b4.m4a",
+      "sha256": "d1d96def30e9e916d3b4d9148d7e4f90026fff4801e65c5ba96d7b7cb2d93dab",
+      "seconds": 2.025
+    },
+    "ha": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "ha",
+      "file": "audio/sv-lara-78ba2d99460554daebe2.m4a",
+      "sha256": "78ba2d99460554daebe25a077b100495f9496f5c467795807b694b8b203c0bee",
+      "seconds": 0.775
+    },
+    "Jag skulle vilja ha lite vatten.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag skulle vilja ha lite vatten.",
+      "file": "audio/sv-lara-3bf0b9d741020af229a8.m4a",
+      "sha256": "3bf0b9d741020af229a8045431175fdcb2338ca9df84a334fb86385e89e9d77a",
+      "seconds": 1.8625
+    },
+    "Jag skulle vilja ha lite kaffe.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag skulle vilja ha lite kaffe.",
+      "file": "audio/sv-lara-1b51688357e4779b45aa.m4a",
+      "sha256": "1b51688357e4779b45aa9731024ac1f0a5d70ca0265187b02e63b1e6456c5498",
+      "seconds": 1.82
+    },
+    "Jag skulle vilja ha lite te.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag skulle vilja ha lite te.",
+      "file": "audio/sv-lara-04947f53cadcc9bfe42a.m4a",
+      "sha256": "04947f53cadcc9bfe42a49160c1a2bfcf02125fd611117b15867e6e67f47ee73",
+      "seconds": 1.82
+    },
+    "Skulle du": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Skulle du",
+      "file": "audio/sv-lara-d89d75408f07bc963728.m4a",
+      "sha256": "d89d75408f07bc9637286bb7aede9026f1729de0cc8a5ae51c89a1e11537aab4",
+      "seconds": 1.82
+    },
+    "Skulle du kunna hjälpa mig lite?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Skulle du kunna hjälpa mig lite?",
+      "file": "audio/sv-lara-ea4bb8483def044a8bfb.m4a",
+      "sha256": "ea4bb8483def044a8bfb7ff96a76ff61f4577d682b23f1ea7a3142ef10df2f22",
+      "seconds": 1.82
+    },
+    "Ursäkta, kan jag betala här?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Ursäkta, kan jag betala här?",
+      "file": "audio/sv-lara-a2ab390c41c8a9fe76dd.m4a",
+      "sha256": "a2ab390c41c8a9fe76dd947474af86b2bdd62c10e86f063402e8fd1bde479ac2",
+      "seconds": 2.2625
+    },
+    "kopp": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "kopp",
+      "file": "audio/sv-lara-461c61c0f5b21ec76446.m4a",
+      "sha256": "461c61c0f5b21ec76446f96d0e5a3494a0b331954a6534f3f48c735d327e2463",
+      "seconds": 0.7625
+    },
+    "Jag skulle vilja köpa en kopp.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag skulle vilja köpa en kopp.",
+      "file": "audio/sv-lara-5695d441dfd3735729e4.m4a",
+      "sha256": "5695d441dfd3735729e4cb968d1db2e83bb2f53b8e6b770070a5fcedfaa75cd0",
+      "seconds": 1.82
+    },
+    "Kan jag få en kopp vatten, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få en kopp vatten, tack?",
+      "file": "audio/sv-lara-6e3d5869b6a0a5f53464.m4a",
+      "sha256": "6e3d5869b6a0a5f534645c9e53709a6922aee293582172eb5f6638a286ee83a5",
+      "seconds": 2.3875
     }
   }
 }

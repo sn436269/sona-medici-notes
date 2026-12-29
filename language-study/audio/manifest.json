@@ -2642,7 +2642,227 @@
       "generatedAt": "2026-12-28T19:41:59.186Z",
       "seconds": 2,
       "sha256": "fae4c36e22e4ba25c48ad2bd72f8bf45d95464a57d97bc2158546fb4560d5eba"
+    },
+    "vorrei un caffe senza zucchero.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-96440cc9aea01c821301.m4a",
+      "text": "Vorrei un caffè senza zucchero.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:47:47.525Z",
+      "seconds": 2.0375,
+      "sha256": "8f9d90d01bd9f1f3f487774325ac878879673430e2bdcf09524fdf8b9c11bc8d"
+    },
+    "vorrei un caffe, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-df40ea700b9cb5f8a5a3.m4a",
+      "text": "Vorrei un caffè, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:47:47.548Z",
+      "seconds": 2.275,
+      "sha256": "1be312733e988fcf25312b9febf3545a261a26fa31420857aa5c05f74891fdc1"
+    },
+    "vorrei un te, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9178fe735b06e396573e.m4a",
+      "text": "Vorrei un tè, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:47:47.652Z",
+      "seconds": 2.1625,
+      "sha256": "1f90c1c501eb97465698f8e7ce8b0dc4200ae916f5c9b1814e1e0810cc862b71"
+    },
+    "vorrei un te senza zucchero.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-40d21e7b763e0725746a.m4a",
+      "text": "Vorrei un tè senza zucchero.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:47:49.755Z",
+      "seconds": 1.9,
+      "sha256": "b620e283fd6d4a31a9ec70b17ecdbaed147f4e552f33d2be4eafacdb852160af"
+    },
+    "vorrei un caffe con latte.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-8ed17c6f9e2c3b565808.m4a",
+      "text": "Vorrei un caffè con latte.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:47:49.764Z",
+      "seconds": 1.82,
+      "sha256": "09a071800cba354f5e1b7ae81444c6c8b767684f717d36bdde462f6b2241673f"
+    },
+    "vorrei una borsa, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-96348d1e533bdc7c8b59.m4a",
+      "text": "Vorrei una borsa, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:47:50.164Z",
+      "seconds": 2.3875,
+      "sha256": "c085c218c343c1020cbaf50cfe3bef2ac5e8253188d91110c59635b6a8466477"
+    },
+    "un caffe": {
+      "provider": "Lara Translate",
+      "it": "audio/it-8cdb978c57b415bc78dd.m4a",
+      "text": "un caffè",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:50.163Z",
+      "seconds": 1.82,
+      "sha256": "92d22cdb15fa7b9d4900bc78013336c548e9680ca76c0e355c47b655c692740b"
+    },
+    "un te": {
+      "provider": "Lara Translate",
+      "it": "audio/it-05f4ef8774ab345518f1.m4a",
+      "text": "un tè",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:50.164Z",
+      "seconds": 1.82,
+      "sha256": "8a573a61a52296ae1c6b77063559c4a28f0ffe1d07f5dad48f8ae0efc791d7ae"
+    },
+    "taxi": {
+      "provider": "Lara Translate",
+      "it": "audio/it-6f09b1adcb05c8a612f5.m4a",
+      "text": "taxi",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:50.374Z",
+      "seconds": 1.82,
+      "sha256": "5a49362065fe1583dd67f9926d59860496d7337612e155f6d1bfd860d67e17a7"
+    },
+    "del pane": {
+      "provider": "Lara Translate",
+      "it": "audio/it-d2c42a291a93caf0c5dc.m4a",
+      "text": "del pane",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:52.524Z",
+      "seconds": 1.82,
+      "sha256": "7dd215b819b1da57158ce9631db9621de02ff6846736cfcc3e920e8d90337a21"
+    },
+    "del latte": {
+      "provider": "Lara Translate",
+      "it": "audio/it-2ae926146ba213218e66.m4a",
+      "text": "del latte",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:52.524Z",
+      "seconds": 1.82,
+      "sha256": "85d58cc0305c1a8333824e3c6e161036f95f509a5f98e49dc010178860059f10"
+    },
+    "dell'acqua": {
+      "provider": "Lara Translate",
+      "it": "audio/it-6bd5c1cb29da6abe535d.m4a",
+      "text": "dell'acqua",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:52.708Z",
+      "seconds": 1.82,
+      "sha256": "dbaf568a3b9ec2afeed81e2df3206ddb54354ef57a79f4eaa2f461b7cefc8c57"
+    },
+    "vorrei una mappa, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-99d201363fe76dbee5de.m4a",
+      "text": "Vorrei una mappa, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:55.543Z",
+      "seconds": 2.3,
+      "sha256": "5a7d0ca08815462e1744551b1ad6a5f37f692a901abe5f14fdcd7f34bb73aca8"
+    },
+    "vorrei un tavolo, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-3da45ff5d39173144393.m4a",
+      "text": "Vorrei un tavolo, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:55.555Z",
+      "seconds": 2.275,
+      "sha256": "2c60a6f26a459bb87d7693522f8d82e5f27988b71ed762561429599f86e75063"
+    },
+    "vorrei un biglietto, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-bac999fe844ec7e94ddc.m4a",
+      "text": "Vorrei un biglietto, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:55.639Z",
+      "seconds": 2.2375,
+      "sha256": "09c171e461b979155aedd2251c41f90c32888a9d85622305ce720742492eec1a"
+    },
+    "vorrei un taxi, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-53fd96f8d085bf698ae3.m4a",
+      "text": "Vorrei un taxi, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:58.070Z",
+      "seconds": 2.2875,
+      "sha256": "944a129d3f321fe81d8e7c3ef27611df7dc17691a4f9e6a67dc5705c9f038501"
+    },
+    "posso avere un caffe, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-c0b8c69037fe5bec0237.m4a",
+      "text": "Posso avere un caffè, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:58.231Z",
+      "seconds": 2.3125,
+      "sha256": "2d47f7493d7325b636090e66a94e1f5e320492d560a93ce90c5e917cd00054b7"
+    },
+    "vorrei una camera, per favore.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-f48ffe4826f694173f80.m4a",
+      "text": "Vorrei una camera, per favore.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:55:59.699Z",
+      "seconds": 2.2875,
+      "sha256": "5bcda8215032a46e2ad58ba76d3c7739b0449e22678a694f3b337b911eee61a5"
+    },
+    "posso avere un te, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-e1095f90cb2128c858b5.m4a",
+      "text": "Posso avere un tè, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:56:00.665Z",
+      "seconds": 2.2,
+      "sha256": "69729ba7408794eb91401674b4daf23116583a0db550206e6d4e064153a86a34"
+    },
+    "posso avere del pane, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-8dddb0fdcca28ef1cfc4.m4a",
+      "text": "Posso avere del pane, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:56:01.070Z",
+      "seconds": 2.425,
+      "sha256": "0292bd3798a9ad62705f3433a28d80c59de2f5ce9237cff8f8889315cdc0d3c6"
+    },
+    "posso avere del latte, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-50464ea1d780c9caad79.m4a",
+      "text": "Posso avere del latte, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:56:02.331Z",
+      "seconds": 2.425,
+      "sha256": "d1ef0be2111a3497a2ca1bdb3f29674a2ea48a92540a00c73361dd82f618a074"
+    },
+    "posso avere dell'acqua, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-fb18a6d2623ac9c8a654.m4a",
+      "text": "Posso avere dell'acqua, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-29T17:56:03.233Z",
+      "seconds": 2.3375,
+      "sha256": "129db88f280eb68c4a97522eb20947dd6113f008ea5d95b855aff3071a4b48a9"
     }
   },
-  "updatedAt": "2026-12-28T19:41:59.188Z"
+  "updatedAt": "2026-12-29T17:56:03.233Z"
 }

@@ -2,7 +2,7 @@
   "version": 2,
   "title": "情境練習",
   "sourceType": "cloud-word",
-  "sourceSha256": "73dd79612defc1b19f50fc1a80d7f3951389c435bc6ff8008fa6ebbe422d99f9",
+  "sourceSha256": "30e513a8060f472316a590322424fe16dc077bd64c7bddb5558af4d76fecd1d4",
   "batchSize": 10,
   "intervalDays": 2,
   "cards": [
@@ -2883,6 +2883,186 @@
         {
           "en": "I would like another go before moving on to the next question.",
           "zh": "我想在進入下一題之前再試一次。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-161",
+      "topic": "加熱餐點",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你買了一份冷藏餐盒，想請店員告訴你用微波爐加熱要多久。",
+      "hint": "How long 問需要多久；heat this up 是把這個加熱。",
+      "answers": [
+        {
+          "en": "How long should I heat this up in the microwave?",
+          "zh": "這個應該用微波爐加熱多久？"
+        },
+        {
+          "en": "How many minutes does this need in the microwave?",
+          "zh": "這個需要用微波爐加熱幾分鐘？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-162",
+      "topic": "更換飲品配料",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你在咖啡店想把牛奶換成燕麥奶，並確認是否需要另外付錢。",
+      "hint": "instead 表示改用另一個；extra charge 表示額外費用。",
+      "answers": [
+        {
+          "en": "Could I have oat milk instead? Is there an extra charge?",
+          "zh": "可以改成燕麥奶嗎？需要另外收費嗎？"
+        },
+        {
+          "en": "Can you use oat milk? Does it cost more?",
+          "zh": "可以用燕麥奶嗎？會比較貴嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-163",
+      "topic": "查看食品日期",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "你在食品包裝上找不到食用期限，想請店員指出日期標在哪裡。",
+      "hint": "use-by date 是食用期限；show me 詢問請對方指給你看。",
+      "answers": [
+        {
+          "en": "Could you show me the use-by date, please?",
+          "zh": "可以請你指給我看食用期限嗎？"
+        },
+        {
+          "en": "Where can I find the use-by date on this?",
+          "zh": "這個的食用期限標在哪裡？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-164",
+      "topic": "改用文字聊天",
+      "level": "A2",
+      "role": "回覆並請求",
+      "prompt": "朋友打電話來，但你正在很吵的街上。請說明聽不清楚，並請他先傳訊息。",
+      "hint": "a noisy street 是吵雜的街道；text me 是傳文字訊息給我。",
+      "answers": [
+        {
+          "en": "I'm on a noisy street. Could you text me instead?",
+          "zh": "我正在很吵的街上。可以改傳訊息給我嗎？"
+        },
+        {
+          "en": "I can't hear you well here. Can you send me a message?",
+          "zh": "我在這裡聽不太清楚。可以傳訊息給我嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-165",
+      "topic": "展覽語音導覽",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你準備看一個展覽，想詢問館方有沒有英文語音導覽。",
+      "hint": "audio guide 是語音導覽；in English 表示以英文提供。",
+      "answers": [
+        {
+          "en": "Is there an English audio guide for this exhibition?",
+          "zh": "這個展覽有英文語音導覽嗎？"
+        },
+        {
+          "en": "Can I get an audio guide in English?",
+          "zh": "我可以取得英文的語音導覽嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-166",
+      "topic": "核對刷卡金額",
+      "level": "A2–B1",
+      "role": "說明並請求",
+      "prompt": "你發現同一筆購物似乎出現兩次刷卡紀錄，想禮貌請店員核對。",
+      "hint": "charged twice 是被收了兩次費用；不確定時可先說 I think。",
+      "answers": [
+        {
+          "en": "I think I've been charged twice. Could you check, please?",
+          "zh": "我想我被收了兩次費用。可以請你查一下嗎？"
+        },
+        {
+          "en": "There are two payments on my card. Could you check this?",
+          "zh": "我的卡片有兩筆付款紀錄。可以請你核對一下嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-167",
+      "topic": "拜訪朋友家",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你第一次到朋友家，在門口不確定要不要脫鞋，想先問主人。",
+      "hint": "take my shoes off 是脫鞋；先詢問，不假設每個家庭規則相同。",
+      "answers": [
+        {
+          "en": "Should I take my shoes off?",
+          "zh": "我應該把鞋子脫掉嗎？"
+        },
+        {
+          "en": "Would you like me to take my shoes off?",
+          "zh": "你希望我把鞋子脫掉嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-168",
+      "topic": "拍攝朋友畫作",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "朋友給你看一幅他畫的畫，你想拍照留念，先徵求他的同意。",
+      "hint": "Is it all right if I ...? 用來禮貌詢問可不可以做某件事。",
+      "answers": [
+        {
+          "en": "Is it all right if I take a photo of your painting?",
+          "zh": "我可以幫你的畫拍張照片嗎？"
+        },
+        {
+          "en": "Can I take a picture of this, please?",
+          "zh": "請問我可以拍一下這個嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-169",
+      "topic": "調整咖啡濃度",
+      "level": "A2",
+      "role": "說明並請求",
+      "prompt": "你覺得咖啡對自己來說太濃，想請店員給一點熱水。",
+      "hint": "too strong for me 表示對我來說太濃；a little hot water 是一點熱水。",
+      "answers": [
+        {
+          "en": "The coffee is a bit too strong for me. Could I have some hot water?",
+          "zh": "這杯咖啡對我來說有點太濃了。可以給我一些熱水嗎？"
+        },
+        {
+          "en": "Could I have a little hot water to add to my coffee?",
+          "zh": "可以給我一點熱水加進咖啡裡嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-170",
+      "topic": "安排遊戲時間",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "朋友邀你玩一局遊戲，但你只有二十分鐘。請先問一局大約要多久。",
+      "hint": "How long does ... take? 問需要多少時間；a round 是一局。",
+      "answers": [
+        {
+          "en": "How long does one game take? I've only got twenty minutes.",
+          "zh": "一局遊戲要多久？我只有二十分鐘。"
+        },
+        {
+          "en": "Can we finish a round in twenty minutes?",
+          "zh": "我們可以在二十分鐘內玩完一局嗎？"
         }
       ]
     }

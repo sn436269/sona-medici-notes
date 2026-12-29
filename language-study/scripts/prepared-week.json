@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2027-01-10",
+  "preparedThrough": "2027-01-30",
   "days": [
     {
       "id": 28,
@@ -2335,139 +2335,149 @@
     },
     {
       "id": 65,
-      "topic": "購物付款",
-      "title": "選擇刷卡",
-      "it": "Preferisco pagare con la carta.",
-      "en": "I prefer to pay by card.",
-      "zh": "我比較想刷卡付款。",
-      "pronunciation": "pre-fe-RÌ-sco pa-GÀ-re con la CÀR-ta",
-      "kk": "/aɪ prɪˈfɝ tə pe baɪ kɑrd/",
+      "topic": "基礎生活・熟悉字練習",
+      "title": "禮貌點咖啡",
+      "it": "Vorrei un caffè, per favore.",
+      "en": "I would like a coffee, please.",
+      "zh": "我想要一杯咖啡，麻煩你。",
+      "pronunciation": "vorˈrɛi un kafˈfɛ per faˈvo.re",
+      "kk": "/aɪ wʊd laɪk ə ˈkɔfɪ pliz/",
       "date": "2026-12-31",
       "words": [
         {
-          "it": "Preferisco",
-          "en": "I prefer",
-          "zh": "我比較喜歡",
-          "ipa": "/pre.feˈri.sko/",
-          "kk": "/aɪ prɪˈfɝ/",
-          "pos": "動詞 preferire 第一人稱單數",
-          "note": "後接動詞原形表達偏好。",
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "複習已學過的「一個、一杯」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "pagare",
-          "en": "pay",
-          "zh": "付款",
-          "ipa": "/paˈɡa.re/",
-          "kk": "/pe/",
-          "pos": "動詞原形",
-          "note": "pagare con la carta 是刷卡付款。",
+          "it": "caffè",
+          "en": "coffee",
+          "zh": "咖啡",
+          "ipa": "/kafˈfɛ/",
+          "kk": "/ˈkɔfɪ/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「咖啡」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "con",
-          "en": "with",
-          "zh": "使用／以",
-          "ipa": "/kon/",
-          "kk": "/wɪð/",
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
           "pos": "介系詞",
-          "note": "義文用 con；英文固定搭配 pay by card。",
-          "hint": ""
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
         },
         {
-          "it": "la",
-          "en": "the",
-          "zh": "這個／該",
-          "ipa": "/la/",
-          "kk": "/ðə/",
-          "pos": "陰性單數定冠詞",
-          "note": "配合 carta。",
-          "hint": ""
-        },
-        {
-          "it": "carta",
-          "en": "card",
-          "zh": "卡片",
-          "ipa": "/ˈkar.ta/",
-          "kk": "/kɑrd/",
-          "pos": "陰性名詞",
-          "note": "付款情境指銀行卡或信用卡。",
-          "hint": ""
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
         }
-      ]
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
     },
     {
       "id": 66,
-      "topic": "購物收據",
-      "title": "請店員開收據",
-      "it": "Potrebbe farmi una ricevuta, per favore?",
-      "en": "Could you give me a receipt, please?",
-      "zh": "可以請你給我一張收據嗎？",
-      "pronunciation": "po-TRÈB-be FÀR-mi Ù-na ri-tche-VÙ-ta per fa-VÓ-re",
-      "kk": "/kʊd jʊ ɡɪv mi ə rɪˈsit pliz/",
+      "topic": "基礎生活・熟悉字練習",
+      "title": "換成一杯茶",
+      "it": "Vorrei un tè, per favore.",
+      "en": "I would like a tea, please.",
+      "zh": "我想要一杯茶，麻煩你。",
+      "pronunciation": "vorˈrɛi un tɛ per faˈvo.re",
+      "kk": "/aɪ wʊd laɪk ə ti pliz/",
       "date": "2027-01-02",
       "words": [
         {
-          "it": "Potrebbe",
-          "en": "could you",
-          "zh": "可以請您嗎",
-          "ipa": "/poˈtrɛb.be/",
-          "kk": "/kʊd jʊ/",
-          "pos": "動詞 potere 條件式敬稱",
-          "note": "用於禮貌地向一位店員提出請求。",
-          "hint": ""
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
         },
         {
-          "it": "farmi",
-          "en": "make for me",
-          "zh": "為我開立／製作",
-          "ipa": "/ˈfar.mi/",
-          "kk": "/mek fɚ mi/",
-          "pos": "fare 加代名詞 mi",
-          "note": "字面為替我做；收據情境英文可自然說 give me。",
-          "hint": ""
-        },
-        {
-          "it": "una",
+          "it": "un",
           "en": "a",
-          "zh": "一個",
-          "ipa": "/ˈu.na/",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
           "kk": "/ə/",
-          "pos": "陰性單數不定冠詞",
-          "note": "配合 ricevuta。",
+          "pos": "陽性不定冠詞",
+          "note": "複習已學過的「一個、一杯」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "ricevuta",
-          "en": "receipt",
-          "zh": "收據",
-          "ipa": "/ri.tʃeˈvu.ta/",
-          "kk": "/rɪˈsit/",
-          "pos": "陰性名詞",
-          "note": "英文 receipt 的 p 不發音。",
+          "it": "tè",
+          "en": "tea",
+          "zh": "茶",
+          "ipa": "/tɛ/",
+          "kk": "/ti/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「茶」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "per favore",
-          "en": "please",
-          "zh": "請",
-          "ipa": "/per faˈvo.re/",
-          "kk": "/pliz/",
-          "pos": "禮貌用語",
-          "note": "請求句末補上更客氣。",
-          "hint": ""
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
         }
-      ]
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
     },
     {
       "id": 67,
-      "topic": "購物換貨",
-      "title": "今天想換一件衣服",
-      "it": "Vorrei cambiare questa maglietta oggi.",
-      "en": "I'd like to exchange this T-shirt today.",
-      "zh": "我今天想換這件 T 恤。",
-      "pronunciation": "vor-RÈI cam-BIÀ-re QUÈ-sta ma-LIÈT-ta ÒD-dji",
-      "kk": "/aɪd laɪk tə ɪksˈtʃendʒ ðɪs ˈtiˌʃɝt təˈde/",
+      "topic": "基礎生活・熟悉字練習",
+      "title": "咖啡不要加糖",
+      "it": "Vorrei un caffè senza zucchero.",
+      "en": "I would like a coffee without sugar.",
+      "zh": "我想要一杯不加糖的咖啡。",
+      "pronunciation": "vorˈrɛi un kafˈfɛ ˈsɛn.tsa ˈdzuk.ke.ro",
+      "kk": "/aɪ wʊd laɪk ə ˈkɔfɪ wɪˈðaʊt ˈʃʊɡɚ/",
       "date": "2027-01-04",
       "words": [
         {
@@ -2476,240 +2486,894 @@
           "zh": "我想要",
           "ipa": "/vorˈrɛi/",
           "kk": "/aɪ wʊd laɪk/",
-          "pos": "動詞 volere 條件式",
-          "note": "比 voglio 更適合禮貌請求。",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "複習已學過的「一個、一杯」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "cambiare",
-          "en": "exchange",
-          "zh": "更換／換貨",
-          "ipa": "/kamˈbja.re/",
-          "kk": "/ɪksˈtʃendʒ/",
-          "pos": "動詞原形",
-          "note": "此處是商品換貨，不是貨幣兌換。",
+          "it": "caffè",
+          "en": "coffee",
+          "zh": "咖啡",
+          "ipa": "/kafˈfɛ/",
+          "kk": "/ˈkɔfɪ/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「咖啡」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "questa",
-          "en": "this",
-          "zh": "這個",
-          "ipa": "/ˈkwɛs.ta/",
-          "kk": "/ðɪs/",
-          "pos": "指示形容詞・陰性單數",
-          "note": "配合 maglietta。",
+          "it": "senza",
+          "en": "without",
+          "zh": "沒有、不加",
+          "ipa": "/ˈsɛn.tsa/",
+          "kk": "/wɪˈðaʊt/",
+          "pos": "介系詞",
+          "note": "複習已學過的「沒有、不加」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "maglietta",
-          "en": "T-shirt",
-          "zh": "T 恤",
-          "ipa": "/maʎˈʎet.ta/",
-          "kk": "/ˈtiˌʃɝt/",
-          "pos": "陰性名詞",
-          "note": "gli 為義大利文特殊子音組合。",
-          "hint": ""
-        },
-        {
-          "it": "oggi",
-          "en": "today",
-          "zh": "今天",
-          "ipa": "/ˈɔd.dʒi/",
-          "kk": "/təˈde/",
-          "pos": "時間副詞",
-          "note": "句尾補充換貨時間。",
+          "it": "zucchero",
+          "en": "sugar",
+          "zh": "糖",
+          "ipa": "/ˈdzuk.ke.ro/",
+          "kk": "/ˈʃʊɡɚ/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「糖」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         }
-      ]
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
     },
     {
       "id": 68,
-      "topic": "生活購物",
-      "title": "找地方買雨傘",
-      "it": "Dove posso comprare un ombrello?",
-      "en": "Where can I buy an umbrella?",
-      "zh": "我可以在哪裡買雨傘？",
-      "pronunciation": "DÓ-ve PÒS-so com-PRÀ-re un om-BRÈL-lo",
-      "kk": "/wɛr kæn aɪ baɪ ən ʌmˈbrɛlə/",
+      "topic": "基礎生活・熟悉字練習",
+      "title": "茶也不要加糖",
+      "it": "Vorrei un tè senza zucchero.",
+      "en": "I would like a tea without sugar.",
+      "zh": "我想要一杯不加糖的茶。",
+      "pronunciation": "vorˈrɛi un tɛ ˈsɛn.tsa ˈdzuk.ke.ro",
+      "kk": "/aɪ wʊd laɪk ə ti wɪˈðaʊt ˈʃʊɡɚ/",
       "date": "2027-01-06",
       "words": [
         {
-          "it": "Dove",
-          "en": "where",
-          "zh": "哪裡",
-          "ipa": "/ˈdo.ve/",
-          "kk": "/wɛr/",
-          "pos": "疑問副詞",
-          "note": "詢問地點。",
-          "hint": ""
-        },
-        {
-          "it": "posso",
-          "en": "can I",
-          "zh": "我可以",
-          "ipa": "/ˈpɔs.so/",
-          "kk": "/kæn aɪ/",
-          "pos": "動詞 potere 第一人稱單數",
-          "note": "後接動詞原形 comprare。",
-          "hint": ""
-        },
-        {
-          "it": "comprare",
-          "en": "buy",
-          "zh": "購買",
-          "ipa": "/komˈpra.re/",
-          "kk": "/baɪ/",
-          "pos": "動詞原形",
-          "note": "常用日常購物動詞。",
-          "hint": ""
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
         },
         {
           "it": "un",
-          "en": "an",
-          "zh": "一個",
+          "en": "a",
+          "zh": "一個、一杯",
           "ipa": "/un/",
-          "kk": "/ən/",
-          "pos": "陽性單數不定冠詞",
-          "note": "英文 umbrella 以母音音素開頭，用 an。",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "複習已學過的「一個、一杯」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "ombrello",
-          "en": "umbrella",
-          "zh": "雨傘",
-          "ipa": "/omˈbrɛl.lo/",
-          "kk": "/ʌmˈbrɛlə/",
+          "it": "tè",
+          "en": "tea",
+          "zh": "茶",
+          "ipa": "/tɛ/",
+          "kk": "/ti/",
           "pos": "陽性名詞",
-          "note": "複數 ombrelli。",
+          "note": "複習已學過的「茶」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": ""
+        },
+        {
+          "it": "senza",
+          "en": "without",
+          "zh": "沒有、不加",
+          "ipa": "/ˈsɛn.tsa/",
+          "kk": "/wɪˈðaʊt/",
+          "pos": "介系詞",
+          "note": "複習已學過的「沒有、不加」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": ""
+        },
+        {
+          "it": "zucchero",
+          "en": "sugar",
+          "zh": "糖",
+          "ipa": "/ˈdzuk.ke.ro/",
+          "kk": "/ˈʃʊɡɚ/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「糖」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         }
-      ]
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
     },
     {
       "id": 69,
-      "topic": "購物價格",
-      "title": "覺得雨傘太貴",
-      "it": "Questo ombrello è troppo caro.",
-      "en": "This umbrella is too expensive.",
-      "zh": "這把雨傘太貴了。",
-      "pronunciation": "QUÈ-sto om-BRÈL-lo È TRÒP-po CÀ-ro",
-      "kk": "/ðɪs ʌmˈbrɛlə ɪz tu ɪkˈspɛnsɪv/",
+      "topic": "基礎生活・熟悉字練習",
+      "title": "咖啡加牛奶",
+      "it": "Vorrei un caffè con latte.",
+      "en": "I would like a coffee with milk.",
+      "zh": "我想要一杯加牛奶的咖啡。",
+      "pronunciation": "vorˈrɛi un kafˈfɛ kon ˈlat.te",
+      "kk": "/aɪ wʊd laɪk ə ˈkɔfɪ wɪð mɪlk/",
       "date": "2027-01-08",
       "words": [
         {
-          "it": "Questo",
-          "en": "this",
-          "zh": "這個",
-          "ipa": "/ˈkwɛs.to/",
-          "kk": "/ðɪs/",
-          "pos": "指示形容詞・陽性單數",
-          "note": "配合 ombrello。",
-          "hint": ""
-        },
-        {
-          "it": "ombrello",
-          "en": "umbrella",
-          "zh": "雨傘",
-          "ipa": "/omˈbrɛl.lo/",
-          "kk": "/ʌmˈbrɛlə/",
-          "pos": "陽性名詞",
-          "note": "前方可接 questo 或 un。",
-          "hint": ""
-        },
-        {
-          "it": "è",
-          "en": "is",
-          "zh": "是／很",
-          "ipa": "/ɛ/",
-          "kk": "/ɪz/",
-          "pos": "動詞 essere 第三人稱單數",
-          "note": "有重音符號，與 e（和）不同。",
-          "hint": ""
-        },
-        {
-          "it": "troppo",
-          "en": "too",
-          "zh": "太／過於",
-          "ipa": "/ˈtrɔp.po/",
-          "kk": "/tu/",
-          "pos": "程度副詞",
-          "note": "置於形容詞之前，表達超出可接受程度。",
-          "hint": ""
-        },
-        {
-          "it": "caro",
-          "en": "expensive",
-          "zh": "昂貴的",
-          "ipa": "/ˈka.ro/",
-          "kk": "/ɪkˈspɛnsɪv/",
-          "pos": "形容詞・陽性單數",
-          "note": "此處談價格；親愛的也是 caro 的其他意思。",
-          "hint": ""
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "topic": "生活購物",
-      "title": "尋找附近營業中的店",
-      "it": "C'è un negozio aperto qui vicino?",
-      "en": "Is there an open shop nearby?",
-      "zh": "這附近有還在營業的店嗎？",
-      "pronunciation": "TCHÈ un ne-GÒ-tsio a-PÈR-to qui vi-TCHÌ-no",
-      "kk": "/ɪz ðɛr ən ˈopən ʃɑp ˌnɪrˈbaɪ/",
-      "date": "2027-01-10",
-      "words": [
-        {
-          "it": "C'è",
-          "en": "is there",
-          "zh": "有嗎",
-          "ipa": "/tʃɛ/",
-          "kk": "/ɪz ðɛr/",
-          "pos": "存在句",
-          "note": "ci 與 è 的縮合形式；問單數物品或地點。",
-          "hint": ""
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
         },
         {
           "it": "un",
-          "en": "an",
-          "zh": "一個",
+          "en": "a",
+          "zh": "一個、一杯",
           "ipa": "/un/",
-          "kk": "/ən/",
-          "pos": "陽性單數不定冠詞",
-          "note": "英文 open shop 前因 open 母音音素用 an。",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "複習已學過的「一個、一杯」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "negozio",
-          "en": "shop",
-          "zh": "商店",
-          "ipa": "/neˈɡɔt.tsjo/",
-          "kk": "/ʃɑp/",
+          "it": "caffè",
+          "en": "coffee",
+          "zh": "咖啡",
+          "ipa": "/kafˈfɛ/",
+          "kk": "/ˈkɔfɪ/",
           "pos": "陽性名詞",
-          "note": "複數 negozi。",
+          "note": "複習已學過的「咖啡」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "aperto",
-          "en": "open",
-          "zh": "營業中／開著的",
-          "ipa": "/aˈpɛr.to/",
-          "kk": "/ˈopən/",
-          "pos": "形容詞・陽性單數",
-          "note": "修飾 negozio，詢問是否仍有營業。",
+          "it": "con",
+          "en": "with",
+          "zh": "和、加上",
+          "ipa": "/kon/",
+          "kk": "/wɪð/",
+          "pos": "介系詞",
+          "note": "複習已學過的「和、加上」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         },
         {
-          "it": "qui vicino",
-          "en": "nearby",
-          "zh": "這附近",
-          "ipa": "/kwi viˈtʃi.no/",
-          "kk": "/ˌnɪrˈbaɪ/",
-          "pos": "地點片語",
-          "note": "可以整組記憶。",
+          "it": "latte",
+          "en": "milk",
+          "zh": "牛奶",
+          "ipa": "/ˈlat.te/",
+          "kk": "/mɪlk/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「牛奶」。這次沿用熟悉的說法，只替換句子中的一個部分。",
           "hint": ""
         }
-      ]
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
+    },
+    {
+      "id": 70,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "禮貌要一個袋子",
+      "it": "Vorrei una borsa, per favore.",
+      "en": "I would like a bag, please.",
+      "zh": "我想要一個袋子，麻煩你。",
+      "pronunciation": "vorˈrɛi ˈu.na ˈbor.sa per faˈvo.re",
+      "kk": "/aɪ wʊd laɪk ə bæɡ pliz/",
+      "date": "2027-01-10",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一間、一個",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "陰性不定冠詞",
+          "note": "複習已學過的「一間、一個」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": ""
+        },
+        {
+          "it": "borsa",
+          "en": "bag",
+          "zh": "包包、袋子",
+          "ipa": "/ˈbor.sa/",
+          "kk": "/bæɡ/",
+          "pos": "陰性名詞",
+          "note": "複習已學過的「包包、袋子」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
+    },
+    {
+      "id": 71,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型要桌位",
+      "it": "Vorrei un tavolo, per favore.",
+      "en": "I would like a table, please.",
+      "zh": "我想要一個桌位，麻煩你。",
+      "pronunciation": "vorˈrɛi un ˈta.vo.lo per faˈvo.re",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "來自 volere（想要）的第一人稱單數條件式。提出請求時，用 Vorrei 讓語氣更有禮貌。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "un 放在陽性單數名詞前。這裡的「一杯」是依點咖啡的情境翻譯，原字是冠詞。",
+          "hint": ""
+        },
+        {
+          "it": "tavolo",
+          "en": "table",
+          "zh": "桌子",
+          "ipa": "/ˈta.vo.lo/",
+          "kk": "/ˈtebəl/",
+          "pos": "陽性名詞",
+          "note": "重音在第一音節。在餐廳裡指用餐的桌位。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/aɪ wʊd laɪk ə ˈtebəl pliz/",
+      "date": "2027-01-12"
+    },
+    {
+      "id": 72,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型要票",
+      "it": "Vorrei un biglietto, per favore.",
+      "en": "I would like a ticket, please.",
+      "zh": "我想要一張票，麻煩你。",
+      "pronunciation": "vorˈrɛi un biʎˈʎet.to per faˈvo.re",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "來自 volere（想要）的第一人稱單數條件式。提出請求時，用 Vorrei 讓語氣更有禮貌。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "un 放在陽性單數名詞前。這裡的「一杯」是依點咖啡的情境翻譯，原字是冠詞。",
+          "hint": ""
+        },
+        {
+          "it": "biglietto",
+          "en": "ticket",
+          "zh": "票",
+          "ipa": "/biʎˈʎet.to/",
+          "kk": "/ˈtɪkɪt/",
+          "pos": "陽性名詞",
+          "note": "gli 發 ʎ 的顎側音，不分開讀成 g-l-i；雙寫 tt 稍微停留。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/aɪ wʊd laɪk ə ˈtɪkɪt pliz/",
+      "date": "2027-01-14"
+    },
+    {
+      "id": 73,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型要地圖",
+      "it": "Vorrei una mappa, per favore.",
+      "en": "I would like a map, please.",
+      "zh": "我想要一張地圖，麻煩你。",
+      "pronunciation": "vorˈrɛi ˈu.na ˈmap.pa per faˈvo.re",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "來自 volere（想要）的第一人稱單數條件式。提出請求時，用 Vorrei 讓語氣更有禮貌。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一間、一個",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "陰性不定冠詞",
+          "note": "farmacia 是陰性名詞，所以用 una。",
+          "hint": ""
+        },
+        {
+          "it": "mappa",
+          "en": "map",
+          "zh": "地圖",
+          "ipa": "/ˈmap.pa/",
+          "kk": "/mæp/",
+          "pos": "陰性名詞",
+          "note": "雙寫 pp 稍微停留。把 Puoi aiutarmi 當成一個請求，再接 con questa mappa。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/aɪ wʊd laɪk ə mæp pliz/",
+      "date": "2027-01-16"
+    },
+    {
+      "id": 74,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型要房間",
+      "it": "Vorrei una camera, per favore.",
+      "en": "I would like a room, please.",
+      "zh": "我想要一間房間，麻煩你。",
+      "pronunciation": "vorˈrɛi ˈu.na ˈka.me.ra per faˈvo.re",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "來自 volere（想要）的第一人稱單數條件式。提出請求時，用 Vorrei 讓語氣更有禮貌。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一間、一個",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "陰性不定冠詞",
+          "note": "farmacia 是陰性名詞，所以用 una。",
+          "hint": ""
+        },
+        {
+          "it": "camera",
+          "en": "room",
+          "zh": "房間",
+          "ipa": "/ˈka.me.ra/",
+          "kk": "/rum/",
+          "pos": "陰性名詞",
+          "note": "義大利文 camera 在這裡是房間，不是英文 camera（相機）。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/aɪ wʊd laɪk ə rum pliz/",
+      "date": "2027-01-18"
+    },
+    {
+      "id": 75,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型要計程車",
+      "it": "Vorrei un taxi, per favore.",
+      "en": "I would like a taxi, please.",
+      "zh": "我想要一輛計程車，麻煩你。",
+      "pronunciation": "vorˈrɛi un ˈtak.si per faˈvo.re",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "來自 volere（想要）的第一人稱單數條件式。提出請求時，用 Vorrei 讓語氣更有禮貌。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "un 放在陽性單數名詞前。這裡的「一杯」是依點咖啡的情境翻譯，原字是冠詞。",
+          "hint": ""
+        },
+        {
+          "it": "taxi",
+          "en": "taxi",
+          "zh": "計程車",
+          "ipa": "/ˈtak.si/",
+          "kk": "/ˈtæksɪ/",
+          "pos": "實用詞組",
+          "note": "複習熟悉的日常說法，先把這一小段連起來讀。"
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/aɪ wʊd laɪk ə ˈtæksɪ pliz/",
+      "date": "2027-01-20"
+    },
+    {
+      "id": 76,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型禮貌詢問",
+      "it": "Posso avere un caffè, per favore?",
+      "en": "May I have a coffee, please?",
+      "zh": "可以給我一杯咖啡嗎？麻煩你。",
+      "pronunciation": "ˈpɔs.so aˈve.re un kafˈfɛ per faˈvo.re",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式",
+          "note": "potere 的第一人稱單數。句尾加問號並配合語調，就能禮貌地詢問可不可以。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "有、取得",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞・不定式",
+          "note": "Posso 後面的動詞保留不定式，所以使用 avere。這裡指「取得、拿到」。",
+          "hint": ""
+        },
+        {
+          "it": "un caffè",
+          "en": "a coffee",
+          "zh": "一杯咖啡",
+          "ipa": "/un kafˈfɛ/",
+          "kk": "/ə ˈkɔfɪ/",
+          "pos": "實用詞組",
+          "note": "複習熟悉的日常說法，先把這一小段連起來讀。"
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/me aɪ hæv ə ˈkɔfɪ pliz/",
+      "date": "2027-01-22"
+    },
+    {
+      "id": 77,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型禮貌詢問",
+      "it": "Posso avere un tè, per favore?",
+      "en": "May I have a tea, please?",
+      "zh": "可以給我一杯茶嗎？麻煩你。",
+      "pronunciation": "ˈpɔs.so aˈve.re un tɛ per faˈvo.re",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式",
+          "note": "potere 的第一人稱單數。句尾加問號並配合語調，就能禮貌地詢問可不可以。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "有、取得",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞・不定式",
+          "note": "Posso 後面的動詞保留不定式，所以使用 avere。這裡指「取得、拿到」。",
+          "hint": ""
+        },
+        {
+          "it": "un tè",
+          "en": "a tea",
+          "zh": "一杯茶",
+          "ipa": "/un tɛ/",
+          "kk": "/ə ti/",
+          "pos": "實用詞組",
+          "note": "複習熟悉的日常說法，先把這一小段連起來讀。"
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/me aɪ hæv ə ti pliz/",
+      "date": "2027-01-24"
+    },
+    {
+      "id": 78,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型禮貌詢問",
+      "it": "Posso avere del pane, per favore?",
+      "en": "May I have some bread, please?",
+      "zh": "可以給我一些麵包嗎？麻煩你。",
+      "pronunciation": "ˈpɔs.so aˈve.re del ˈpa.ne per faˈvo.re",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式",
+          "note": "potere 的第一人稱單數。句尾加問號並配合語調，就能禮貌地詢問可不可以。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "有、取得",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞・不定式",
+          "note": "Posso 後面的動詞保留不定式，所以使用 avere。這裡指「取得、拿到」。",
+          "hint": ""
+        },
+        {
+          "it": "del pane",
+          "en": "some bread",
+          "zh": "一些麵包",
+          "ipa": "/del ˈpa.ne/",
+          "kk": "/sʌm brɛd/",
+          "pos": "實用詞組",
+          "note": "複習熟悉的日常說法，先把這一小段連起來讀。"
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/me aɪ hæv sʌm brɛd pliz/",
+      "date": "2027-01-26"
+    },
+    {
+      "id": 79,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型禮貌詢問",
+      "it": "Posso avere del latte, per favore?",
+      "en": "May I have some milk, please?",
+      "zh": "可以給我一些牛奶嗎？麻煩你。",
+      "pronunciation": "ˈpɔs.so aˈve.re del ˈlat.te per faˈvo.re",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式",
+          "note": "potere 的第一人稱單數。句尾加問號並配合語調，就能禮貌地詢問可不可以。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "有、取得",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞・不定式",
+          "note": "Posso 後面的動詞保留不定式，所以使用 avere。這裡指「取得、拿到」。",
+          "hint": ""
+        },
+        {
+          "it": "del latte",
+          "en": "some milk",
+          "zh": "一些牛奶",
+          "ipa": "/del ˈlat.te/",
+          "kk": "/sʌm mɪlk/",
+          "pos": "實用詞組",
+          "note": "複習熟悉的日常說法，先把這一小段連起來讀。"
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/me aɪ hæv sʌm mɪlk pliz/",
+      "date": "2027-01-28"
+    },
+    {
+      "id": 80,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "用熟悉的句型禮貌詢問",
+      "it": "Posso avere dell'acqua, per favore?",
+      "en": "May I have some water, please?",
+      "zh": "可以給我一些水嗎？麻煩你。",
+      "pronunciation": "ˈpɔs.so aˈve.re delˈlak.kwa per faˈvo.re",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "may I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/me aɪ/",
+          "pos": "動詞・現在式",
+          "note": "potere 的第一人稱單數。句尾加問號並配合語調，就能禮貌地詢問可不可以。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "有、取得",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞・不定式",
+          "note": "Posso 後面的動詞保留不定式，所以使用 avere。這裡指「取得、拿到」。",
+          "hint": ""
+        },
+        {
+          "it": "dell'acqua",
+          "en": "some water",
+          "zh": "一些水",
+          "ipa": "/delˈlak.kwa/",
+          "kk": "/sʌm ˈwɔtɚ/",
+          "pos": "實用詞組",
+          "note": "複習熟悉的日常說法，先把這一小段連起來讀。"
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "kk": "/me aɪ hæv sʌm ˈwɔtɚ pliz/",
+      "date": "2027-01-30"
     }
   ],
   "intervalDays": 2,

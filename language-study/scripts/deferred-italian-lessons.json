@@ -1,0 +1,982 @@
+{
+  "version": 1,
+  "reason": "使用者目前零基礎，較難課程延後，不排近期日期。",
+  "lessons": [
+    {
+      "id": 65,
+      "topic": "購物付款",
+      "title": "選擇刷卡",
+      "it": "Preferisco pagare con la carta.",
+      "en": "I prefer to pay by card.",
+      "zh": "我比較想刷卡付款。",
+      "pronunciation": "pre-fe-RÌ-sco pa-GÀ-re con la CÀR-ta",
+      "words": [
+        {
+          "it": "Preferisco",
+          "en": "I prefer",
+          "zh": "我比較喜歡",
+          "ipa": "/pre.feˈri.sko/",
+          "kk": "/aɪ prɪˈfɝ/",
+          "pos": "動詞 preferire 第一人稱單數",
+          "note": "後接動詞原形表達偏好。",
+          "hint": ""
+        },
+        {
+          "it": "pagare",
+          "en": "pay",
+          "zh": "付款",
+          "ipa": "/paˈɡa.re/",
+          "kk": "/pe/",
+          "pos": "動詞原形",
+          "note": "pagare con la carta 是刷卡付款。",
+          "hint": ""
+        },
+        {
+          "it": "con",
+          "en": "with",
+          "zh": "使用／以",
+          "ipa": "/kon/",
+          "kk": "/wɪð/",
+          "pos": "介系詞",
+          "note": "義文用 con；英文固定搭配 pay by card。",
+          "hint": ""
+        },
+        {
+          "it": "la",
+          "en": "the",
+          "zh": "這個／該",
+          "ipa": "/la/",
+          "kk": "/ðə/",
+          "pos": "陰性單數定冠詞",
+          "note": "配合 carta。",
+          "hint": ""
+        },
+        {
+          "it": "carta",
+          "en": "card",
+          "zh": "卡片",
+          "ipa": "/ˈkar.ta/",
+          "kk": "/kɑrd/",
+          "pos": "陰性名詞",
+          "note": "付款情境指銀行卡或信用卡。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "topic": "購物收據",
+      "title": "請店員開收據",
+      "it": "Potrebbe farmi una ricevuta, per favore?",
+      "en": "Could you give me a receipt, please?",
+      "zh": "可以請你給我一張收據嗎？",
+      "pronunciation": "po-TRÈB-be FÀR-mi Ù-na ri-tche-VÙ-ta per fa-VÓ-re",
+      "words": [
+        {
+          "it": "Potrebbe",
+          "en": "could you",
+          "zh": "可以請您嗎",
+          "ipa": "/poˈtrɛb.be/",
+          "kk": "/kʊd jʊ/",
+          "pos": "動詞 potere 條件式敬稱",
+          "note": "用於禮貌地向一位店員提出請求。",
+          "hint": ""
+        },
+        {
+          "it": "farmi",
+          "en": "make for me",
+          "zh": "為我開立／製作",
+          "ipa": "/ˈfar.mi/",
+          "kk": "/mek fɚ mi/",
+          "pos": "fare 加代名詞 mi",
+          "note": "字面為替我做；收據情境英文可自然說 give me。",
+          "hint": ""
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一個",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "陰性單數不定冠詞",
+          "note": "配合 ricevuta。",
+          "hint": ""
+        },
+        {
+          "it": "ricevuta",
+          "en": "receipt",
+          "zh": "收據",
+          "ipa": "/ri.tʃeˈvu.ta/",
+          "kk": "/rɪˈsit/",
+          "pos": "陰性名詞",
+          "note": "英文 receipt 的 p 不發音。",
+          "hint": ""
+        },
+        {
+          "it": "per favore",
+          "en": "please",
+          "zh": "請",
+          "ipa": "/per faˈvo.re/",
+          "kk": "/pliz/",
+          "pos": "禮貌用語",
+          "note": "請求句末補上更客氣。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "topic": "購物換貨",
+      "title": "今天想換一件衣服",
+      "it": "Vorrei cambiare questa maglietta oggi.",
+      "en": "I'd like to exchange this T-shirt today.",
+      "zh": "我今天想換這件 T 恤。",
+      "pronunciation": "vor-RÈI cam-BIÀ-re QUÈ-sta ma-LIÈT-ta ÒD-dji",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞 volere 條件式",
+          "note": "比 voglio 更適合禮貌請求。",
+          "hint": ""
+        },
+        {
+          "it": "cambiare",
+          "en": "exchange",
+          "zh": "更換／換貨",
+          "ipa": "/kamˈbja.re/",
+          "kk": "/ɪksˈtʃendʒ/",
+          "pos": "動詞原形",
+          "note": "此處是商品換貨，不是貨幣兌換。",
+          "hint": ""
+        },
+        {
+          "it": "questa",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "配合 maglietta。",
+          "hint": ""
+        },
+        {
+          "it": "maglietta",
+          "en": "T-shirt",
+          "zh": "T 恤",
+          "ipa": "/maʎˈʎet.ta/",
+          "kk": "/ˈtiˌʃɝt/",
+          "pos": "陰性名詞",
+          "note": "gli 為義大利文特殊子音組合。",
+          "hint": ""
+        },
+        {
+          "it": "oggi",
+          "en": "today",
+          "zh": "今天",
+          "ipa": "/ˈɔd.dʒi/",
+          "kk": "/təˈde/",
+          "pos": "時間副詞",
+          "note": "句尾補充換貨時間。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "topic": "生活購物",
+      "title": "找地方買雨傘",
+      "it": "Dove posso comprare un ombrello?",
+      "en": "Where can I buy an umbrella?",
+      "zh": "我可以在哪裡買雨傘？",
+      "pronunciation": "DÓ-ve PÒS-so com-PRÀ-re un om-BRÈL-lo",
+      "words": [
+        {
+          "it": "Dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "詢問地點。",
+          "hint": ""
+        },
+        {
+          "it": "posso",
+          "en": "can I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞 potere 第一人稱單數",
+          "note": "後接動詞原形 comprare。",
+          "hint": ""
+        },
+        {
+          "it": "comprare",
+          "en": "buy",
+          "zh": "購買",
+          "ipa": "/komˈpra.re/",
+          "kk": "/baɪ/",
+          "pos": "動詞原形",
+          "note": "常用日常購物動詞。",
+          "hint": ""
+        },
+        {
+          "it": "un",
+          "en": "an",
+          "zh": "一個",
+          "ipa": "/un/",
+          "kk": "/ən/",
+          "pos": "陽性單數不定冠詞",
+          "note": "英文 umbrella 以母音音素開頭，用 an。",
+          "hint": ""
+        },
+        {
+          "it": "ombrello",
+          "en": "umbrella",
+          "zh": "雨傘",
+          "ipa": "/omˈbrɛl.lo/",
+          "kk": "/ʌmˈbrɛlə/",
+          "pos": "陽性名詞",
+          "note": "複數 ombrelli。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "topic": "購物價格",
+      "title": "覺得雨傘太貴",
+      "it": "Questo ombrello è troppo caro.",
+      "en": "This umbrella is too expensive.",
+      "zh": "這把雨傘太貴了。",
+      "pronunciation": "QUÈ-sto om-BRÈL-lo È TRÒP-po CÀ-ro",
+      "words": [
+        {
+          "it": "Questo",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.to/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陽性單數",
+          "note": "配合 ombrello。",
+          "hint": ""
+        },
+        {
+          "it": "ombrello",
+          "en": "umbrella",
+          "zh": "雨傘",
+          "ipa": "/omˈbrɛl.lo/",
+          "kk": "/ʌmˈbrɛlə/",
+          "pos": "陽性名詞",
+          "note": "前方可接 questo 或 un。",
+          "hint": ""
+        },
+        {
+          "it": "è",
+          "en": "is",
+          "zh": "是／很",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞 essere 第三人稱單數",
+          "note": "有重音符號，與 e（和）不同。",
+          "hint": ""
+        },
+        {
+          "it": "troppo",
+          "en": "too",
+          "zh": "太／過於",
+          "ipa": "/ˈtrɔp.po/",
+          "kk": "/tu/",
+          "pos": "程度副詞",
+          "note": "置於形容詞之前，表達超出可接受程度。",
+          "hint": ""
+        },
+        {
+          "it": "caro",
+          "en": "expensive",
+          "zh": "昂貴的",
+          "ipa": "/ˈka.ro/",
+          "kk": "/ɪkˈspɛnsɪv/",
+          "pos": "形容詞・陽性單數",
+          "note": "此處談價格；親愛的也是 caro 的其他意思。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "topic": "生活購物",
+      "title": "尋找附近營業中的店",
+      "it": "C'è un negozio aperto qui vicino?",
+      "en": "Is there an open shop nearby?",
+      "zh": "這附近有還在營業的店嗎？",
+      "pronunciation": "TCHÈ un ne-GÒ-tsio a-PÈR-to qui vi-TCHÌ-no",
+      "words": [
+        {
+          "it": "C'è",
+          "en": "is there",
+          "zh": "有嗎",
+          "ipa": "/tʃɛ/",
+          "kk": "/ɪz ðɛr/",
+          "pos": "存在句",
+          "note": "ci 與 è 的縮合形式；問單數物品或地點。",
+          "hint": ""
+        },
+        {
+          "it": "un",
+          "en": "an",
+          "zh": "一個",
+          "ipa": "/un/",
+          "kk": "/ən/",
+          "pos": "陽性單數不定冠詞",
+          "note": "英文 open shop 前因 open 母音音素用 an。",
+          "hint": ""
+        },
+        {
+          "it": "negozio",
+          "en": "shop",
+          "zh": "商店",
+          "ipa": "/neˈɡɔt.tsjo/",
+          "kk": "/ʃɑp/",
+          "pos": "陽性名詞",
+          "note": "複數 negozi。",
+          "hint": ""
+        },
+        {
+          "it": "aperto",
+          "en": "open",
+          "zh": "營業中／開著的",
+          "ipa": "/aˈpɛr.to/",
+          "kk": "/ˈopən/",
+          "pos": "形容詞・陽性單數",
+          "note": "修飾 negozio，詢問是否仍有營業。",
+          "hint": ""
+        },
+        {
+          "it": "qui vicino",
+          "en": "nearby",
+          "zh": "這附近",
+          "ipa": "/kwi viˈtʃi.no/",
+          "kk": "/ˌnɪrˈbaɪ/",
+          "pos": "地點片語",
+          "note": "可以整組記憶。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "topic": "生活實用",
+      "title": "請店員給一個袋子",
+      "it": "Posso avere una borsa, per favore?",
+      "en": "Could I have a bag, please?",
+      "zh": "可以請你給我一個袋子嗎？",
+      "pronunciation": "POS-so a-VE-re U-na BOR-sa per fa-VO-re",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "can I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞 potere 第一人稱單數",
+          "note": "後接動詞原形 comprare。",
+          "hint": ""
+        },
+        {
+          "it": "avere",
+          "en": "have",
+          "zh": "取得、擁有",
+          "ipa": "/aˈve.re/",
+          "kk": "/hæv/",
+          "pos": "動詞原形",
+          "note": "接在 posso 後面用原形 avere，不能再變化為 ho。",
+          "hint": ""
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一個",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "陰性單數不定冠詞",
+          "note": "配合 ricevuta。",
+          "hint": ""
+        },
+        {
+          "it": "borsa",
+          "en": "bag",
+          "zh": "袋子、包包",
+          "ipa": "/ˈbor.sa/",
+          "kk": "/bæɡ/",
+          "pos": "陰性名詞",
+          "note": "複習前面學過的 borsa。把 Ho bisogno di 當成一個語意單位，後接 una borsa。",
+          "hint": ""
+        },
+        {
+          "it": "per favore",
+          "en": "please",
+          "zh": "請",
+          "ipa": "/per faˈvo.re/",
+          "kk": "/pliz/",
+          "pos": "禮貌用語",
+          "note": "請求句末補上更客氣。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "topic": "生活實用",
+      "title": "說明袋子太重",
+      "it": "Questa borsa è troppo pesante.",
+      "en": "This bag is too heavy.",
+      "zh": "這個袋子太重了。",
+      "pronunciation": "QUES-ta BOR-sa è TROP-po pe-SAN-te",
+      "words": [
+        {
+          "it": "Questa",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "配合 maglietta。",
+          "hint": ""
+        },
+        {
+          "it": "borsa",
+          "en": "bag",
+          "zh": "袋子、包包",
+          "ipa": "/ˈbor.sa/",
+          "kk": "/bæɡ/",
+          "pos": "陰性名詞",
+          "note": "複習前面學過的 borsa。把 Ho bisogno di 當成一個語意單位，後接 una borsa。",
+          "hint": ""
+        },
+        {
+          "it": "è",
+          "en": "is",
+          "zh": "是／很",
+          "ipa": "/ɛ/",
+          "kk": "/ɪz/",
+          "pos": "動詞 essere 第三人稱單數",
+          "note": "有重音符號，與 e（和）不同。",
+          "hint": ""
+        },
+        {
+          "it": "troppo",
+          "en": "too",
+          "zh": "太／過於",
+          "ipa": "/ˈtrɔp.po/",
+          "kk": "/tu/",
+          "pos": "程度副詞",
+          "note": "置於形容詞之前，表達超出可接受程度。",
+          "hint": ""
+        },
+        {
+          "it": "pesante",
+          "en": "heavy",
+          "zh": "重的",
+          "ipa": "/peˈzan.te/",
+          "kk": "/ˈhɛvɪ/",
+          "pos": "形容詞",
+          "note": "此處形容袋子的重量；結尾為 e。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "topic": "生活實用",
+      "title": "詢問大樓裡的電梯",
+      "it": "C'è un ascensore in questo edificio?",
+      "en": "Is there a lift in this building?",
+      "zh": "這棟大樓裡有電梯嗎？",
+      "pronunciation": "tchè un a-shen-SO-re in QUES-to e-di-FI-cio",
+      "words": [
+        {
+          "it": "C'è",
+          "en": "is there",
+          "zh": "有嗎",
+          "ipa": "/tʃɛ/",
+          "kk": "/ɪz ðɛr/",
+          "pos": "存在句",
+          "note": "ci 與 è 的縮合形式；問單數物品或地點。",
+          "hint": ""
+        },
+        {
+          "it": "un ascensore",
+          "en": "a lift",
+          "zh": "一部電梯",
+          "ipa": "/un aʃ.ʃenˈso.re/",
+          "kk": "/ə lɪft/",
+          "pos": "名詞片語",
+          "note": "ascensore 是陽性名詞；英式英文常用 lift。",
+          "hint": ""
+        },
+        {
+          "it": "in",
+          "en": "in",
+          "zh": "以／在某種尺寸",
+          "ipa": "/in/",
+          "kk": "/ɪn/",
+          "pos": "介系詞",
+          "note": "in un’altra misura 表示另一尺寸。",
+          "hint": ""
+        },
+        {
+          "it": "questo",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.to/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陽性單數",
+          "note": "配合 ombrello。",
+          "hint": ""
+        },
+        {
+          "it": "edificio",
+          "en": "building",
+          "zh": "建築物",
+          "ipa": "/e.diˈfi.tʃo/",
+          "kk": "/ˈbɪldɪŋ/",
+          "pos": "陽性名詞",
+          "note": "questo edificio 表示這棟建築物。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "topic": "生活實用",
+      "title": "想換安靜一點的房間",
+      "it": "Vorrei una camera più tranquilla.",
+      "en": "I'd like a quieter room.",
+      "zh": "我想要安靜一點的房間。",
+      "pronunciation": "vor-REI U-na CA-me-ra piu tran-QUIL-la",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞 volere 條件式",
+          "note": "比 voglio 更適合禮貌請求。",
+          "hint": ""
+        },
+        {
+          "it": "una",
+          "en": "a",
+          "zh": "一個",
+          "ipa": "/ˈu.na/",
+          "kk": "/ə/",
+          "pos": "陰性單數不定冠詞",
+          "note": "配合 ricevuta。",
+          "hint": ""
+        },
+        {
+          "it": "camera",
+          "en": "room",
+          "zh": "房間",
+          "ipa": "/ˈka.me.ra/",
+          "kk": "/rum/",
+          "pos": "陰性名詞",
+          "note": "住宿情境的 camera 指客房，不是照相機。",
+          "hint": ""
+        },
+        {
+          "it": "più",
+          "en": "more",
+          "zh": "更／比較",
+          "ipa": "/pju/",
+          "kk": "/mɔr/",
+          "pos": "程度副詞",
+          "note": "più 加形容詞表示比較；英文 quiet 的比較級是 quieter。",
+          "hint": ""
+        },
+        {
+          "it": "tranquilla",
+          "en": "quiet",
+          "zh": "安靜的",
+          "ipa": "/traŋˈkwil.la/",
+          "kk": "/ˈkwaɪət/",
+          "pos": "形容詞・陰性單數",
+          "note": "tranquilla 配合 camera。重音在 quil，雙寫 ll 要稍作停留。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "topic": "生活實用",
+      "title": "詢問能否現在關窗",
+      "it": "Posso chiudere questa finestra adesso?",
+      "en": "Could I close this window now?",
+      "zh": "我現在可以關上這扇窗嗎？",
+      "pronunciation": "POS-so KYU-de-re QUES-ta fi-NES-tra a-DES-so",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "can I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞 potere 第一人稱單數",
+          "note": "後接動詞原形 comprare。",
+          "hint": ""
+        },
+        {
+          "it": "chiudere",
+          "en": "close",
+          "zh": "關閉",
+          "ipa": "/ˈkju.de.re/",
+          "kk": "/kloz/",
+          "pos": "動詞原形",
+          "note": "此處指關窗；英文動詞 close 的結尾讀 z。",
+          "hint": ""
+        },
+        {
+          "it": "questa",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "配合 maglietta。",
+          "hint": ""
+        },
+        {
+          "it": "finestra",
+          "en": "window",
+          "zh": "窗戶",
+          "ipa": "/fiˈnɛs.tra/",
+          "kk": "/ˈwɪndo/",
+          "pos": "陰性名詞",
+          "note": "搭配陰性 questa。",
+          "hint": ""
+        },
+        {
+          "it": "adesso",
+          "en": "now",
+          "zh": "現在",
+          "ipa": "/aˈdɛs.so/",
+          "kk": "/naʊ/",
+          "pos": "時間副詞",
+          "note": "補充希望現在做這件事。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "topic": "生活實用",
+      "title": "詢問導覽何時開始",
+      "it": "A che ora comincia la visita guidata?",
+      "en": "What time does the guided tour start?",
+      "zh": "導覽幾點開始？",
+      "pronunciation": "a ke O-ra co-MIN-cia la VI-si-ta gui-DA-ta",
+      "words": [
+        {
+          "it": "A che ora",
+          "en": "what time",
+          "zh": "幾點",
+          "ipa": "/a ke ˈo.ra/",
+          "kk": "/wɑt taɪm/",
+          "pos": "疑問詞組",
+          "note": "用於詢問確切時間；住宿情境中可詢問退房時間。",
+          "hint": ""
+        },
+        {
+          "it": "comincia",
+          "en": "starts",
+          "zh": "開始",
+          "ipa": "/koˈmin.tʃa/",
+          "kk": "/stɑrts/",
+          "pos": "動詞第三人稱單數",
+          "note": "主詞是 la visita guidata；原形 cominciare。",
+          "hint": ""
+        },
+        {
+          "it": "la",
+          "en": "the",
+          "zh": "這個／該",
+          "ipa": "/la/",
+          "kk": "/ðə/",
+          "pos": "陰性單數定冠詞",
+          "note": "配合 carta。",
+          "hint": ""
+        },
+        {
+          "it": "visita",
+          "en": "visit",
+          "zh": "參觀、拜訪",
+          "ipa": "/ˈvi.zi.ta/",
+          "kk": "/ˈvɪzɪt/",
+          "pos": "陰性名詞",
+          "note": "visita 在這裡表示參觀活動，重音在第一音節。",
+          "hint": ""
+        },
+        {
+          "it": "guidata",
+          "en": "guided",
+          "zh": "有導覽的",
+          "ipa": "/ɡwiˈda.ta/",
+          "kk": "/ˈɡaɪdɪd/",
+          "pos": "形容詞・陰性單數",
+          "note": "guidata 配合 visita。la visita guidata 作為完整名詞組，英文就是 the guided tour。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "topic": "生活實用",
+      "title": "詢問徒步行程多久",
+      "it": "Quanto dura questo giro a piedi?",
+      "en": "How long does this walking tour last?",
+      "zh": "這個徒步行程要多久？",
+      "pronunciation": "QUAN-to DU-ra QUES-to DJI-ro a PYE-di",
+      "words": [
+        {
+          "it": "Quanto",
+          "en": "how long",
+          "zh": "多久",
+          "ipa": "/ˈkwan.to/",
+          "kk": "/haʊ lɔŋ/",
+          "pos": "疑問詞",
+          "note": "與 dura 搭配時詢問時間長度。",
+          "hint": ""
+        },
+        {
+          "it": "dura",
+          "en": "lasts",
+          "zh": "持續",
+          "ipa": "/ˈdu.ra/",
+          "kk": "/læsts/",
+          "pos": "動詞・現在式",
+          "note": "durare 的第三人稱單數，主詞是 la visita guidata。",
+          "hint": ""
+        },
+        {
+          "it": "questo",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.to/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陽性單數",
+          "note": "配合 ombrello。",
+          "hint": ""
+        },
+        {
+          "it": "giro",
+          "en": "tour",
+          "zh": "一趟行程／遊覽",
+          "ipa": "/ˈdʒi.ro/",
+          "kk": "/tʊr/",
+          "pos": "陽性名詞",
+          "note": "giro a piedi 指徒步遊覽。",
+          "hint": ""
+        },
+        {
+          "it": "a piedi",
+          "en": "on foot",
+          "zh": "步行",
+          "ipa": "/a ˈpjɛ.di/",
+          "kk": "/ɑn fʊt/",
+          "pos": "方式詞組",
+          "note": "固定用法，表示走路。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "topic": "生活實用",
+      "title": "詢問能否暫放背包",
+      "it": "Posso lasciare qui il mio zaino?",
+      "en": "Can I leave my backpack here?",
+      "zh": "我可以把背包留在這裡嗎？",
+      "pronunciation": "POS-so la-SHA-re kwi il MI-o DZAI-no",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "can I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞 potere 第一人稱單數",
+          "note": "後接動詞原形 comprare。",
+          "hint": ""
+        },
+        {
+          "it": "lasciare",
+          "en": "leave",
+          "zh": "離開、留下",
+          "ipa": "/laʃˈʃa.re/",
+          "kk": "/liv/",
+          "pos": "動詞・不定詞",
+          "note": "這裡指離開並交還住宿房間。",
+          "hint": ""
+        },
+        {
+          "it": "qui",
+          "en": "here",
+          "zh": "這裡",
+          "ipa": "/kwi/",
+          "kk": "/hɪr/",
+          "pos": "地點副詞",
+          "note": "可配合指著紙張，請對方在指定位置寫下。",
+          "hint": ""
+        },
+        {
+          "it": "il mio",
+          "en": "my",
+          "zh": "我的",
+          "ipa": "/il ˈmi.o/",
+          "kk": "/maɪ/",
+          "pos": "所有格片語",
+          "note": "此處配合陽性單數 zaino。",
+          "hint": ""
+        },
+        {
+          "it": "zaino",
+          "en": "backpack",
+          "zh": "背包",
+          "ipa": "/ˈdzai.no/",
+          "kk": "/ˈbækˌpæk/",
+          "pos": "陽性名詞",
+          "note": "日常外出背包；單獨加定冠詞時是 lo zaino。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "topic": "生活實用",
+      "title": "確認車票明天也有效",
+      "it": "Questo biglietto vale anche per domani?",
+      "en": "Is this ticket valid for tomorrow too?",
+      "zh": "這張票明天也可以用嗎？",
+      "pronunciation": "QUES-to bi-LYET-to VA-le AN-ke per do-MA-ni",
+      "words": [
+        {
+          "it": "Questo",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.to/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陽性單數",
+          "note": "配合 ombrello。",
+          "hint": ""
+        },
+        {
+          "it": "biglietto",
+          "en": "ticket",
+          "zh": "票",
+          "ipa": "/biʎˈʎet.to/",
+          "kk": "/ˈtɪkɪt/",
+          "pos": "陽性名詞",
+          "note": "依現場情境，可指車票或門票。",
+          "hint": ""
+        },
+        {
+          "it": "vale",
+          "en": "is valid",
+          "zh": "有效／可使用",
+          "ipa": "/ˈva.le/",
+          "kk": "/ɪz ˈvælɪd/",
+          "pos": "動詞第三人稱單數",
+          "note": "valere 在車票情境可表示有效。",
+          "hint": ""
+        },
+        {
+          "it": "anche",
+          "en": "also",
+          "zh": "也",
+          "ipa": "/ˈaŋ.ke/",
+          "kk": "/ˈɔlso/",
+          "pos": "副詞",
+          "note": "此處補充明天是否也能用。",
+          "hint": ""
+        },
+        {
+          "it": "per domani",
+          "en": "for tomorrow",
+          "zh": "供明天使用",
+          "ipa": "/per doˈma.ni/",
+          "kk": "/fɚ təˈmɑro/",
+          "pos": "時間片語",
+          "note": "per 表示指定用途或日期。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "topic": "生活實用",
+      "title": "詢問哪裡能裝水",
+      "it": "Dove posso riempire questa bottiglia?",
+      "en": "Where can I fill this bottle?",
+      "zh": "我可以在哪裡把這個瓶子裝滿？",
+      "pronunciation": "DO-ve POS-so ryem-PI-re QUES-ta bot-TI-lya",
+      "words": [
+        {
+          "it": "Dove",
+          "en": "where",
+          "zh": "哪裡",
+          "ipa": "/ˈdo.ve/",
+          "kk": "/wɛr/",
+          "pos": "疑問副詞",
+          "note": "詢問地點。",
+          "hint": ""
+        },
+        {
+          "it": "posso",
+          "en": "can I",
+          "zh": "我可以",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kæn aɪ/",
+          "pos": "動詞 potere 第一人稱單數",
+          "note": "後接動詞原形 comprare。",
+          "hint": ""
+        },
+        {
+          "it": "riempire",
+          "en": "fill",
+          "zh": "裝滿",
+          "ipa": "/rjemˈpi.re/",
+          "kk": "/fɪl/",
+          "pos": "動詞原形",
+          "note": "此處詢問替瓶子裝水。",
+          "hint": ""
+        },
+        {
+          "it": "questa",
+          "en": "this",
+          "zh": "這個",
+          "ipa": "/ˈkwɛs.ta/",
+          "kk": "/ðɪs/",
+          "pos": "指示形容詞・陰性單數",
+          "note": "配合 maglietta。",
+          "hint": ""
+        },
+        {
+          "it": "bottiglia",
+          "en": "bottle",
+          "zh": "瓶子",
+          "ipa": "/botˈtiʎ.ʎa/",
+          "kk": "/ˈbɑtəl/",
+          "pos": "陰性名詞",
+          "note": "gli 的發音要搭配原音練習。",
+          "hint": ""
+        }
+      ]
+    }
+  ]
+}

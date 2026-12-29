@@ -283,7 +283,7 @@
         },
         {
           "sv": "Jag ska dricka vatten.",
-          "zh": "我要喝水",
+          "zh": "我打算喝水。",
           "ipa": "/jɑː ska ˈdrɪkːa ˈvatːɛn/",
           "en": "I am going to drink water.",
           "words": [
@@ -312,7 +312,7 @@
               "ipa": "/ˈvatːɛn/"
             }
           ],
-          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
+          "note": "ska 在這裡表示自己的打算；英文 be going to 不一定指馬上要做，也不是向別人索取水。"
         },
         {
           "sv": "Får jag dricka vatten?",
@@ -379,7 +379,7 @@
             {
               "sv": "Tack",
               "en": "thank you / please",
-              "zh": "謝謝；請求句末表示客氣",
+              "zh": "謝謝／請（客氣語）",
               "ipa": "/takː/"
             }
           ],
@@ -464,7 +464,7 @@
             {
               "sv": "Tack",
               "en": "thank you / please",
-              "zh": "謝謝；請求句末表示客氣",
+              "zh": "謝謝／請（客氣語）",
               "ipa": "/takː/"
             }
           ],

@@ -1,0 +1,783 @@
+{
+  "version": 1,
+  "language": "sv-SE",
+  "cadenceAnchor": "2026-12-29",
+  "intervalDays": 2,
+  "preparedThrough": "2027-01-30",
+  "days": [
+    {
+      "date": "2026-12-31",
+      "title": "禮貌點一杯茶",
+      "sentences": [
+        {
+          "sv": "Kan jag få en kopp te, tack?",
+          "en": "Could I have a cup of tea, please?",
+          "zh": "請問可以給我一杯茶嗎？謝謝。",
+          "ipa": "/kan jɑː foː ɛn kɔpː teː takː/",
+          "words": [
+            {
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "en kopp",
+              "en": "a cup",
+              "zh": "一杯",
+              "ipa": "/ɛn kɔpː/"
+            },
+            {
+              "sv": "te",
+              "en": "tea",
+              "zh": "茶",
+              "ipa": "/teː/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝；請求句末表示客氣",
+              "ipa": "/takː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/te#Swedish"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-02",
+      "title": "詢問刷卡付款",
+      "sentences": [
+        {
+          "sv": "Kan jag betala med kort?",
+          "en": "Can I pay by card?",
+          "zh": "我可以用卡片付款嗎？",
+          "ipa": "/kan jɑː bɛˈtɑːla mɛːd kʊʈː/",
+          "words": [
+            {
+              "sv": "Kan",
+              "en": "can",
+              "zh": "可以／能夠",
+              "ipa": "/kan/"
+            },
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "betala",
+              "en": "pay",
+              "zh": "付款",
+              "ipa": "/bɛˈtɑːla/"
+            },
+            {
+              "sv": "med",
+              "en": "with / by",
+              "zh": "用／與",
+              "ipa": "/mɛːd/"
+            },
+            {
+              "sv": "kort",
+              "en": "card",
+              "zh": "卡片",
+              "ipa": "/kʊʈː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/betala#Swedish",
+        "https://en.wiktionary.org/wiki/kort#Swedish"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-04",
+      "title": "詢問這裡有沒有洗手間",
+      "sentences": [
+        {
+          "sv": "Ursäkta, finns det en toalett här?",
+          "en": "Excuse me, is there a toilet here?",
+          "zh": "不好意思，請問這裡有洗手間嗎？",
+          "ipa": "/ɵˈʂɛkːta fɪnːs deː ɛn tuːaˈlɛt hæːr/",
+          "words": [
+            {
+              "sv": "Ursäkta",
+              "en": "excuse me",
+              "zh": "不好意思／打擾一下",
+              "ipa": "/ɵˈʂɛkːta/"
+            },
+            {
+              "sv": "finns det",
+              "en": "is there",
+              "zh": "有……嗎",
+              "ipa": "/fɪnːs deː/"
+            },
+            {
+              "sv": "en",
+              "en": "a",
+              "zh": "一個",
+              "ipa": "/ɛn/"
+            },
+            {
+              "sv": "toalett",
+              "en": "toilet",
+              "zh": "洗手間",
+              "ipa": "/tuːaˈlɛt/"
+            },
+            {
+              "sv": "här",
+              "en": "here",
+              "zh": "這裡",
+              "ipa": "/hæːr/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/finnas#Swedish",
+        "https://en.wiktionary.org/wiki/toalett#Swedish"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-06",
+      "title": "請人幫一點忙",
+      "sentences": [
+        {
+          "sv": "Skulle du kunna hjälpa mig?",
+          "en": "Could you help me, please?",
+          "zh": "請問你能幫我一下嗎？",
+          "ipa": "/ˈskɵlːɛ dʉː ˈkɵnːa ˈjɛlːpa mɛj/",
+          "words": [
+            {
+              "sv": "Skulle",
+              "en": "would",
+              "zh": "可以……嗎（委婉語氣）",
+              "ipa": "/ˈskɵlːɛ/"
+            },
+            {
+              "sv": "Du",
+              "en": "you",
+              "zh": "你",
+              "ipa": "/dʉː/"
+            },
+            {
+              "sv": "kunna",
+              "en": "be able to",
+              "zh": "能夠",
+              "ipa": "/ˈkɵnːa/"
+            },
+            {
+              "sv": "hjälpa",
+              "en": "help",
+              "zh": "幫忙",
+              "ipa": "/ˈjɛlːpa/"
+            },
+            {
+              "sv": "mig",
+              "en": "me",
+              "zh": "我（受詞）",
+              "ipa": "/mɛj/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/hj%C3%A4lpa#Swedish",
+        "https://en.wiktionary.org/wiki/mig#Swedish"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-08",
+      "title": "禮貌購買一張票",
+      "sentences": [
+        {
+          "sv": "Jag skulle vilja köpa en biljett.",
+          "en": "I would like to buy a ticket.",
+          "zh": "我想買一張票。",
+          "ipa": "/jɑː ˈskɵlːɛ ˈvɪlːja ˈɕøːpa ɛn bɪlˈjɛtː/",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "skulle vilja",
+              "en": "would like to",
+              "zh": "想要（委婉表達）",
+              "ipa": "/ˈskɵlːɛ ˈvɪlːja/"
+            },
+            {
+              "sv": "köpa",
+              "en": "buy",
+              "zh": "買",
+              "ipa": "/ˈɕøːpa/"
+            },
+            {
+              "sv": "en",
+              "en": "a / one",
+              "zh": "一個／一",
+              "ipa": "/ɛn/"
+            },
+            {
+              "sv": "biljett",
+              "en": "ticket",
+              "zh": "票",
+              "ipa": "/bɪlˈjɛtː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/k%C3%B6pa#Swedish",
+        "https://sayitinswedish.com/vocabulary-lists/sfi-b-support-vocabulary"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-10",
+      "title": "禮貌詢問下一班火車",
+      "sentences": [
+        {
+          "sv": "Ursäkta, när går nästa tåg?",
+          "en": "Excuse me, when does the next train leave?",
+          "zh": "不好意思，請問下一班火車何時開？",
+          "ipa": "/ɵˈʂɛkːta næːr ɡoːr ˈnɛsːta toːɡ/",
+          "words": [
+            {
+              "sv": "Ursäkta",
+              "en": "excuse me",
+              "zh": "不好意思／打擾一下",
+              "ipa": "/ɵˈʂɛkːta/"
+            },
+            {
+              "sv": "När",
+              "en": "when",
+              "zh": "何時",
+              "ipa": "/næːr/"
+            },
+            {
+              "sv": "går",
+              "en": "leaves / goes",
+              "zh": "開出／走",
+              "ipa": "/ɡoːr/"
+            },
+            {
+              "sv": "nästa",
+              "en": "next",
+              "zh": "下一個",
+              "ipa": "/ˈnɛsːta/"
+            },
+            {
+              "sv": "tåg",
+              "en": "train",
+              "zh": "火車",
+              "ipa": "/toːɡ/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/t%C3%A5g#Swedish",
+        "https://en.wiktionary.org/wiki/centrum#Swedish"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-12",
+      "title": "一點茶也用客氣說法",
+      "sentences": [
+        {
+          "sv": "Kan jag få lite te, tack?",
+          "en": "Could I have some tea, please?",
+          "zh": "請問可以給我一點茶嗎？謝謝。",
+          "ipa": "/kan jɑː foː ˈliːtɛ teː takː/",
+          "words": [
+            {
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            },
+            {
+              "sv": "te",
+              "en": "tea",
+              "zh": "茶",
+              "ipa": "/teː/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝／請（客氣語）",
+              "ipa": "/takː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-14",
+      "title": "換成一點咖啡",
+      "sentences": [
+        {
+          "sv": "Kan jag få lite kaffe, tack?",
+          "en": "Could I have some coffee, please?",
+          "zh": "請問可以給我一點咖啡嗎？謝謝。",
+          "ipa": "/kan jɑː foː ˈliːtɛ ˈkafːɛ takː/",
+          "words": [
+            {
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            },
+            {
+              "sv": "kaffe",
+              "en": "coffee",
+              "zh": "咖啡",
+              "ipa": "/ˈkafːɛ/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝／請（客氣語）",
+              "ipa": "/takː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-16",
+      "title": "用熟悉說法要一張票",
+      "sentences": [
+        {
+          "sv": "Kan jag få en biljett, tack?",
+          "en": "Could I have a ticket, please?",
+          "zh": "請問可以給我一張票嗎？謝謝。",
+          "ipa": "/kan jɑː foː ɛn bɪlˈjɛtː takː/",
+          "words": [
+            {
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "en",
+              "en": "a",
+              "zh": "一個",
+              "ipa": "/ɛn/"
+            },
+            {
+              "sv": "biljett",
+              "en": "ticket",
+              "zh": "票",
+              "ipa": "/bɪlˈjɛtː/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝／請（客氣語）",
+              "ipa": "/takː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-18",
+      "title": "委婉表達想喝一點水",
+      "sentences": [
+        {
+          "sv": "Jag skulle vilja ha lite vatten.",
+          "en": "I would like some water.",
+          "zh": "我想喝一點水。",
+          "ipa": "/jɑː ˈskɵlːɛ ˈvɪlːja hɑː ˈliːtɛ ˈvatːɛn/",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "skulle vilja",
+              "en": "would like to",
+              "zh": "想要（委婉表達）",
+              "ipa": "/ˈskɵlːɛ ˈvɪlːja/"
+            },
+            {
+              "sv": "ha",
+              "en": "have",
+              "zh": "有／取得",
+              "ipa": "/hɑː/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            },
+            {
+              "sv": "vatten",
+              "en": "water",
+              "zh": "水",
+              "ipa": "/ˈvatːɛn/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-20",
+      "title": "同句型換成咖啡",
+      "sentences": [
+        {
+          "sv": "Jag skulle vilja ha lite kaffe.",
+          "en": "I would like some coffee.",
+          "zh": "我想喝一點咖啡。",
+          "ipa": "/jɑː ˈskɵlːɛ ˈvɪlːja hɑː ˈliːtɛ ˈkafːɛ/",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "skulle vilja",
+              "en": "would like to",
+              "zh": "想要（委婉表達）",
+              "ipa": "/ˈskɵlːɛ ˈvɪlːja/"
+            },
+            {
+              "sv": "ha",
+              "en": "have",
+              "zh": "有／取得",
+              "ipa": "/hɑː/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            },
+            {
+              "sv": "kaffe",
+              "en": "coffee",
+              "zh": "咖啡",
+              "ipa": "/ˈkafːɛ/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-22",
+      "title": "同句型換成茶",
+      "sentences": [
+        {
+          "sv": "Jag skulle vilja ha lite te.",
+          "en": "I would like some tea.",
+          "zh": "我想喝一點茶。",
+          "ipa": "/jɑː ˈskɵlːɛ ˈvɪlːja hɑː ˈliːtɛ teː/",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "skulle vilja",
+              "en": "would like to",
+              "zh": "想要（委婉表達）",
+              "ipa": "/ˈskɵlːɛ ˈvɪlːja/"
+            },
+            {
+              "sv": "ha",
+              "en": "have",
+              "zh": "有／取得",
+              "ipa": "/hɑː/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            },
+            {
+              "sv": "te",
+              "en": "tea",
+              "zh": "茶",
+              "ipa": "/teː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-24",
+      "title": "委婉請人幫一點忙",
+      "sentences": [
+        {
+          "sv": "Skulle du kunna hjälpa mig lite?",
+          "en": "Could you help me a little, please?",
+          "zh": "請問你能幫我一點忙嗎？",
+          "ipa": "/ˈskɵlːɛ dʉː ˈkɵnːa ˈjɛlːpa mɛj ˈliːtɛ/",
+          "words": [
+            {
+              "sv": "Skulle du",
+              "en": "could you",
+              "zh": "你可以……嗎（委婉）",
+              "ipa": "/ˈskɵlːɛ dʉː/"
+            },
+            {
+              "sv": "kunna",
+              "en": "be able to",
+              "zh": "能夠",
+              "ipa": "/ˈkɵnːa/"
+            },
+            {
+              "sv": "hjälpa",
+              "en": "help",
+              "zh": "幫忙",
+              "ipa": "/ˈjɛlːpa/"
+            },
+            {
+              "sv": "mig",
+              "en": "me",
+              "zh": "我（受詞）",
+              "ipa": "/mɛj/"
+            },
+            {
+              "sv": "lite",
+              "en": "a little",
+              "zh": "一點",
+              "ipa": "/ˈliːtɛ/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-26",
+      "title": "先說不好意思再詢問付款",
+      "sentences": [
+        {
+          "sv": "Ursäkta, kan jag betala här?",
+          "en": "Excuse me, can I pay here?",
+          "zh": "不好意思，我可以在這裡付款嗎？",
+          "ipa": "/ɵˈʂɛkːta kan jɑː bɛˈtɑːla hæːr/",
+          "words": [
+            {
+              "sv": "Ursäkta",
+              "en": "excuse me",
+              "zh": "不好意思／打擾一下",
+              "ipa": "/ɵˈʂɛkːta/"
+            },
+            {
+              "sv": "Kan",
+              "en": "can",
+              "zh": "可以／能夠",
+              "ipa": "/kan/"
+            },
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "betala",
+              "en": "pay",
+              "zh": "付款",
+              "ipa": "/bɛˈtɑːla/"
+            },
+            {
+              "sv": "här",
+              "en": "here",
+              "zh": "這裡",
+              "ipa": "/hæːr/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-28",
+      "title": "委婉表達想買一個杯子",
+      "sentences": [
+        {
+          "sv": "Jag skulle vilja köpa en kopp.",
+          "en": "I would like to buy a cup.",
+          "zh": "我想買一個杯子。",
+          "ipa": "/jɑː ˈskɵlːɛ ˈvɪlːja ˈɕøːpa ɛn kɔpː/",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "skulle vilja",
+              "en": "would like to",
+              "zh": "想要（委婉表達）",
+              "ipa": "/ˈskɵlːɛ ˈvɪlːja/"
+            },
+            {
+              "sv": "köpa",
+              "en": "buy",
+              "zh": "買",
+              "ipa": "/ˈɕøːpa/"
+            },
+            {
+              "sv": "en",
+              "en": "a",
+              "zh": "一個",
+              "ipa": "/ɛn/"
+            },
+            {
+              "sv": "kopp",
+              "en": "cup",
+              "zh": "杯子",
+              "ipa": "/kɔpː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    },
+    {
+      "date": "2027-01-30",
+      "title": "禮貌要一杯水",
+      "sentences": [
+        {
+          "sv": "Kan jag få en kopp vatten, tack?",
+          "en": "Could I have a cup of water, please?",
+          "zh": "請問可以給我一杯水嗎？謝謝。",
+          "ipa": "/kan jɑː foː ɛn kɔpː ˈvatːɛn takː/",
+          "words": [
+            {
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
+            },
+            {
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "en kopp",
+              "en": "a cup",
+              "zh": "一杯",
+              "ipa": "/ɛn kɔpː/"
+            },
+            {
+              "sv": "vatten",
+              "en": "water",
+              "zh": "水",
+              "ipa": "/ˈvatːɛn/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝／請（客氣語）",
+              "ipa": "/takː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://elon.io/learn-swedish/lesson/polite-requests-and-conditionals-%28skulle%29"
+      ],
+      "prepared": true
+    }
+  ],
+  "teachingRegister": "禮貌、自然的日常瑞典語；請求優先 Kan jag få…、Skulle du kunna…、Jag skulle vilja…，合適時加 tack／ursäkta。陳述個人計畫不改寫成請求。"
+}

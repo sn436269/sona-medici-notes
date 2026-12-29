@@ -13,6 +13,9 @@ on:
       - 'language-study/scripts/prepared-week.json'
       - 'language-study/scripts/publication-cadence.json'
       - 'language-study/scripts/publication-cadence.mjs'
+      - 'language-study/scripts/prepared-swedish.json'
+      - 'language-study/scripts/cloud-publish-swedish.mjs'
+      - 'language-study/scripts/swedish-publication.mjs'
 permissions:
   contents: write
   pages: write
@@ -31,8 +34,12 @@ jobs:
         with:
           node-version: '22'
       - name: Validate the prepared week
-        run: node language-study/scripts/cloud-publish.mjs --check
-      - name: Publish and verify today's lesson
+        run: |
+          node language-study/scripts/cloud-publish.mjs --check
+          node language-study/scripts/cloud-publish-swedish.mjs --check
+      - name: Publish and verify scheduled Italian and Swedish lessons
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node language-study/scripts/cloud-publish.mjs
+        run: |
+          node language-study/scripts/cloud-publish.mjs
+          node language-study/scripts/cloud-publish-swedish.mjs

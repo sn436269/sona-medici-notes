@@ -19880,6 +19880,106 @@
       "zh": "教我日文",
       "type": "word",
       "language": "ja"
+    },
+    {
+      "id": "7bb99a75f96bfceb",
+      "sheet": "英2026",
+      "en": "intelligent",
+      "zh": "聰明的",
+      "type": "word",
+      "kk": "[ɪnˈtɛlədʒənt]",
+      "pos": "adj.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "29455a2c370ad086",
+      "sheet": "英2026",
+      "en": "flavorful",
+      "zh": "風味十足的",
+      "type": "word",
+      "kk": "[ˈflevɚfəl]",
+      "pos": "adj.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "87616cae065cb97d",
+      "sheet": "英2026",
+      "en": "stare",
+      "zh": "凝視",
+      "type": "word",
+      "kk": "[stɛr]",
+      "pos": "v. / n.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "4bf1ee7d75699301",
+      "sheet": "英2026",
+      "en": "blame",
+      "zh": "責怪",
+      "type": "word",
+      "kk": "[blem]",
+      "pos": "v. / n.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "e7d628561831c8a2",
+      "sheet": "英2026",
+      "en": "mild",
+      "zh": "輕微",
+      "type": "word",
+      "kk": "[maɪld]",
+      "pos": "adj.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "6d26e69bcc194f4f",
+      "sheet": "英2026",
+      "en": "depressed",
+      "zh": "憂鬱的",
+      "type": "word",
+      "kk": "[dɪˈprɛst]",
+      "pos": "adj.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "4f1c1e617651f8bd",
+      "sheet": "英2026",
+      "en": "parcel",
+      "zh": "包裹",
+      "type": "word",
+      "kk": "[ˈpɑrsəl]",
+      "pos": "n.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "b04ec270dfbc366a",
+      "sheet": "英2026",
+      "en": "grumpy",
+      "zh": "脾氣暴躁的",
+      "type": "word",
+      "kk": "[ˈɡrʌmpɪ]",
+      "pos": "adj.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "06aa4b5812a11f1a",
+      "sheet": "英2026",
+      "en": "silence",
+      "zh": "沉默",
+      "type": "word",
+      "kk": "[ˈsaɪləns]",
+      "pos": "n.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "6f310fc5fb1ac8af",
+      "sheet": "英2026",
+      "en": "delicate",
+      "zh": "精緻的",
+      "type": "word",
+      "kk": "[ˈdɛləkət]",
+      "pos": "adj.",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
     }
   ],
   "sentences": [
@@ -19942,9 +20042,10 @@
     {
       "id": "feb0691d86182034",
       "sheet": "英2022",
-      "en": "I don't eat loud",
-      "zh": "我不吃大聲",
-      "type": "sentence"
+      "en": "I don't make much noise when I eat.",
+      "zh": "我吃東西時不會發出很大的聲音。",
+      "type": "sentence",
+      "originalEn": "I don't eat loud"
     },
     {
       "id": "5ebb2bfb2537b94a",
@@ -20075,9 +20176,10 @@
     {
       "id": "8fa96e6289c67aa9",
       "sheet": "英2026",
-      "en": "I don't eat loud",
-      "zh": "我不吃大聲",
-      "type": "sentence"
+      "en": "I don't make much noise when I eat.",
+      "zh": "我吃東西時不會發出很大的聲音。",
+      "type": "sentence",
+      "originalEn": "I don't eat loud"
     },
     {
       "id": "5609713b0c1766c8",
@@ -20159,9 +20261,10 @@
     {
       "id": "b9beb2e623bd64f2",
       "sheet": "英2025",
-      "en": "I don't eat loud",
-      "zh": "我不吃大聲",
-      "type": "sentence"
+      "en": "I don't make much noise when I eat.",
+      "zh": "我吃東西時不會發出很大的聲音。",
+      "type": "sentence",
+      "originalEn": "I don't eat loud"
     },
     {
       "id": "060ec4b2f63c2270",
@@ -22164,6 +22267,36 @@
       "en": "How do you say “a negative test result” in Chinese?",
       "zh": "a negative test result 的中文怎麼說？",
       "type": "sentence"
+    },
+    {
+      "id": "2389be021473445e",
+      "sheet": "句子",
+      "en": "What are you supposed to do?",
+      "zh": "你應該做什麼？",
+      "type": "sentence",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
+    },
+    {
+      "id": "7a02e4039721db9c",
+      "sheet": "句子",
+      "en": "Please be aware of other people's personal space.",
+      "zh": "請留意他人的個人空間。",
+      "type": "sentence",
+      "addedAt": "2026-12-29T17:56:29.537361+00:00"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-29T17:56:29.537361+00:00",
+  "syncedAt": "2026-12-29T18:04:19.261988+00:00",
+  "sync": {
+    "status": "success",
+    "sourceReadAt": "2026-12-29T17:56:29.537361+00:00",
+    "addedWords": 10,
+    "addedSentences": 2,
+    "schedule": {
+      "monthDay": 1,
+      "time": "08:00",
+      "timezone": "Asia/Taipei"
+    },
+    "correctedLegacySentences": 3
+  }
 }

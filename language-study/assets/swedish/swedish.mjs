@@ -1,5 +1,6 @@
 let playing;
-const [data,manifest]=await Promise.all([fetch(new URL('data.json',import.meta.url)).then(r=>{if(!r.ok)throw Error('教材讀取失敗');return r.json();}),fetch(new URL('audio.json',import.meta.url)).then(r=>r.ok?r.json():{entries:{}})]);
+const [sourceData,manifest,level]=await Promise.all([fetch(new URL('data.json',import.meta.url)).then(r=>{if(!r.ok)throw Error('教材讀取失敗');return r.json();}),fetch(new URL('audio.json',import.meta.url)).then(r=>r.ok?r.json():{entries:{}}),fetch(new URL('../../learning-level.json',import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('學習設定讀取失敗');return r.json();})]);
+const data={...sourceData,days:sourceData.days.map(day=>({...day,sentences:day.sentences.filter(s=>!level.swedish.hiddenSentences.includes(s.sv))})).filter(day=>day.sentences.length)};
 const playbackRate=0.8;
 async function playItem(item){const entry=manifest.entries[item.sv];if(!entry)return;playing?.pause();playing=new Audio(new URL('../../'+entry.file,import.meta.url).href);playing.defaultPlaybackRate=playbackRate;playing.playbackRate=playbackRate;playing.preservesPitch=true;await playing.play();}
 function renderRow(item,sentence=false,index=null){
