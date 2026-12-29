@@ -1,5 +1,6 @@
-name: Publish daily language lesson
+name: Publish scheduled language lessons
 on:
+  # Daily checks recover missed publications; lesson dates follow the two-day cadence.
   schedule:
     - cron: '0 0 * * *'
     - cron: '30 0 * * *'
@@ -10,6 +11,8 @@ on:
       - '.github/workflows/language-daily.yml'
       - 'language-study/scripts/cloud-publish.mjs'
       - 'language-study/scripts/prepared-week.json'
+      - 'language-study/scripts/publication-cadence.json'
+      - 'language-study/scripts/publication-cadence.mjs'
 permissions:
   contents: write
   pages: write

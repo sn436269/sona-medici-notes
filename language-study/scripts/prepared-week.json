@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "preparedThrough": "2027-01-04",
+  "preparedThrough": "2027-01-10",
   "days": [
     {
       "id": 28,
@@ -2342,7 +2342,7 @@
       "zh": "我比較想刷卡付款。",
       "pronunciation": "pre-fe-RÌ-sco pa-GÀ-re con la CÀR-ta",
       "kk": "/aɪ prɪˈfɝ tə pe baɪ kɑrd/",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "words": [
         {
           "it": "Preferisco",
@@ -2405,7 +2405,7 @@
       "zh": "可以請你給我一張收據嗎？",
       "pronunciation": "po-TRÈB-be FÀR-mi Ù-na ri-tche-VÙ-ta per fa-VÓ-re",
       "kk": "/kʊd jʊ ɡɪv mi ə rɪˈsit pliz/",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "words": [
         {
           "it": "Potrebbe",
@@ -2468,7 +2468,7 @@
       "zh": "我今天想換這件 T 恤。",
       "pronunciation": "vor-RÈI cam-BIÀ-re QUÈ-sta ma-LIÈT-ta ÒD-dji",
       "kk": "/aɪd laɪk tə ɪksˈtʃendʒ ðɪs ˈtiˌʃɝt təˈde/",
-      "date": "2027-01-01",
+      "date": "2027-01-04",
       "words": [
         {
           "it": "Vorrei",
@@ -2531,7 +2531,7 @@
       "zh": "我可以在哪裡買雨傘？",
       "pronunciation": "DÓ-ve PÒS-so com-PRÀ-re un om-BRÈL-lo",
       "kk": "/wɛr kæn aɪ baɪ ən ʌmˈbrɛlə/",
-      "date": "2027-01-02",
+      "date": "2027-01-06",
       "words": [
         {
           "it": "Dove",
@@ -2594,7 +2594,7 @@
       "zh": "這把雨傘太貴了。",
       "pronunciation": "QUÈ-sto om-BRÈL-lo È TRÒP-po CÀ-ro",
       "kk": "/ðɪs ʌmˈbrɛlə ɪz tu ɪkˈspɛnsɪv/",
-      "date": "2027-01-03",
+      "date": "2027-01-08",
       "words": [
         {
           "it": "Questo",
@@ -2657,7 +2657,7 @@
       "zh": "這附近有還在營業的店嗎？",
       "pronunciation": "TCHÈ un ne-GÒ-tsio a-PÈR-to qui vi-TCHÌ-no",
       "kk": "/ɪz ðɛr ən ˈopən ʃɑp ˌnɪrˈbaɪ/",
-      "date": "2027-01-04",
+      "date": "2027-01-10",
       "words": [
         {
           "it": "C'è",
@@ -2711,5 +2711,7 @@
         }
       ]
     }
-  ]
+  ],
+  "intervalDays": 2,
+  "cadenceAnchor": "2026-12-29"
 }

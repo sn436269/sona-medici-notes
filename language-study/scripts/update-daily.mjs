@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
+import {lessonDate,lastDueLessonId} from './publication-cadence.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const index=process.argv.indexOf('--date');
 const date=index>=0?process.argv[index+1]:new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
@@ -15,10 +16,10 @@ let prepared={days:[]};
 try{prepared=JSON.parse(await fs.readFile(path.join(root,'scripts/prepared-week.json'),'utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
 let data={version:2,curriculumStart:start,updatedAt:null,days:[]};
 try{data=JSON.parse(await fs.readFile(path.join(root,'daily.json'),'utf8'));if(data.version!==2||!Array.isArray(data.days))throw Error('教材格式錯誤');}catch(e){if(e.code!=='ENOENT')throw e;}
-const count=Math.floor((ms(date)-ms(start))/86400000)+1;
+const count=lastDueLessonId(date);
 let added=[];
 for(let id=1;id<=count;id++){
- const dayDate=new Date(ms(start)+(id-1)*86400000).toISOString().slice(0,10);
+ const dayDate=lessonDate(id);
  if(data.days.some(d=>d.date===dayDate))continue;
  const staged=prepared.days.find(d=>d.date===dayDate);
  const lesson=staged||context.window.LESSONS.find(l=>l.id===id);

@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import {createHash} from 'node:crypto';
+import {lessonDate,latestDueDate} from './publication-cadence.mjs';
 const root = new URL('../', import.meta.url);
 const read = name => fs.readFile(new URL(name, root), 'utf8');
 const date = new Intl.DateTimeFormat('en-CA', {
@@ -8,10 +9,12 @@ const date = new Intl.DateTimeFormat('en-CA', {
 const repository = process.env.GITHUB_REPOSITORY;
 const token = process.env.GITHUB_TOKEN;
 const dryRun = process.argv.includes('--check');
+const dueDate=latestDueDate(date);
 const queue = JSON.parse(await read('scripts/prepared-week.json'));
 const manifest = JSON.parse(await read('audio/manifest.json'));
 const norm = s => s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'");
 for(const day of queue.days) {
+  if(day.date!==lessonDate(day.id))throw Error('Prepared lesson date does not match cadence '+day.date);
   if(day.words.length!==5 || ![day.it,day.en,day.zh,day.kk,
     ...day.words.flatMap(w=>[w.it,w.en,w.zh,w.kk,w.ipa])].every(Boolean)) {
     throw Error('Incomplete prepared lesson '+day.date);
@@ -41,13 +44,13 @@ async function api(path,options={}) {
   if(!response.ok) throw Error('GitHub API '+path+' returned '+response.status);
   return response.status===204 ? null : response.json();
 }
-if(date>queue.preparedThrough) throw Error('Prepared lessons exhausted. Refill the coming week.');
-let expected;
+if(dueDate>queue.preparedThrough) throw Error('Prepared lessons exhausted. Refill the coming week.');
+let expected,changed=false;
 for(let attempt=0;attempt<4;attempt++) {
   const remote=await api('/contents/language-study/daily.json?ref=main');
   const daily=JSON.parse(Buffer.from(remote.content,'base64').toString('utf8'));
   const have=new Set(daily.days.map(d=>d.date));
-  const additions=queue.days.filter(d=>d.date<=date&&!have.has(d.date));
+  const additions=queue.days.filter(d=>d.date<=dueDate&&!have.has(d.date));
   if(additions.length) {
     daily.days.push(...additions);
     daily.days.sort((a,b)=>b.date.localeCompare(a.date));
@@ -60,6 +63,7 @@ for(let attempt=0;attempt<4;attempt++) {
           content:Buffer.from(expected).toString('base64')
         })
       });
+      changed=true;
     } catch(error) {
       if(attempt===3) throw error;
       continue;
@@ -70,9 +74,10 @@ for(let attempt=0;attempt<4;attempt++) {
   break;
 }
 if(!expected) throw Error('Could not prepare daily publication');
-const todayLesson=JSON.parse(expected).days.find(d=>d.date===date);
-if(!todayLesson) throw Error('Missing current date '+date);
-await api('/pages/builds',{method:'POST'});
+const todayLesson=JSON.parse(expected).days.find(d=>d.date===dueDate);
+if(!todayLesson) throw Error('Missing scheduled date '+dueDate);
+// No duplicate build is needed when the scheduled lesson is already live.
+if(changed)await api('/pages/builds',{method:'POST'});
 const base='https://sn436269.github.io/sona-medici-notes/language-study/';
 for(let attempt=0;attempt<60;attempt++) {
   try {
@@ -85,7 +90,7 @@ for(let attempt=0;attempt<60;attempt++) {
         throw Error('Live audio mismatch');
       }
     }
-    console.log(JSON.stringify({publishedThrough:date,liveVerified:true,preparedThrough:queue.preparedThrough}));
+    console.log(JSON.stringify({publishedThrough:dueDate,liveVerified:true,preparedThrough:queue.preparedThrough,intervalDays:2}));
     process.exit(0);
   } catch(error) {
     if(attempt===59) throw error;

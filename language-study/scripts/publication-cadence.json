@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "timezone": "Asia/Taipei",
+  "anchorDate": "2026-12-29",
+  "intervalDays": 2,
+  "dailyStart": "2026-10-27",
+  "lastDailyLessonId": 64,
+  "languages": ["it", "sv"]
+}

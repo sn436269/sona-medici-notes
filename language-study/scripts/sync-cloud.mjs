@@ -11,7 +11,7 @@ async function get(url) {
 }
 const head=await (await get('https://api.github.com/repos/'+repository+'/branches/main')).json();
 const base='https://raw.githubusercontent.com/'+repository+'/'+head.commit.sha+'/language-study/';
-const paths=['daily.json','lessons.js','sentence-kk.json','scripts/prepared-week.json','audio/manifest.json'];
+const paths=['daily.json','lessons.js','sentence-kk.json','scripts/prepared-week.json','scripts/publication-cadence.json','scripts/publication-cadence.mjs','audio/manifest.json'];
 const incoming=new Map();
 for(const path of paths) incoming.set(path,await (await get(base+path)).text());
 const daily=JSON.parse(incoming.get('daily.json'));
