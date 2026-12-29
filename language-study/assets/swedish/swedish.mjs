@@ -18,8 +18,8 @@ const supplements=document.getElementById('rows');supplements.classList.add('tab
 const newestDate=(data.days||[]).map(day=>day.date).sort().at(-1);
 for(const day of [...(data.days||[])].sort((a,b)=>b.date.localeCompare(a.date))){
  const latest=day.date===newestDate;
- const details=document.createElement(latest?'section':'details');details.className='daily-card day-group';if(latest)details.dataset.current='true';
- const summary=document.createElement(latest?'div':'summary');summary.className='day-heading';const title=document.createElement(latest?'h2':'span');title.textContent=day.date.replaceAll('-','/');summary.append(title);details.append(summary);
+ const details=document.createElement('section');details.className='daily-card day-group';if(latest)details.dataset.current='true';
+ const summary=document.createElement('div');summary.className='day-heading';const title=document.createElement('h2');title.textContent=day.date.replaceAll('-','/');summary.append(title);details.append(summary);
  for(const item of day.sentences){const lesson=document.createElement('section');lesson.className='sentence-lesson';const wrap=document.createElement('div');wrap.className='table-wrap';const rows=document.createElement('div');rows.className='rows';rows.setAttribute('role','list');rows.append(...(item.words||[]).map((w,i)=>renderRow(w,false,i+1)),renderRow(item,true));wrap.append(tableHead(),rows);lesson.append(wrap);details.append(lesson);}
  document.getElementById('daily-lessons').append(details);
 }
