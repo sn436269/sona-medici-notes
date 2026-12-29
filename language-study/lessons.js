@@ -2201,3 +2201,499 @@ window.LESSONS.push({
     }
   ]
 });
+
+window.LESSONS.push({
+  "id": 63,
+  "topic": "購物試穿",
+  "title": "試穿鞋子",
+  "it": "Posso provare queste scarpe, per favore?",
+  "en": "Could I try these shoes on, please?",
+  "zh": "請問我可以試穿這雙鞋嗎？",
+  "pronunciation": "PÒS-so pro-VÀ-re QUÈ-ste SCÀR-pe per fa-VÓ-re",
+  "words": [
+    {
+      "it": "Posso",
+      "en": "could I",
+      "zh": "我可以嗎",
+      "ipa": "/ˈpɔs.so/",
+      "kk": "/kʊd aɪ/",
+      "pos": "動詞 potere 第一人稱單數",
+      "note": "禮貌請求時英文常用 Could I。",
+      "hint": ""
+    },
+    {
+      "it": "provare",
+      "en": "try on",
+      "zh": "試穿",
+      "ipa": "/proˈva.re/",
+      "kk": "/traɪ ɑn/",
+      "pos": "動詞原形",
+      "note": "在衣物情境指試穿；英文 try on。",
+      "hint": ""
+    },
+    {
+      "it": "queste",
+      "en": "these",
+      "zh": "這些",
+      "ipa": "/ˈkwɛs.te/",
+      "kk": "/ðiz/",
+      "pos": "指示形容詞・陰性複數",
+      "note": "配合陰性複數 scarpe。",
+      "hint": ""
+    },
+    {
+      "it": "scarpe",
+      "en": "shoes",
+      "zh": "鞋子",
+      "ipa": "/ˈskar.pe/",
+      "kk": "/ʃuz/",
+      "pos": "陰性複數名詞",
+      "note": "單數是 scarpa。",
+      "hint": ""
+    },
+    {
+      "it": "per favore",
+      "en": "please",
+      "zh": "請",
+      "ipa": "/per faˈvo.re/",
+      "kk": "/pliz/",
+      "pos": "禮貌用語",
+      "note": "可放在請求句末。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 64,
+  "topic": "購物尺寸",
+  "title": "詢問其他尺寸",
+  "it": "Avete queste scarpe in un'altra misura?",
+  "en": "Do you have these shoes in another size?",
+  "zh": "這雙鞋有其他尺寸嗎？",
+  "pronunciation": "a-VÉ-te QUÈ-ste SCÀR-pe in u-NÀL-tra mi-ZÙ-ra",
+  "words": [
+    {
+      "it": "Avete",
+      "en": "do you have",
+      "zh": "你們有嗎",
+      "ipa": "/aˈve.te/",
+      "kk": "/du jʊ hæv/",
+      "pos": "動詞 avere 第二人稱複數",
+      "note": "向店家詢問庫存時使用。",
+      "hint": ""
+    },
+    {
+      "it": "queste",
+      "en": "these",
+      "zh": "這些",
+      "ipa": "/ˈkwɛs.te/",
+      "kk": "/ðiz/",
+      "pos": "指示形容詞・陰性複數",
+      "note": "修飾 scarpe。",
+      "hint": ""
+    },
+    {
+      "it": "scarpe",
+      "en": "shoes",
+      "zh": "鞋子",
+      "ipa": "/ˈskar.pe/",
+      "kk": "/ʃuz/",
+      "pos": "陰性複數名詞",
+      "note": "一雙鞋常用複數。",
+      "hint": ""
+    },
+    {
+      "it": "in",
+      "en": "in",
+      "zh": "以／在某種尺寸",
+      "ipa": "/in/",
+      "kk": "/ɪn/",
+      "pos": "介系詞",
+      "note": "in un’altra misura 表示另一尺寸。",
+      "hint": ""
+    },
+    {
+      "it": "un'altra misura",
+      "en": "another size",
+      "zh": "另一個尺寸",
+      "ipa": "/uˈnal.tra miˈzu.ra/",
+      "kk": "/əˈnʌðɚ saɪz/",
+      "pos": "名詞片語",
+      "note": "una altra 縮合為 un’altra。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 65,
+  "topic": "購物付款",
+  "title": "選擇刷卡",
+  "it": "Preferisco pagare con la carta.",
+  "en": "I prefer to pay by card.",
+  "zh": "我比較想刷卡付款。",
+  "pronunciation": "pre-fe-RÌ-sco pa-GÀ-re con la CÀR-ta",
+  "words": [
+    {
+      "it": "Preferisco",
+      "en": "I prefer",
+      "zh": "我比較喜歡",
+      "ipa": "/pre.feˈri.sko/",
+      "kk": "/aɪ prɪˈfɝ/",
+      "pos": "動詞 preferire 第一人稱單數",
+      "note": "後接動詞原形表達偏好。",
+      "hint": ""
+    },
+    {
+      "it": "pagare",
+      "en": "pay",
+      "zh": "付款",
+      "ipa": "/paˈɡa.re/",
+      "kk": "/pe/",
+      "pos": "動詞原形",
+      "note": "pagare con la carta 是刷卡付款。",
+      "hint": ""
+    },
+    {
+      "it": "con",
+      "en": "with",
+      "zh": "使用／以",
+      "ipa": "/kon/",
+      "kk": "/wɪð/",
+      "pos": "介系詞",
+      "note": "義文用 con；英文固定搭配 pay by card。",
+      "hint": ""
+    },
+    {
+      "it": "la",
+      "en": "the",
+      "zh": "這個／該",
+      "ipa": "/la/",
+      "kk": "/ðə/",
+      "pos": "陰性單數定冠詞",
+      "note": "配合 carta。",
+      "hint": ""
+    },
+    {
+      "it": "carta",
+      "en": "card",
+      "zh": "卡片",
+      "ipa": "/ˈkar.ta/",
+      "kk": "/kɑrd/",
+      "pos": "陰性名詞",
+      "note": "付款情境指銀行卡或信用卡。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 66,
+  "topic": "購物收據",
+  "title": "請店員開收據",
+  "it": "Potrebbe farmi una ricevuta, per favore?",
+  "en": "Could you give me a receipt, please?",
+  "zh": "可以請你給我一張收據嗎？",
+  "pronunciation": "po-TRÈB-be FÀR-mi Ù-na ri-tche-VÙ-ta per fa-VÓ-re",
+  "words": [
+    {
+      "it": "Potrebbe",
+      "en": "could you",
+      "zh": "可以請您嗎",
+      "ipa": "/poˈtrɛb.be/",
+      "kk": "/kʊd jʊ/",
+      "pos": "動詞 potere 條件式敬稱",
+      "note": "用於禮貌地向一位店員提出請求。",
+      "hint": ""
+    },
+    {
+      "it": "farmi",
+      "en": "make for me",
+      "zh": "為我開立／製作",
+      "ipa": "/ˈfar.mi/",
+      "kk": "/mek fɚ mi/",
+      "pos": "fare 加代名詞 mi",
+      "note": "字面為替我做；收據情境英文可自然說 give me。",
+      "hint": ""
+    },
+    {
+      "it": "una",
+      "en": "a",
+      "zh": "一個",
+      "ipa": "/ˈu.na/",
+      "kk": "/ə/",
+      "pos": "陰性單數不定冠詞",
+      "note": "配合 ricevuta。",
+      "hint": ""
+    },
+    {
+      "it": "ricevuta",
+      "en": "receipt",
+      "zh": "收據",
+      "ipa": "/ri.tʃeˈvu.ta/",
+      "kk": "/rɪˈsit/",
+      "pos": "陰性名詞",
+      "note": "英文 receipt 的 p 不發音。",
+      "hint": ""
+    },
+    {
+      "it": "per favore",
+      "en": "please",
+      "zh": "請",
+      "ipa": "/per faˈvo.re/",
+      "kk": "/pliz/",
+      "pos": "禮貌用語",
+      "note": "請求句末補上更客氣。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 67,
+  "topic": "購物換貨",
+  "title": "今天想換一件衣服",
+  "it": "Vorrei cambiare questa maglietta oggi.",
+  "en": "I'd like to exchange this T-shirt today.",
+  "zh": "我今天想換這件 T 恤。",
+  "pronunciation": "vor-RÈI cam-BIÀ-re QUÈ-sta ma-LIÈT-ta ÒD-dji",
+  "words": [
+    {
+      "it": "Vorrei",
+      "en": "I would like",
+      "zh": "我想要",
+      "ipa": "/vorˈrɛi/",
+      "kk": "/aɪ wʊd laɪk/",
+      "pos": "動詞 volere 條件式",
+      "note": "比 voglio 更適合禮貌請求。",
+      "hint": ""
+    },
+    {
+      "it": "cambiare",
+      "en": "exchange",
+      "zh": "更換／換貨",
+      "ipa": "/kamˈbja.re/",
+      "kk": "/ɪksˈtʃendʒ/",
+      "pos": "動詞原形",
+      "note": "此處是商品換貨，不是貨幣兌換。",
+      "hint": ""
+    },
+    {
+      "it": "questa",
+      "en": "this",
+      "zh": "這個",
+      "ipa": "/ˈkwɛs.ta/",
+      "kk": "/ðɪs/",
+      "pos": "指示形容詞・陰性單數",
+      "note": "配合 maglietta。",
+      "hint": ""
+    },
+    {
+      "it": "maglietta",
+      "en": "T-shirt",
+      "zh": "T 恤",
+      "ipa": "/maʎˈʎet.ta/",
+      "kk": "/ˈtiˌʃɝt/",
+      "pos": "陰性名詞",
+      "note": "gli 為義大利文特殊子音組合。",
+      "hint": ""
+    },
+    {
+      "it": "oggi",
+      "en": "today",
+      "zh": "今天",
+      "ipa": "/ˈɔd.dʒi/",
+      "kk": "/təˈde/",
+      "pos": "時間副詞",
+      "note": "句尾補充換貨時間。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 68,
+  "topic": "生活購物",
+  "title": "找地方買雨傘",
+  "it": "Dove posso comprare un ombrello?",
+  "en": "Where can I buy an umbrella?",
+  "zh": "我可以在哪裡買雨傘？",
+  "pronunciation": "DÓ-ve PÒS-so com-PRÀ-re un om-BRÈL-lo",
+  "words": [
+    {
+      "it": "Dove",
+      "en": "where",
+      "zh": "哪裡",
+      "ipa": "/ˈdo.ve/",
+      "kk": "/wɛr/",
+      "pos": "疑問副詞",
+      "note": "詢問地點。",
+      "hint": ""
+    },
+    {
+      "it": "posso",
+      "en": "can I",
+      "zh": "我可以",
+      "ipa": "/ˈpɔs.so/",
+      "kk": "/kæn aɪ/",
+      "pos": "動詞 potere 第一人稱單數",
+      "note": "後接動詞原形 comprare。",
+      "hint": ""
+    },
+    {
+      "it": "comprare",
+      "en": "buy",
+      "zh": "購買",
+      "ipa": "/komˈpra.re/",
+      "kk": "/baɪ/",
+      "pos": "動詞原形",
+      "note": "常用日常購物動詞。",
+      "hint": ""
+    },
+    {
+      "it": "un",
+      "en": "an",
+      "zh": "一個",
+      "ipa": "/un/",
+      "kk": "/ən/",
+      "pos": "陽性單數不定冠詞",
+      "note": "英文 umbrella 以母音音素開頭，用 an。",
+      "hint": ""
+    },
+    {
+      "it": "ombrello",
+      "en": "umbrella",
+      "zh": "雨傘",
+      "ipa": "/omˈbrɛl.lo/",
+      "kk": "/ʌmˈbrɛlə/",
+      "pos": "陽性名詞",
+      "note": "複數 ombrelli。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 69,
+  "topic": "購物價格",
+  "title": "覺得雨傘太貴",
+  "it": "Questo ombrello è troppo caro.",
+  "en": "This umbrella is too expensive.",
+  "zh": "這把雨傘太貴了。",
+  "pronunciation": "QUÈ-sto om-BRÈL-lo È TRÒP-po CÀ-ro",
+  "words": [
+    {
+      "it": "Questo",
+      "en": "this",
+      "zh": "這個",
+      "ipa": "/ˈkwɛs.to/",
+      "kk": "/ðɪs/",
+      "pos": "指示形容詞・陽性單數",
+      "note": "配合 ombrello。",
+      "hint": ""
+    },
+    {
+      "it": "ombrello",
+      "en": "umbrella",
+      "zh": "雨傘",
+      "ipa": "/omˈbrɛl.lo/",
+      "kk": "/ʌmˈbrɛlə/",
+      "pos": "陽性名詞",
+      "note": "前方可接 questo 或 un。",
+      "hint": ""
+    },
+    {
+      "it": "è",
+      "en": "is",
+      "zh": "是／很",
+      "ipa": "/ɛ/",
+      "kk": "/ɪz/",
+      "pos": "動詞 essere 第三人稱單數",
+      "note": "有重音符號，與 e（和）不同。",
+      "hint": ""
+    },
+    {
+      "it": "troppo",
+      "en": "too",
+      "zh": "太／過於",
+      "ipa": "/ˈtrɔp.po/",
+      "kk": "/tu/",
+      "pos": "程度副詞",
+      "note": "置於形容詞之前，表達超出可接受程度。",
+      "hint": ""
+    },
+    {
+      "it": "caro",
+      "en": "expensive",
+      "zh": "昂貴的",
+      "ipa": "/ˈka.ro/",
+      "kk": "/ɪkˈspɛnsɪv/",
+      "pos": "形容詞・陽性單數",
+      "note": "此處談價格；親愛的也是 caro 的其他意思。",
+      "hint": ""
+    }
+  ]
+});
+
+window.LESSONS.push({
+  "id": 70,
+  "topic": "生活購物",
+  "title": "尋找附近營業中的店",
+  "it": "C'è un negozio aperto qui vicino?",
+  "en": "Is there an open shop nearby?",
+  "zh": "這附近有還在營業的店嗎？",
+  "pronunciation": "TCHÈ un ne-GÒ-tsio a-PÈR-to qui vi-TCHÌ-no",
+  "words": [
+    {
+      "it": "C'è",
+      "en": "is there",
+      "zh": "有嗎",
+      "ipa": "/tʃɛ/",
+      "kk": "/ɪz ðɛr/",
+      "pos": "存在句",
+      "note": "ci 與 è 的縮合形式；問單數物品或地點。",
+      "hint": ""
+    },
+    {
+      "it": "un",
+      "en": "an",
+      "zh": "一個",
+      "ipa": "/un/",
+      "kk": "/ən/",
+      "pos": "陽性單數不定冠詞",
+      "note": "英文 open shop 前因 open 母音音素用 an。",
+      "hint": ""
+    },
+    {
+      "it": "negozio",
+      "en": "shop",
+      "zh": "商店",
+      "ipa": "/neˈɡɔt.tsjo/",
+      "kk": "/ʃɑp/",
+      "pos": "陽性名詞",
+      "note": "複數 negozi。",
+      "hint": ""
+    },
+    {
+      "it": "aperto",
+      "en": "open",
+      "zh": "營業中／開著的",
+      "ipa": "/aˈpɛr.to/",
+      "kk": "/ˈopən/",
+      "pos": "形容詞・陽性單數",
+      "note": "修飾 negozio，詢問是否仍有營業。",
+      "hint": ""
+    },
+    {
+      "it": "qui vicino",
+      "en": "nearby",
+      "zh": "這附近",
+      "ipa": "/kwi viˈtʃi.no/",
+      "kk": "/ˌnɪrˈbaɪ/",
+      "pos": "地點片語",
+      "note": "可以整組記憶。",
+      "hint": ""
+    }
+  ]
+});

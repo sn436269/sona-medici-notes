@@ -1,8 +1,134 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-27T03:01:28.432Z",
+  "updatedAt": "2026-12-28T19:53:39.260Z",
   "days": [
+    {
+      "id": 64,
+      "topic": "購物尺寸",
+      "title": "詢問其他尺寸",
+      "it": "Avete queste scarpe in un'altra misura?",
+      "en": "Do you have these shoes in another size?",
+      "zh": "這雙鞋有其他尺寸嗎？",
+      "pronunciation": "a-VÉ-te QUÈ-ste SCÀR-pe in u-NÀL-tra mi-ZÙ-ra",
+      "kk": "/du jʊ hæv ðiz ʃuz ɪn əˈnʌðɚ saɪz/",
+      "date": "2026-12-29",
+      "words": [
+        {
+          "it": "Avete",
+          "en": "do you have",
+          "zh": "你們有嗎",
+          "ipa": "/aˈve.te/",
+          "kk": "/du jʊ hæv/",
+          "pos": "動詞 avere 第二人稱複數",
+          "note": "向店家詢問庫存時使用。",
+          "hint": ""
+        },
+        {
+          "it": "queste",
+          "en": "these",
+          "zh": "這些",
+          "ipa": "/ˈkwɛs.te/",
+          "kk": "/ðiz/",
+          "pos": "指示形容詞・陰性複數",
+          "note": "修飾 scarpe。",
+          "hint": ""
+        },
+        {
+          "it": "scarpe",
+          "en": "shoes",
+          "zh": "鞋子",
+          "ipa": "/ˈskar.pe/",
+          "kk": "/ʃuz/",
+          "pos": "陰性複數名詞",
+          "note": "一雙鞋常用複數。",
+          "hint": ""
+        },
+        {
+          "it": "in",
+          "en": "in",
+          "zh": "以／在某種尺寸",
+          "ipa": "/in/",
+          "kk": "/ɪn/",
+          "pos": "介系詞",
+          "note": "in un’altra misura 表示另一尺寸。",
+          "hint": ""
+        },
+        {
+          "it": "un'altra misura",
+          "en": "another size",
+          "zh": "另一個尺寸",
+          "ipa": "/uˈnal.tra miˈzu.ra/",
+          "kk": "/əˈnʌðɚ saɪz/",
+          "pos": "名詞片語",
+          "note": "una altra 縮合為 un’altra。",
+          "hint": ""
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "topic": "購物試穿",
+      "title": "試穿鞋子",
+      "it": "Posso provare queste scarpe, per favore?",
+      "en": "Could I try these shoes on, please?",
+      "zh": "請問我可以試穿這雙鞋嗎？",
+      "pronunciation": "PÒS-so pro-VÀ-re QUÈ-ste SCÀR-pe per fa-VÓ-re",
+      "kk": "/kʊd aɪ traɪ ðiz ʃuz ɑn pliz/",
+      "date": "2026-12-28",
+      "words": [
+        {
+          "it": "Posso",
+          "en": "could I",
+          "zh": "我可以嗎",
+          "ipa": "/ˈpɔs.so/",
+          "kk": "/kʊd aɪ/",
+          "pos": "動詞 potere 第一人稱單數",
+          "note": "禮貌請求時英文常用 Could I。",
+          "hint": ""
+        },
+        {
+          "it": "provare",
+          "en": "try on",
+          "zh": "試穿",
+          "ipa": "/proˈva.re/",
+          "kk": "/traɪ ɑn/",
+          "pos": "動詞原形",
+          "note": "在衣物情境指試穿；英文 try on。",
+          "hint": ""
+        },
+        {
+          "it": "queste",
+          "en": "these",
+          "zh": "這些",
+          "ipa": "/ˈkwɛs.te/",
+          "kk": "/ðiz/",
+          "pos": "指示形容詞・陰性複數",
+          "note": "配合陰性複數 scarpe。",
+          "hint": ""
+        },
+        {
+          "it": "scarpe",
+          "en": "shoes",
+          "zh": "鞋子",
+          "ipa": "/ˈskar.pe/",
+          "kk": "/ʃuz/",
+          "pos": "陰性複數名詞",
+          "note": "單數是 scarpa。",
+          "hint": ""
+        },
+        {
+          "it": "per favore",
+          "en": "please",
+          "zh": "請",
+          "ipa": "/per faˈvo.re/",
+          "kk": "/pliz/",
+          "pos": "禮貌用語",
+          "note": "可放在請求句末。",
+          "hint": ""
+        }
+      ]
+    },
     {
       "id": 62,
       "topic": "旅行生活",

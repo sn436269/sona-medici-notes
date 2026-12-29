@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "title": "日常對話筆記",
+  "articles": [
+    {
+      "id": "dialogue-vocabulary",
+      "title": "對話單字與片語",
+      "notice": "整理自指定對話與雲端筆記，只保留語言學習內容。",
+      "sentences": [],
+      "vocabulary": [
+        {
+          "en": "sensitive",
+          "zh": "敏感的；感受細膩的",
+          "kk": "/ˈsɛnsətɪv/"
+        },
+        {
+          "en": "potentially",
+          "zh": "有可能地；潛在地",
+          "kk": "/pəˈtɛnʃəlɪ/"
+        },
+        {
+          "en": "somehow",
+          "zh": "不知怎麼地",
+          "kk": "/ˈsʌmˌhaʊ/"
+        },
+        {
+          "en": "affectionate",
+          "zh": "親暱的；充滿關愛的",
+          "kk": "/əˈfɛkʃənɪt/"
+        },
+        {
+          "en": "mutual",
+          "zh": "相互的；雙方的",
+          "kk": "/ˈmjutʃʊəl/"
+        },
+        {
+          "en": "graduate",
+          "zh": "畢業（動詞）",
+          "kk": "/ˈgrædʒʊˌet/"
+        },
+        {
+          "en": "assistant nurse",
+          "zh": "助理護理人員",
+          "kk": "/əˈsɪstənt nɝs/"
+        },
+        {
+          "en": "hallway",
+          "zh": "走廊",
+          "kk": "/ˈhɔlˌwe/"
+        },
+        {
+          "en": "new hire",
+          "zh": "新進員工",
+          "kk": "/nu haɪr/"
+        },
+        {
+          "en": "receive",
+          "zh": "收到",
+          "kk": "/rɪˈsiv/"
+        },
+        {
+          "en": "wrong order",
+          "zh": "送錯的訂單或餐點",
+          "kk": "/rɔŋ ˈɔrdɚ/"
+        },
+        {
+          "en": "grumpy",
+          "zh": "心情不好的；愛抱怨的",
+          "kk": "/ˈgrʌmpɪ/"
+        },
+        {
+          "en": "be kept in the dark",
+          "zh": "被蒙在鼓裡",
+          "kk": "/bi kɛpt ɪn ðə dɑrk/"
+        },
+        {
+          "en": "blushing",
+          "zh": "臉紅的／正在臉紅",
+          "kk": "/ˈblʌʃɪŋ/"
+        },
+        {
+          "en": "sneaky",
+          "zh": "偷偷摸摸的；狡黠的",
+          "kk": "/ˈsnikɪ/"
+        },
+        {
+          "en": "get used to",
+          "zh": "逐漸習慣",
+          "kk": "/gɛt juzd tə/"
+        },
+        {
+          "en": "immerse yourself in",
+          "zh": "讓自己沉浸於",
+          "kk": "/ɪˈmɝs jʊrˈsɛlf ɪn/"
+        },
+        {
+          "en": "league",
+          "zh": "聯盟",
+          "kk": "/lig/"
+        },
+        {
+          "en": "legend",
+          "zh": "傳奇",
+          "kk": "/ˈlɛdʒənd/"
+        },
+        {
+          "en": "consistency",
+          "zh": "一致性；穩定性",
+          "kk": "/kənˈsɪstənsɪ/"
+        },
+        {
+          "en": "overthink",
+          "zh": "想太多",
+          "kk": "/ˌovɚˈθɪŋk/"
+        },
+        {
+          "en": "optimistic",
+          "zh": "樂觀的",
+          "kk": "/ˌɑptəˈmɪstɪk/"
+        },
+        {
+          "en": "pessimistic",
+          "zh": "悲觀的",
+          "kk": "/ˌpɛsəˈmɪstɪk/"
+        },
+        {
+          "en": "genuine",
+          "zh": "真誠的；真正的",
+          "kk": "/ˈdʒɛnjʊɪn/"
+        },
+        {
+          "en": "reassurance",
+          "zh": "安慰；讓人安心的話",
+          "kk": "/ˌriəˈʃʊrəns/"
+        },
+        {
+          "en": "in an hour or so",
+          "zh": "大約一小時後",
+          "kk": "/ɪn ən aʊr ɔr so/"
+        },
+        {
+          "en": "take your time",
+          "zh": "慢慢來；不用急",
+          "kk": "/tek jʊr taɪm/"
+        },
+        {
+          "en": "same here",
+          "zh": "我也是",
+          "kk": "/sem hɪr/"
+        }
+      ]
+    },
+    {
+      "id": "dialogue-1",
+      "title": "安排通話",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "Are you free to talk for a bit?",
+          "zh": "你現在有空聊一下嗎？"
+        },
+        {
+          "en": "We can talk after you finish. Take your time.",
+          "zh": "我們可以等你忙完再聊。慢慢來。"
+        },
+        {
+          "en": "No rush. Let me know when you are free.",
+          "zh": "不用急。你有空時再告訴我。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "dialogue-2",
+      "title": "睡醒與問候",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "I just woke up.",
+          "zh": "我剛睡醒。"
+        },
+        {
+          "en": "Did you sleep well last night?",
+          "zh": "你昨晚睡得好嗎？"
+        },
+        {
+          "en": "I am a little sleepy, but we can talk for a bit.",
+          "zh": "我有點睏，但我們可以聊一下。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "dialogue-3",
+      "title": "回覆與共同感受",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "Talking to you makes my day better.",
+          "zh": "和你聊天讓我的一天更美好。"
+        },
+        {
+          "en": "Same here.",
+          "zh": "我也是。"
+        },
+        {
+          "en": "I will text you back later.",
+          "zh": "我晚一點會回覆你的訊息。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "dialogue-4",
+      "title": "表達想法",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "Sometimes I overthink things.",
+          "zh": "有時候我會想太多。"
+        },
+        {
+          "en": "I try to stay positive, but I also think about what could go wrong.",
+          "zh": "我試著保持樂觀，但也會考慮可能發生的問題。"
+        },
+        {
+          "en": "I value honest and consistent communication.",
+          "zh": "我重視誠實而穩定的溝通。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "dialogue-5",
+      "title": "日常行動",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "I am taking the elevator.",
+          "zh": "我正在搭電梯。"
+        },
+        {
+          "en": "I am about to go and get breakfast.",
+          "zh": "我正準備去買早餐。"
+        },
+        {
+          "en": "I am going to welcome a new hire in a little while.",
+          "zh": "我等一下要去迎接一位新同事。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "dialogue-6",
+      "title": "餐點送錯",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "I think I received the wrong order.",
+          "zh": "我想我收到錯的餐點了。"
+        },
+        {
+          "en": "I think I got the wrong order.",
+          "zh": "我想我的餐點送錯了。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "dialogue-7",
+      "title": "興趣與習慣",
+      "notice": "由來源對話整理為一般練習句，已移除人物與私人情境；不是私人訊息逐字公開。",
+      "sentences": [
+        {
+          "en": "I used to play League of Legends.",
+          "zh": "我以前會玩英雄聯盟。"
+        },
+        {
+          "en": "I am getting used to speaking English.",
+          "zh": "我正在逐漸習慣說英文。"
+        },
+        {
+          "en": "I want to immerse myself in the language.",
+          "zh": "我想讓自己沉浸在這個語言環境中。"
+        }
+      ],
+      "vocabulary": []
+    },
+    {
+      "id": "video-attitude",
+      "title": "影片對話｜日常幽默",
+      "notice": "來源對話已提供完整13句。此為影片中的玩笑，attitude 在這裡指態度或情緒，實際對人說話仍需留意語氣。",
+      "sentences": [
+        {
+          "en": "Hey!",
+          "zh": "嗨！"
+        },
+        {
+          "en": "Hey, what's up?",
+          "zh": "嗨，今天怎麼樣？"
+        },
+        {
+          "en": "Oh, not much.",
+          "zh": "喔，沒什麼特別的。"
+        },
+        {
+          "en": "Did you bring it?",
+          "zh": "你有帶嗎？"
+        },
+        {
+          "en": "Bring what?",
+          "zh": "帶什麼？"
+        },
+        {
+          "en": "Did you bring a better attitude today?",
+          "zh": "你今天有把好一點的態度帶來嗎？"
+        },
+        {
+          "en": "Excuse me?",
+          "zh": "你說什麼？"
+        },
+        {
+          "en": "Well, you forgot it yesterday.",
+          "zh": "你昨天忘了帶啊。"
+        },
+        {
+          "en": "And so I was just curious if you remembered to bring it today.",
+          "zh": "所以我只是好奇，你今天有沒有記得帶來。"
+        },
+        {
+          "en": "Well, I mean, hey, if you need me to go help you find it, we can go back up right now.",
+          "zh": "我是說，如果你需要我幫你找，我們現在就可以回樓上去。"
+        },
+        {
+          "en": "I can go back up.",
+          "zh": "我可以自己回樓上啊。"
+        },
+        {
+          "en": "You're gonna go up to find the better attitude?",
+          "zh": "你要上樓去找那個好一點的態度嗎？"
+        },
+        {
+          "en": "No, I will just leave.",
+          "zh": "沒有，我直接走人就好。"
+        }
+      ],
+      "vocabulary": []
+    }
+  ]
+}

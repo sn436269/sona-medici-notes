@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "provider": "Lara Translate",
+  "language": "sv-SE",
+  "entries": {
+    "Hej": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Hej",
+      "file": "audio/sv-lara-c69df6c37a057bf45168.m4a",
+      "sha256": "c69df6c37a057bf451687626fcb8b28ab6af1d644efe0e9a39e8a8e80f67455a",
+      "seconds": 0.75
+    },
+    "Tack": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Tack",
+      "file": "audio/sv-lara-30bbba07fdb4b284a476.m4a",
+      "sha256": "30bbba07fdb4b284a4766029be6172ed3fc9e0ad7c5a16f3b167cdee65614285",
+      "seconds": 1.82
+    },
+    "Ja": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Ja",
+      "file": "audio/sv-lara-f9cf324f3ba9aa2b6f24.m4a",
+      "sha256": "f9cf324f3ba9aa2b6f24e1ad8cea8984e9717e265fdc632e0bb6592ac4bde29f",
+      "seconds": 0.725
+    },
+    "Nej": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Nej",
+      "file": "audio/sv-lara-26b26b51259ce1676833.m4a",
+      "sha256": "26b26b51259ce16768333e30d076e67486171296208c53723ff79ee67f9db537",
+      "seconds": 0.775
+    },
+    "Hej då": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Hej då",
+      "file": "audio/sv-lara-e5c3e8884cba5afcbff1.m4a",
+      "sha256": "e5c3e8884cba5afcbff1932d93582cd83d633fcdb37bf7fe0ef7ad129ba5f73c",
+      "seconds": 1.82
+    },
+    "Hej! Hur mår du?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Hej! Hur mår du?",
+      "file": "audio/sv-lara-6ebc4484530c88ef3134.m4a",
+      "sha256": "6ebc4484530c88ef31347a961be3b169fa7bd2f2fc2d08d1d7f407c2e5f42350",
+      "seconds": 1.82
+    },
+    "Jag heter Sona.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag heter Sona.",
+      "file": "audio/sv-lara-0f199694a26b7aca32e4.m4a",
+      "sha256": "0f199694a26b7aca32e44c0459e5a50fc90a7fe7ee6881bb843a51589e295c78",
+      "seconds": 1.82
+    },
+    "Jag bor i Taiwan.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag bor i Taiwan.",
+      "file": "audio/sv-lara-b28a7605225420339bd0.m4a",
+      "sha256": "b28a7605225420339bd0a09ee77b56e4d2ad2a22536c71da0c246cdd8dcc13d8",
+      "seconds": 1.82
+    },
+    "Du är så snygg!": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Du är så snygg!",
+      "file": "audio/sv-lara-2d69c641b2dd62180d52.m4a",
+      "sha256": "2d69c641b2dd62180d5282bd1d88d598da09ab8f528ac745baf4e6f5a14e6fee",
+      "seconds": 1.82
+    },
+    "Du ser bra ut!": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Du ser bra ut!",
+      "file": "audio/sv-lara-72b9ca1d22bf2d4632c6.m4a",
+      "sha256": "72b9ca1d22bf2d4632c6dc416b6f8a6edfbf4f5c332b71ef1d21ebe7b85814ec",
+      "seconds": 1.82
+    },
+    "Jag ska äta middag.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag ska äta middag.",
+      "file": "audio/sv-lara-256d28af2c53a8d5739f.m4a",
+      "sha256": "256d28af2c53a8d5739fba35509cb280feec725f29207e08e69d44a65778d3ca",
+      "seconds": 1.82
+    },
+    "Jag ska äta lunch.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag ska äta lunch.",
+      "file": "audio/sv-lara-9d922e9367fcad5fcbae.m4a",
+      "sha256": "9d922e9367fcad5fcbae80fb41587eff2697243a5b8d3a38e00ac5aed3fc8f85",
+      "seconds": 1.82
+    },
+    "Jag ska dricka kaffe.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag ska dricka kaffe.",
+      "file": "audio/sv-lara-40ba5d930bd263dec2d8.m4a",
+      "sha256": "40ba5d930bd263dec2d88cc6a5d8070e34793b0170a255e5ec359827a4fb5b2e",
+      "seconds": 1.82
+    },
+    "Jag ska dricka vatten.": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Jag ska dricka vatten.",
+      "file": "audio/sv-lara-c844126c8224ec35c2eb.m4a",
+      "sha256": "c844126c8224ec35c2ebc45a711af6f486febe4c41ea312da62524229e8d0b33",
+      "seconds": 1.82
+    },
+    "Får jag dricka vatten?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Får jag dricka vatten?",
+      "file": "audio/sv-lara-ebe20f4e529ec44c3195.m4a",
+      "sha256": "ebe20f4e529ec44c319557b6e80604647e3ab8bc26b32342ff2b626c2e57917d",
+      "seconds": 1.82
+    },
+    "Kan jag få lite vatten?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få lite vatten?",
+      "file": "audio/sv-lara-86c8170198f81686ac30.m4a",
+      "sha256": "86c8170198f81686ac30b90163bbbb66a87f5b94dc7e202cf091b13d2565fbd6",
+      "seconds": 1.82
+    },
+    "Kan jag få en kopp kaffe?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få en kopp kaffe?",
+      "file": "audio/sv-lara-79a9a3349f9150f19873.m4a",
+      "sha256": "79a9a3349f9150f1987351f8af698c4842ed092778d1098185bf4fd187bb3138",
+      "seconds": 1.82
+    }
+  }
+}

@@ -2412,7 +2412,237 @@
       "generatedAt": "2026-12-19T18:08:57.846Z",
       "seconds": 2,
       "sha256": "7fa45722290ae694d9ec118d17d015e0e4dba5c82077409d49d656d6adff2fc4"
+    },
+    "scarpe": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9ea8a2bbd214529153d7.m4a",
+      "text": "scarpe",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:40.211Z",
+      "seconds": 1.82,
+      "sha256": "2519c575187f589c867be33db289b41069f3045f3beafce0a0729c9c1586bd8a"
+    },
+    "queste": {
+      "provider": "Lara Translate",
+      "it": "audio/it-ffada5b131025f888933.m4a",
+      "text": "queste",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:40.212Z",
+      "seconds": 1.82,
+      "sha256": "1eeb80672b60d2741a69ca4df97f82c4dd2b17bbc39e122f3b461471815aa520"
+    },
+    "provare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-f280e09da609b0bdd815.m4a",
+      "text": "provare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:40.570Z",
+      "seconds": 1.82,
+      "sha256": "0ae6f44f84884716bfc08a73187383ae4c9d52bcefe599878069111bee0e25cd"
+    },
+    "un'altra misura": {
+      "provider": "Lara Translate",
+      "it": "audio/it-9166dacac31c700023eb.m4a",
+      "text": "un'altra misura",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:42.805Z",
+      "seconds": 1.82,
+      "sha256": "43ca5b42f8120c85fa60e09c3d16306b0857ce63d10a3cd3c02df55b624175af"
+    },
+    "avete": {
+      "provider": "Lara Translate",
+      "it": "audio/it-4b733d4358415c8367a3.m4a",
+      "text": "Avete",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:42.826Z",
+      "seconds": 1.82,
+      "sha256": "81e202f95b0cbeca370b743644cd469e445f48d97019015d039849b76377183e"
+    },
+    "preferisco": {
+      "provider": "Lara Translate",
+      "it": "audio/it-795423e14f397d570f90.m4a",
+      "text": "Preferisco",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:42.888Z",
+      "seconds": 1.82,
+      "sha256": "2d8624bd5908b8b1357f2429f4b18d4b1db3e339119cc3c6fc6f34ae51bc34a3"
+    },
+    "farmi": {
+      "provider": "Lara Translate",
+      "it": "audio/it-87a9c06dedde7583ae62.m4a",
+      "text": "farmi",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:45.274Z",
+      "seconds": 1.82,
+      "sha256": "1ecba8dcae9f63b17a84deea7c32a77b860805d4c3c636221a1aec20db480fd9"
+    },
+    "ricevuta": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1eba2bdcc106f340a2dd.m4a",
+      "text": "ricevuta",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:45.275Z",
+      "seconds": 1.82,
+      "sha256": "70488bd3ab1acb2436fea3e4e56e1de62e9930da0d72ce2920c379b083bf2664"
+    },
+    "potrebbe": {
+      "provider": "Lara Translate",
+      "it": "audio/it-d511297fffcb4ede6a3e.m4a",
+      "text": "Potrebbe",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:45.275Z",
+      "seconds": 1.82,
+      "sha256": "84c89583ff2db387b524ee95c5e08983373d3cdb95dce0d63c4c329fa134135b"
+    },
+    "maglietta": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1717d6e1aeb94cfae735.m4a",
+      "text": "maglietta",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:47.830Z",
+      "seconds": 1.82,
+      "sha256": "94ea58cc2a07c09a4204dc7c853da3b2b62347bf239ada1cb6f41e9f94863a50"
+    },
+    "cambiare": {
+      "provider": "Lara Translate",
+      "it": "audio/it-39e118e83a33841a3a5d.m4a",
+      "text": "cambiare",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:47.884Z",
+      "seconds": 1.82,
+      "sha256": "65fae858cde6a17bb3c5990d5587064c8a21b2a9f76f3d7f1cfada0760dddb98"
+    },
+    "ombrello": {
+      "provider": "Lara Translate",
+      "it": "audio/it-5a75a14bd70959380549.m4a",
+      "text": "ombrello",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:49.151Z",
+      "seconds": 1.82,
+      "sha256": "bc580fd3d438ded6b1103fdc92d2902d333404fb96947484e013abdfc6056157"
+    },
+    "troppo": {
+      "provider": "Lara Translate",
+      "it": "audio/it-04e9c7d875bf2eac5f66.m4a",
+      "text": "troppo",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:50.509Z",
+      "seconds": 1.82,
+      "sha256": "c4f9a4c92326e82b253e1cc880646019e51b1a8fb1a7a928d022c2d546946097"
+    },
+    "caro": {
+      "provider": "Lara Translate",
+      "it": "audio/it-6a03b46214a97572c53b.m4a",
+      "text": "caro",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:50.509Z",
+      "seconds": 1.82,
+      "sha256": "77dd02487806dd46738b0cceb18e1c258f3a9d0bf2a9fb75deda3caa7f38816b"
+    },
+    "aperto": {
+      "provider": "Lara Translate",
+      "it": "audio/it-1173681a7edc63731de4.m4a",
+      "text": "aperto",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:51.866Z",
+      "seconds": 1.82,
+      "sha256": "0ecf5f2130255fd4d1274ef957e2683463b6b906225c3003ba62026b64bb554e"
+    },
+    "avete queste scarpe in un'altra misura?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-5dc8afbfa99c8e1e5e59.m4a",
+      "text": "Avete queste scarpe in un'altra misura?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:53.436Z",
+      "seconds": 2.425,
+      "sha256": "6b190ca4d4f820db4bb5eb3ed85bff569db38da31524d1634f7221ee42d230b0"
+    },
+    "posso provare queste scarpe, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-41f6fb01a91877592267.m4a",
+      "text": "Posso provare queste scarpe, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:53.437Z",
+      "seconds": 2.7875,
+      "sha256": "544d1cf99daea282cd5a1fd7c4cbbcf1178a660e8a2fe6a85ecbf67dbc6ab0db"
+    },
+    "preferisco pagare con la carta.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-d69c646c0a68d5251a80.m4a",
+      "text": "Preferisco pagare con la carta.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:54.498Z",
+      "seconds": 2.1125,
+      "sha256": "0464c164a1668e648a86fd37e39c93e17b015240fb591c0862eefb3044380765"
+    },
+    "vorrei cambiare questa maglietta oggi.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-09a23de8dbcf761aef75.m4a",
+      "text": "Vorrei cambiare questa maglietta oggi.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:56.099Z",
+      "seconds": 2.4875,
+      "sha256": "5501ef7f96a710ddeadbd091796f4a529c4ace74ffd9e034f812d881c87fad2b"
+    },
+    "potrebbe farmi una ricevuta, per favore?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-fba36c05a94cda30b4e5.m4a",
+      "text": "Potrebbe farmi una ricevuta, per favore?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:56.560Z",
+      "seconds": 2.825,
+      "sha256": "d9b5eb47167ec58b1e38e4fe5875f61cc454364c3cd2b84dd40f02bd1ffa124a"
+    },
+    "dove posso comprare un ombrello?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-34eef118c94aa3cc1abc.m4a",
+      "text": "Dove posso comprare un ombrello?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:57.419Z",
+      "seconds": 2.0625,
+      "sha256": "1e336b2cb09727e02f2d7e5c8513ff8395f41711cdb085164e554cf91359e355"
+    },
+    "questo ombrello e troppo caro.": {
+      "provider": "Lara Translate",
+      "it": "audio/it-b022dc935dc9af2fca25.m4a",
+      "text": "Questo ombrello è troppo caro.",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:58.913Z",
+      "seconds": 2.0625,
+      "sha256": "6f03024f6f61728298478b4bec99ae8ac99ef385cf89111404e060b5c9ddd6d9"
+    },
+    "c'e un negozio aperto qui vicino?": {
+      "provider": "Lara Translate",
+      "it": "audio/it-6e9b6441242368b2d6f2.m4a",
+      "text": "C'è un negozio aperto qui vicino?",
+      "language": "it-IT",
+      "source": "https://app.laratranslate.com/translate",
+      "generatedAt": "2026-12-28T19:41:59.186Z",
+      "seconds": 2,
+      "sha256": "fae4c36e22e4ba25c48ad2bd72f8bf45d95464a57d97bc2158546fb4560d5eba"
     }
   },
-  "updatedAt": "2026-12-19T18:08:57.846Z"
+  "updatedAt": "2026-12-28T19:41:59.188Z"
 }

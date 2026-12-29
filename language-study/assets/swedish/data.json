@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "title": "瑞典語 · 第一課",
+  "topic": "打招呼與基本回應",
+  "words": [
+    {
+      "sv": "Hej",
+      "en": "Hello",
+      "zh": "你好",
+      "ipa": "/hɛj/",
+      "note": "日常打招呼，正式與非正式場合都常見。"
+    },
+    {
+      "sv": "Tack",
+      "en": "Thank you",
+      "zh": "謝謝",
+      "ipa": "/takː/",
+      "note": "表達感謝，也可接在簡短請求後。"
+    },
+    {
+      "sv": "Ja",
+      "en": "Yes",
+      "zh": "是／好",
+      "ipa": "/jɑː/",
+      "note": "肯定回應；Ja, tack. 表示好的，謝謝。"
+    },
+    {
+      "sv": "Nej",
+      "en": "No",
+      "zh": "不／不是",
+      "ipa": "/nɛj/",
+      "note": "否定回應；Nej, tack. 可用來禮貌婉拒。"
+    },
+    {
+      "sv": "Hej då",
+      "en": "Goodbye",
+      "zh": "再見",
+      "ipa": "/hɛj doː/",
+      "note": "離開時使用，與見面時的 Hej 區分。"
+    }
+  ],
+  "sentence": {
+    "sv": "Hej! Hur mår du?",
+    "en": "Hi! How are you?",
+    "zh": "嗨！你好嗎？",
+    "note": "先打招呼，再詢問對方近況。"
+  },
+  "sources": [
+    {
+      "title": "Swedish phrasebook · Wikivoyage",
+      "url": "https://en.wikivoyage.org/wiki/Swedish_phrasebook"
+    },
+    {
+      "title": "Learn Swedish: interjections",
+      "url": "https://albrechtskom.se/en/learn-swedish-part-1-interjections/"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-26",
+      "title": "自我介紹、稱讚與用餐",
+      "sentences": [
+        {
+          "sv": "Jag heter Sona.",
+          "zh": "我叫 Sona",
+          "ipa": "/jɑː ˈheːtɛr ˈsoːna/",
+          "en": "My name is Sona."
+        },
+        {
+          "sv": "Jag bor i Taiwan.",
+          "zh": "我住在台灣",
+          "ipa": "/jɑː buːr iː tajˈwan/",
+          "en": "I live in Taiwan."
+        },
+        {
+          "sv": "Du är så snygg!",
+          "zh": "你好帥！",
+          "ipa": "/dʉː ɛːr soː snʏɡː/",
+          "en": "You are so handsome!"
+        },
+        {
+          "sv": "Du ser bra ut!",
+          "zh": "你看起來很好看！",
+          "ipa": "/dʉː seːr brɑː ʉːt/",
+          "en": "You look great!"
+        },
+        {
+          "sv": "Jag ska äta middag.",
+          "zh": "我要吃晚餐",
+          "ipa": "/jɑː ska ˈɛːta ˈmɪdːɑːɡ/",
+          "en": "I am going to have dinner."
+        },
+        {
+          "sv": "Jag ska äta lunch.",
+          "zh": "我要吃午餐",
+          "ipa": "/jɑː ska ˈɛːta lɵnɧ/",
+          "en": "I am going to have lunch."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "title": "飲料與請求",
+      "sentences": [
+        {
+          "sv": "Jag ska dricka kaffe.",
+          "zh": "我要喝咖啡",
+          "ipa": "/jɑː ska ˈdrɪkːa ˈkafːɛ/",
+          "en": "I am going to drink coffee."
+        },
+        {
+          "sv": "Jag ska dricka vatten.",
+          "zh": "我要喝水",
+          "ipa": "/jɑː ska ˈdrɪkːa ˈvatːɛn/",
+          "en": "I am going to drink water."
+        },
+        {
+          "sv": "Får jag dricka vatten?",
+          "zh": "我可以喝水嗎？",
+          "ipa": "/foːr jɑː ˈdrɪkːa ˈvatːɛn/",
+          "en": "May I drink some water?"
+        },
+        {
+          "sv": "Kan jag få lite vatten?",
+          "zh": "可以給我一點水嗎？",
+          "ipa": "/kan jɑː foː ˈliːtɛ ˈvatːɛn/",
+          "en": "Could I have some water?"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "今日新句",
+      "sentences": [
+        {
+          "sv": "Kan jag få en kopp kaffe?",
+          "zh": "可以給我一杯咖啡嗎？",
+          "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ/",
+          "en": "Could I have a cup of coffee?"
+        }
+      ]
+    }
+  ],
+  "sourceTitle": "🇸🇪瑞典文每日學習",
+  "syncedThrough": "2026-12-28"
+}
