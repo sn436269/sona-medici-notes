@@ -206,7 +206,8 @@
               "zh": "晚餐",
               "ipa": "/ˈmɪdːɑːɡ/"
             }
-          ]
+          ],
+          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
         },
         {
           "sv": "Jag ska äta lunch.",
@@ -238,7 +239,8 @@
               "zh": "午餐",
               "ipa": "/lɵnɧ/"
             }
-          ]
+          ],
+          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
         }
       ]
     },
@@ -276,7 +278,8 @@
               "zh": "咖啡",
               "ipa": "/ˈkafːɛ/"
             }
-          ]
+          ],
+          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
         },
         {
           "sv": "Jag ska dricka vatten.",
@@ -308,7 +311,8 @@
               "zh": "水",
               "ipa": "/ˈvatːɛn/"
             }
-          ]
+          ],
+          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
         },
         {
           "sv": "Får jag dricka vatten?",
@@ -343,22 +347,16 @@
           ]
         },
         {
-          "sv": "Kan jag få lite vatten?",
-          "zh": "可以給我一點水嗎？",
-          "ipa": "/kan jɑː foː ˈliːtɛ ˈvatːɛn/",
-          "en": "Could I have some water?",
+          "sv": "Kan jag få lite vatten, tack?",
+          "zh": "請問可以給我一點水嗎？謝謝。",
+          "ipa": "/kan jɑː foː ˈliːtɛ ˈvatːɛn takː/",
+          "en": "Could I have some water, please?",
           "words": [
             {
-              "sv": "Kan",
-              "en": "can",
-              "zh": "可以／能夠",
-              "ipa": "/kan/"
-            },
-            {
-              "sv": "Jag",
-              "en": "I",
-              "zh": "我",
-              "ipa": "/jɑː/"
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
             },
             {
               "sv": "få",
@@ -377,8 +375,55 @@
               "en": "water",
               "zh": "水",
               "ipa": "/ˈvatːɛn/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝；請求句末表示客氣",
+              "ipa": "/takː/"
             }
-          ]
+          ],
+          "previousVersions": [
+            {
+              "sv": "Kan jag få lite vatten?",
+              "zh": "可以給我一點水嗎？",
+              "ipa": "/kan jɑː foː ˈliːtɛ ˈvatːɛn/",
+              "en": "Could I have some water?",
+              "words": [
+                {
+                  "sv": "Kan",
+                  "en": "can",
+                  "zh": "可以／能夠",
+                  "ipa": "/kan/"
+                },
+                {
+                  "sv": "Jag",
+                  "en": "I",
+                  "zh": "我",
+                  "ipa": "/jɑː/"
+                },
+                {
+                  "sv": "få",
+                  "en": "get / have",
+                  "zh": "得到／拿到",
+                  "ipa": "/foː/"
+                },
+                {
+                  "sv": "lite",
+                  "en": "a little",
+                  "zh": "一點",
+                  "ipa": "/ˈliːtɛ/"
+                },
+                {
+                  "sv": "vatten",
+                  "en": "water",
+                  "zh": "水",
+                  "ipa": "/ˈvatːɛn/"
+                }
+              ]
+            }
+          ],
+          "note": "對店員或不熟的人使用的自然禮貌請求。"
         }
       ]
     },
@@ -387,22 +432,16 @@
       "title": "今日新句",
       "sentences": [
         {
-          "sv": "Kan jag få en kopp kaffe?",
-          "zh": "可以給我一杯咖啡嗎？",
-          "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ/",
-          "en": "Could I have a cup of coffee?",
+          "sv": "Kan jag få en kopp kaffe, tack?",
+          "zh": "請問可以給我一杯咖啡嗎？謝謝。",
+          "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ takː/",
+          "en": "Could I have a cup of coffee, please?",
           "words": [
             {
-              "sv": "Kan",
-              "en": "can",
-              "zh": "可以／能夠",
-              "ipa": "/kan/"
-            },
-            {
-              "sv": "Jag",
-              "en": "I",
-              "zh": "我",
-              "ipa": "/jɑː/"
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
             },
             {
               "sv": "få",
@@ -421,12 +460,61 @@
               "en": "coffee",
               "zh": "咖啡",
               "ipa": "/ˈkafːɛ/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝；請求句末表示客氣",
+              "ipa": "/takː/"
             }
-          ]
+          ],
+          "previousVersions": [
+            {
+              "sv": "Kan jag få en kopp kaffe?",
+              "zh": "可以給我一杯咖啡嗎？",
+              "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ/",
+              "en": "Could I have a cup of coffee?",
+              "words": [
+                {
+                  "sv": "Kan",
+                  "en": "can",
+                  "zh": "可以／能夠",
+                  "ipa": "/kan/"
+                },
+                {
+                  "sv": "Jag",
+                  "en": "I",
+                  "zh": "我",
+                  "ipa": "/jɑː/"
+                },
+                {
+                  "sv": "få",
+                  "en": "get / have",
+                  "zh": "得到／拿到",
+                  "ipa": "/foː/"
+                },
+                {
+                  "sv": "en kopp",
+                  "en": "a cup",
+                  "zh": "一杯",
+                  "ipa": "/ɛn kɔpː/"
+                },
+                {
+                  "sv": "kaffe",
+                  "en": "coffee",
+                  "zh": "咖啡",
+                  "ipa": "/ˈkafːɛ/"
+                }
+              ]
+            }
+          ],
+          "note": "對店員或不熟的人使用的自然禮貌請求。"
         }
       ]
     }
   ],
   "sourceTitle": "🇸🇪瑞典文每日學習",
-  "syncedThrough": "2026-12-28"
+  "syncedThrough": "2026-12-28",
+  "updatedAt": "2026-12-29T17:20:26.582006+00:00",
+  "teachingRegister": "禮貌、自然的日常瑞典語；請求優先 Kan jag få…、Skulle du kunna…、Jag skulle vilja…，合適時加 tack／ursäkta。陳述個人計畫不改寫成請求。"
 }

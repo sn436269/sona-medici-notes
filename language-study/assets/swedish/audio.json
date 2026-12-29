@@ -330,6 +330,30 @@
       "file": "audio/sv-lara-72ab760a13ea3fabdcc0.m4a",
       "sha256": "72ab760a13ea3fabdcc0982837a7ee604c633c20ab412a48375463ce485b91c7",
       "seconds": 1.82
+    },
+    "Kan jag": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag",
+      "file": "audio/sv-lara-f27d9f1f720bbc1e3847.m4a",
+      "sha256": "f27d9f1f720bbc1e3847763b3e9c9703807d17ad536f4e0a8144f43ed80e5f06",
+      "seconds": 1.82
+    },
+    "Kan jag få lite vatten, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få lite vatten, tack?",
+      "file": "audio/sv-lara-c491f1d86427e9760231.m4a",
+      "sha256": "c491f1d86427e976023179d615ab228730b9070e75949357b9313231b2683c31",
+      "seconds": 2.1
+    },
+    "Kan jag få en kopp kaffe, tack?": {
+      "provider": "Lara Translate",
+      "language": "sv-SE",
+      "text": "Kan jag få en kopp kaffe, tack?",
+      "file": "audio/sv-lara-520c9632597d6fc4c4c6.m4a",
+      "sha256": "520c9632597d6fc4c4c65305f474da5a41fa8825a514a9aa047bf9d652c7b882",
+      "seconds": 2.3125
     }
   }
 }
