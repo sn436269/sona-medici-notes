@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';import path from 'node:path';import {fileURLTo
 const ownRoot=path.dirname(path.dirname(fileURLToPath(import.meta.url))),sourceArg=process.argv.indexOf('--source'),root=sourceArg>=0?path.resolve(process.argv[sourceArg+1]):ownRoot;
 const inventory=JSON.parse(await fs.readFile(path.join(ownRoot,'scripts/language-offline-files.json'),'utf8'));
 const files=[...new Set([...inventory,'language-offline.mjs','language.webmanifest'])].sort();
-const hash=createHash('sha256');let totalBytes=0;for(const file of files){if(file.includes('..')||file.startsWith('/')||file.startsWith('備份/'))throw Error('Unexpected offline file');const bytes=await fs.readFile(path.join(root,file));hash.update(file).update(bytes);totalBytes+=bytes.length;}hash.update(await fs.readFile(fileURLToPath(import.meta.url)));const version=hash.digest('hex').slice(0,16);
+const hash=createHash('sha256');let totalBytes=0;for(const file of files){if(file.includes('..')||file.startsWith('/')||file.startsWith('備份/'))throw Error('Unexpected offline file');const bytes=await fs.readFile(path.join(root,file));if(file!=='language-sw.js')hash.update(file).update(bytes);totalBytes+=bytes.length;}hash.update(await fs.readFile(fileURLToPath(import.meta.url)));const version=hash.digest('hex').slice(0,16);
 const code=`const CACHE='sona-language-${version}',FILES=${JSON.stringify(files)};
 const ROOT=new URL('./',self.location.href),READY=new URL('__language_offline_ready__',ROOT).href,SYNCED=new URL('__language_offline_synced__',ROOT).href;
 function canonical(value){const url=new URL(value,self.location.href);url.search='';url.hash='';if(url.pathname.endsWith('/'))url.pathname+='index.html';return url.href;}

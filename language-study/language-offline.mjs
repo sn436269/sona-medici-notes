@@ -1,7 +1,7 @@
 const labels=[...document.querySelectorAll('[data-language-offline-status]')];
 const root=new URL('./',import.meta.url),workerURL=new URL('language-sw.js',root);
 const write=text=>labels.forEach(label=>label.textContent=text);
-const messages=data=>{if(data?.type==='LANGUAGE_OFFLINE_PROGRESS')write(`正在下載全站離線教材與音檔（${data.done}/${data.total}）…`);if(data?.type==='LANGUAGE_OFFLINE_READY')write('✓ 全站離線教材已備妥 · 可斷網聽音檔及玩遊戲');if(data?.type==='LANGUAGE_OFFLINE_ERROR')write('離線下載未完成，請保持連網並重新整理再試。');};
+const messages=data=>{if(data?.type==='LANGUAGE_OFFLINE_PROGRESS')write(`正在下載全站離線教材與音檔（${data.done}/${data.total}）…`);if(data?.type==='LANGUAGE_OFFLINE_READY')write('✓ 目前可用教材與音檔已備妥 · 可離線學習及玩遊戲');if(data?.type==='LANGUAGE_OFFLINE_ERROR')write('離線下載未完成，請保持連網並重新整理再試。');};
 if('serviceWorker' in navigator){
  navigator.serviceWorker.addEventListener('message',event=>messages(event.data));
  try{

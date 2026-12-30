@@ -1,4 +1,4 @@
-# SONA 語言日常｜每天六行
+# SONA 語言日常
 
 正式網站：https://sn436269.github.io/sona-medici-notes/language-study/
 

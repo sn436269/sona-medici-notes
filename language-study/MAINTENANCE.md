@@ -1,3 +1,5 @@
+Latest Google review (2026-12-30): checked 2,463 vocabulary records and 328 sentences. Six vocabulary and twelve sentence records need source clarification and stay outside study/game pools. Stable IDs, hide records and game progress are preserved. Google original-speech manifest has 512 verified files; 1,391 usable unique English utterances still lack audio. Lara explicitly rejected the backfill: stop generation, do not bypass or replace voices, and report partial availability honestly. Preserve reviewed text, audioKey contexts, legacyGameIds and private editorial corrections during future source sync.
+
 # 語言網站固定維護流程
 
 正式網站：https://sn436269.github.io/sona-medici-notes/language-study/

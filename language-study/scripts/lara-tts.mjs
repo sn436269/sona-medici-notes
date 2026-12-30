@@ -3,7 +3,7 @@ export function createLaraSpeech(language){
  let signedUrl=null,urlAt=0,active=null,closed=false;
  async function serviceURL(){
   if(closed)throw Error('Lara speech client closed');
-  if(signedUrl&&Date.now()-urlAt<600000)return signedUrl;
+  if(signedUrl&&Date.now()-urlAt<60000)return signedUrl;
   const response=await fetch('https://webapi.laratranslate.com/users/wss',{headers:{'X-Lara-Client':'Webapp','Content-Type':'application/json'},signal:AbortSignal.timeout(20000)});
   if(!response.ok)throw Error('Lara speech entry HTTP '+response.status+'; stopped.');
   const data=await response.json();if(typeof data?.content?.url!=='string')throw Error('Lara speech interface changed; stopped.');
