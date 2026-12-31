@@ -1,8 +1,76 @@
 {
   "version": 2,
   "curriculumStart": "2026-10-27",
-  "updatedAt": "2026-12-28T19:53:39.260Z",
+  "updatedAt": "2026-12-31T03:59:52.262Z",
   "days": [
+    {
+      "id": 65,
+      "topic": "基礎生活・熟悉字練習",
+      "title": "禮貌點咖啡",
+      "it": "Vorrei un caffè, per favore.",
+      "en": "I would like a coffee, please.",
+      "zh": "我想要一杯咖啡，麻煩你。",
+      "pronunciation": "vorˈrɛi un kafˈfɛ per faˈvo.re",
+      "kk": "/aɪ wʊd laɪk ə ˈkɔfɪ pliz/",
+      "date": "2026-12-31",
+      "words": [
+        {
+          "it": "Vorrei",
+          "en": "I would like",
+          "zh": "我想要",
+          "ipa": "/vorˈrɛi/",
+          "kk": "/aɪ wʊd laɪk/",
+          "pos": "動詞・條件式",
+          "note": "複習已學過的「我想要」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": "vor-RÈI（佛－雷伊）"
+        },
+        {
+          "it": "un",
+          "en": "a",
+          "zh": "一個、一杯",
+          "ipa": "/un/",
+          "kk": "/ə/",
+          "pos": "陽性不定冠詞",
+          "note": "複習已學過的「一個、一杯」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": ""
+        },
+        {
+          "it": "caffè",
+          "en": "coffee",
+          "zh": "咖啡",
+          "ipa": "/kafˈfɛ/",
+          "kk": "/ˈkɔfɪ/",
+          "pos": "陽性名詞",
+          "note": "複習已學過的「咖啡」。這次沿用熟悉的說法，只替換句子中的一個部分。",
+          "hint": ""
+        },
+        {
+          "it": "per",
+          "en": "for",
+          "zh": "為了、給",
+          "ipa": "/per/",
+          "kk": "/fɔr/",
+          "pos": "介系詞",
+          "note": "per 常用來表示目的或對象。今天先把它放在 per favore 裡理解，這是提出請求時的固定禮貌用語。",
+          "hint": "per（佩爾）"
+        },
+        {
+          "it": "favore",
+          "en": "favor",
+          "zh": "幫忙、恩惠",
+          "ipa": "/faˈvo.re/",
+          "kk": "/ˈfevɚ/",
+          "pos": "陽性名詞",
+          "note": "per favore 整體表示 please（請、麻煩你），不要逐字翻成「為了恩惠」。晚上把整句連起來，練習一次自然、有禮貌的請求。",
+          "hint": "fa-VÓ-re（法－VO－雷）"
+        }
+      ],
+      "level": "A0",
+      "grammar": {
+        "term": "Vorrei…",
+        "note": "先把 Vorrei 當作「我想要」的禮貌開頭，不要求背條件式變化；每課只練五個熟悉字，慢慢換一個部分。"
+      }
+    },
     {
       "id": 64,
       "topic": "購物尺寸",
