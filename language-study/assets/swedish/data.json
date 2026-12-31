@@ -57,190 +57,134 @@
   ],
   "days": [
     {
-      "date": "2026-12-26",
-      "title": "自我介紹、稱讚與用餐",
+      "date": "2026-12-31",
+      "title": "禮貌點一杯茶",
       "sentences": [
         {
-          "sv": "Jag heter Sona.",
-          "zh": "我叫 Sona",
-          "ipa": "/jɑː ˈheːtɛr ˈsoːna/",
-          "en": "My name is Sona.",
+          "sv": "Kan jag få en kopp te, tack?",
+          "en": "Could I have a cup of tea, please?",
+          "zh": "請問可以給我一杯茶嗎？謝謝。",
+          "ipa": "/kan jɑː foː ɛn kɔpː teː takː/",
           "words": [
             {
-              "sv": "Jag",
-              "en": "I",
-              "zh": "我",
-              "ipa": "/jɑː/"
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
             },
             {
-              "sv": "heter",
-              "en": "am called",
-              "zh": "叫做",
-              "ipa": "/ˈheːtɛr/"
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
+            },
+            {
+              "sv": "en kopp",
+              "en": "a cup",
+              "zh": "一杯",
+              "ipa": "/ɛn kɔpː/"
+            },
+            {
+              "sv": "te",
+              "en": "tea",
+              "zh": "茶",
+              "ipa": "/teː/"
+            },
+            {
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝；請求句末表示客氣",
+              "ipa": "/takː/"
             }
           ]
-        },
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/te#Swedish"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "今日新句",
+      "sentences": [
         {
-          "sv": "Jag bor i Taiwan.",
-          "zh": "我住在台灣",
-          "ipa": "/jɑː buːr iː tajˈwan/",
-          "en": "I live in Taiwan.",
+          "sv": "Kan jag få en kopp kaffe, tack?",
+          "zh": "請問可以給我一杯咖啡嗎？謝謝。",
+          "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ takː/",
+          "en": "Could I have a cup of coffee, please?",
           "words": [
             {
-              "sv": "Jag",
-              "en": "I",
-              "zh": "我",
-              "ipa": "/jɑː/"
+              "sv": "Kan jag",
+              "en": "could I",
+              "zh": "我可以……嗎",
+              "ipa": "/kan jɑː/"
             },
             {
-              "sv": "bor",
-              "en": "live",
-              "zh": "居住",
-              "ipa": "/buːr/"
+              "sv": "få",
+              "en": "get / have",
+              "zh": "得到／拿到",
+              "ipa": "/foː/"
             },
             {
-              "sv": "i",
-              "en": "in",
-              "zh": "在……裡／在",
-              "ipa": "/iː/"
+              "sv": "en kopp",
+              "en": "a cup",
+              "zh": "一杯",
+              "ipa": "/ɛn kɔpː/"
             },
             {
-              "sv": "Taiwan",
-              "en": "Taiwan",
-              "zh": "台灣",
-              "ipa": "/tajˈwan/"
-            }
-          ]
-        },
-        {
-          "sv": "Du är så snygg!",
-          "zh": "你好帥！",
-          "ipa": "/dʉː ɛːr soː snʏɡː/",
-          "en": "You are so handsome!",
-          "words": [
-            {
-              "sv": "Du",
-              "en": "you",
-              "zh": "你",
-              "ipa": "/dʉː/"
+              "sv": "kaffe",
+              "en": "coffee",
+              "zh": "咖啡",
+              "ipa": "/ˈkafːɛ/"
             },
             {
-              "sv": "är",
-              "en": "are",
-              "zh": "是",
-              "ipa": "/ɛːr/"
-            },
-            {
-              "sv": "så",
-              "en": "so",
-              "zh": "這麼／如此",
-              "ipa": "/soː/"
-            },
-            {
-              "sv": "snygg",
-              "en": "good-looking",
-              "zh": "好看的／帥氣的",
-              "ipa": "/snʏɡː/"
-            }
-          ]
-        },
-        {
-          "sv": "Du ser bra ut!",
-          "zh": "你看起來很好看！",
-          "ipa": "/dʉː seːr brɑː ʉːt/",
-          "en": "You look great!",
-          "words": [
-            {
-              "sv": "Du",
-              "en": "you",
-              "zh": "你",
-              "ipa": "/dʉː/"
-            },
-            {
-              "sv": "ser",
-              "en": "look",
-              "zh": "看起來（與 ut 搭配）",
-              "ipa": "/seːr/"
-            },
-            {
-              "sv": "bra",
-              "en": "good",
-              "zh": "好",
-              "ipa": "/brɑː/"
-            },
-            {
-              "sv": "ut",
-              "en": "out",
-              "zh": "外；ser … ut 表示看起來",
-              "ipa": "/ʉːt/"
-            }
-          ]
-        },
-        {
-          "sv": "Jag ska äta middag.",
-          "zh": "我要吃晚餐",
-          "ipa": "/jɑː ska ˈɛːta ˈmɪdːɑːɡ/",
-          "en": "I am going to have dinner.",
-          "words": [
-            {
-              "sv": "Jag",
-              "en": "I",
-              "zh": "我",
-              "ipa": "/jɑː/"
-            },
-            {
-              "sv": "ska",
-              "en": "am going to",
-              "zh": "將要／打算",
-              "ipa": "/ska/"
-            },
-            {
-              "sv": "äta",
-              "en": "eat",
-              "zh": "吃",
-              "ipa": "/ˈɛːta/"
-            },
-            {
-              "sv": "middag",
-              "en": "dinner",
-              "zh": "晚餐",
-              "ipa": "/ˈmɪdːɑːɡ/"
+              "sv": "Tack",
+              "en": "thank you / please",
+              "zh": "謝謝／請（客氣語）",
+              "ipa": "/takː/"
             }
           ],
-          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
-        },
-        {
-          "sv": "Jag ska äta lunch.",
-          "zh": "我要吃午餐",
-          "ipa": "/jɑː ska ˈɛːta lɵnɧ/",
-          "en": "I am going to have lunch.",
-          "words": [
+          "previousVersions": [
             {
-              "sv": "Jag",
-              "en": "I",
-              "zh": "我",
-              "ipa": "/jɑː/"
-            },
-            {
-              "sv": "ska",
-              "en": "am going to",
-              "zh": "將要／打算",
-              "ipa": "/ska/"
-            },
-            {
-              "sv": "äta",
-              "en": "eat",
-              "zh": "吃",
-              "ipa": "/ˈɛːta/"
-            },
-            {
-              "sv": "lunch",
-              "en": "lunch",
-              "zh": "午餐",
-              "ipa": "/lɵnɧ/"
+              "sv": "Kan jag få en kopp kaffe?",
+              "zh": "可以給我一杯咖啡嗎？",
+              "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ/",
+              "en": "Could I have a cup of coffee?",
+              "words": [
+                {
+                  "sv": "Kan",
+                  "en": "can",
+                  "zh": "可以／能夠",
+                  "ipa": "/kan/"
+                },
+                {
+                  "sv": "Jag",
+                  "en": "I",
+                  "zh": "我",
+                  "ipa": "/jɑː/"
+                },
+                {
+                  "sv": "få",
+                  "en": "get / have",
+                  "zh": "得到／拿到",
+                  "ipa": "/foː/"
+                },
+                {
+                  "sv": "en kopp",
+                  "en": "a cup",
+                  "zh": "一杯",
+                  "ipa": "/ɛn kɔpː/"
+                },
+                {
+                  "sv": "kaffe",
+                  "en": "coffee",
+                  "zh": "咖啡",
+                  "ipa": "/ˈkafːɛ/"
+                }
+              ]
             }
           ],
-          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
+          "note": "對店員或不熟的人使用的自然禮貌請求。"
         }
       ]
     },
@@ -428,93 +372,196 @@
       ]
     },
     {
-      "date": "2026-12-28",
-      "title": "今日新句",
+      "date": "2026-12-26",
+      "title": "自我介紹、稱讚與用餐",
       "sentences": [
         {
-          "sv": "Kan jag få en kopp kaffe, tack?",
-          "zh": "請問可以給我一杯咖啡嗎？謝謝。",
-          "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ takː/",
-          "en": "Could I have a cup of coffee, please?",
+          "sv": "Jag heter Sona.",
+          "zh": "我叫 Sona",
+          "ipa": "/jɑː ˈheːtɛr ˈsoːna/",
+          "en": "My name is Sona.",
           "words": [
             {
-              "sv": "Kan jag",
-              "en": "could I",
-              "zh": "我可以……嗎",
-              "ipa": "/kan jɑː/"
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
             },
             {
-              "sv": "få",
-              "en": "get / have",
-              "zh": "得到／拿到",
-              "ipa": "/foː/"
+              "sv": "heter",
+              "en": "am called",
+              "zh": "叫做",
+              "ipa": "/ˈheːtɛr/"
+            }
+          ]
+        },
+        {
+          "sv": "Jag bor i Taiwan.",
+          "zh": "我住在台灣",
+          "ipa": "/jɑː buːr iː tajˈwan/",
+          "en": "I live in Taiwan.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
             },
             {
-              "sv": "en kopp",
-              "en": "a cup",
-              "zh": "一杯",
-              "ipa": "/ɛn kɔpː/"
+              "sv": "bor",
+              "en": "live",
+              "zh": "居住",
+              "ipa": "/buːr/"
             },
             {
-              "sv": "kaffe",
-              "en": "coffee",
-              "zh": "咖啡",
-              "ipa": "/ˈkafːɛ/"
+              "sv": "i",
+              "en": "in",
+              "zh": "在……裡／在",
+              "ipa": "/iː/"
             },
             {
-              "sv": "Tack",
-              "en": "thank you / please",
-              "zh": "謝謝／請（客氣語）",
-              "ipa": "/takː/"
+              "sv": "Taiwan",
+              "en": "Taiwan",
+              "zh": "台灣",
+              "ipa": "/tajˈwan/"
+            }
+          ]
+        },
+        {
+          "sv": "Du är så snygg!",
+          "zh": "你好帥！",
+          "ipa": "/dʉː ɛːr soː snʏɡː/",
+          "en": "You are so handsome!",
+          "words": [
+            {
+              "sv": "Du",
+              "en": "you",
+              "zh": "你",
+              "ipa": "/dʉː/"
+            },
+            {
+              "sv": "är",
+              "en": "are",
+              "zh": "是",
+              "ipa": "/ɛːr/"
+            },
+            {
+              "sv": "så",
+              "en": "so",
+              "zh": "這麼／如此",
+              "ipa": "/soː/"
+            },
+            {
+              "sv": "snygg",
+              "en": "good-looking",
+              "zh": "好看的／帥氣的",
+              "ipa": "/snʏɡː/"
+            }
+          ]
+        },
+        {
+          "sv": "Du ser bra ut!",
+          "zh": "你看起來很好看！",
+          "ipa": "/dʉː seːr brɑː ʉːt/",
+          "en": "You look great!",
+          "words": [
+            {
+              "sv": "Du",
+              "en": "you",
+              "zh": "你",
+              "ipa": "/dʉː/"
+            },
+            {
+              "sv": "ser",
+              "en": "look",
+              "zh": "看起來（與 ut 搭配）",
+              "ipa": "/seːr/"
+            },
+            {
+              "sv": "bra",
+              "en": "good",
+              "zh": "好",
+              "ipa": "/brɑː/"
+            },
+            {
+              "sv": "ut",
+              "en": "out",
+              "zh": "外；ser … ut 表示看起來",
+              "ipa": "/ʉːt/"
+            }
+          ]
+        },
+        {
+          "sv": "Jag ska äta middag.",
+          "zh": "我要吃晚餐",
+          "ipa": "/jɑː ska ˈɛːta ˈmɪdːɑːɡ/",
+          "en": "I am going to have dinner.",
+          "words": [
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "ska",
+              "en": "am going to",
+              "zh": "將要／打算",
+              "ipa": "/ska/"
+            },
+            {
+              "sv": "äta",
+              "en": "eat",
+              "zh": "吃",
+              "ipa": "/ˈɛːta/"
+            },
+            {
+              "sv": "middag",
+              "en": "dinner",
+              "zh": "晚餐",
+              "ipa": "/ˈmɪdːɑːɡ/"
             }
           ],
-          "previousVersions": [
+          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
+        },
+        {
+          "sv": "Jag ska äta lunch.",
+          "zh": "我要吃午餐",
+          "ipa": "/jɑː ska ˈɛːta lɵnɧ/",
+          "en": "I am going to have lunch.",
+          "words": [
             {
-              "sv": "Kan jag få en kopp kaffe?",
-              "zh": "可以給我一杯咖啡嗎？",
-              "ipa": "/kan jɑː foː ɛn kɔpː ˈkafːɛ/",
-              "en": "Could I have a cup of coffee?",
-              "words": [
-                {
-                  "sv": "Kan",
-                  "en": "can",
-                  "zh": "可以／能夠",
-                  "ipa": "/kan/"
-                },
-                {
-                  "sv": "Jag",
-                  "en": "I",
-                  "zh": "我",
-                  "ipa": "/jɑː/"
-                },
-                {
-                  "sv": "få",
-                  "en": "get / have",
-                  "zh": "得到／拿到",
-                  "ipa": "/foː/"
-                },
-                {
-                  "sv": "en kopp",
-                  "en": "a cup",
-                  "zh": "一杯",
-                  "ipa": "/ɛn kɔpː/"
-                },
-                {
-                  "sv": "kaffe",
-                  "en": "coffee",
-                  "zh": "咖啡",
-                  "ipa": "/ˈkafːɛ/"
-                }
-              ]
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "ska",
+              "en": "am going to",
+              "zh": "將要／打算",
+              "ipa": "/ska/"
+            },
+            {
+              "sv": "äta",
+              "en": "eat",
+              "zh": "吃",
+              "ipa": "/ˈɛːta/"
+            },
+            {
+              "sv": "lunch",
+              "en": "lunch",
+              "zh": "午餐",
+              "ipa": "/lɵnɧ/"
             }
           ],
-          "note": "對店員或不熟的人使用的自然禮貌請求。"
+          "note": "描述自己的計畫，不是向別人點餐或提出要求。"
         }
       ]
     }
   ],
   "sourceTitle": "🇸🇪瑞典文每日學習",
-  "syncedThrough": "2026-12-28",
-  "updatedAt": "2026-12-29T17:20:26.582006+00:00",
+  "syncedThrough": "2026-12-31",
+  "updatedAt": "2026-12-31T04:00:46.192Z",
   "teachingRegister": "禮貌、自然的日常瑞典語；請求優先 Kan jag få…、Skulle du kunna…、Jag skulle vilja…，合適時加 tack／ursäkta。陳述個人計畫不改寫成請求。"
 }
