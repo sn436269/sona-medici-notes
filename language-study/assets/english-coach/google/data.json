@@ -28068,10 +28068,12 @@
   },
   "audioStatus": {
     "status": "partial",
-    "availableUniqueTexts": 503,
-    "pendingUniqueTexts": 1391,
+    "availableUniqueTexts": 557,
+    "pendingUniqueTexts": 1337,
     "provider": "Lara Translate",
     "providerStatus": "request-rejected",
-    "checkedAt": "2026-12-30T14:59:35.300172+00:00"
-  }
+    "checkedAt": "2027-01-01T03:35:50.934273+00:00",
+    "reusedExistingOriginals": 54
+  },
+  "audioUpdatedAt": "2027-01-01T03:35:50.934273+00:00"
 }
