@@ -28067,13 +28067,13 @@
     "status": "text-review-complete"
   },
   "audioStatus": {
-    "status": "partial",
-    "availableUniqueTexts": 1274,
-    "pendingUniqueTexts": 620,
+    "status": "ready",
+    "availableUniqueTexts": 1894,
+    "pendingUniqueTexts": 0,
     "provider": "Lara Translate",
-    "providerStatus": "last-batch-stopped-reason-unclassified",
-    "checkedAt": "2027-01-01T11:20:11.393046+00:00",
-    "reusedExistingOriginals": 54
+    "providerStatus": "available",
+    "checkedAt": "2027-01-01T18:45:26.267601+00:00",
+    "confirmedEnglishRecords": 2756
   },
-  "audioUpdatedAt": "2027-01-01T11:20:11.393046+00:00"
+  "audioUpdatedAt": "2027-01-01T18:45:26.267601+00:00"
 }

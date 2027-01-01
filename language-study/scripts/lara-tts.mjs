@@ -23,7 +23,7 @@ export function createLaraSpeech(language){
     ws.onmessage=event=>{
      if(typeof event.data!=='string'){chunks.push(Buffer.from(event.data));return;}
      let m;try{m=JSON.parse(event.data);}catch{return;}
-     if(m.error){finish(Error('Lara speech rejected the request; stopped.'));return;}
+     if(m.error){const detail=(typeof m.error==='string'?m.error:JSON.stringify(m.error)).replace(/https?:\/\/\S+/g,'[URL]').replace(/[A-Za-z0-9_=-]{32,}/g,'[redacted]').replace(/[\w.+-]+@[\w.-]+/g,'[email]').slice(0,500);finish(Error('Lara speech rejected the request; stopped. Detail: '+detail));return;}
      if(statuses.length<8&&/^[a-z_-]{1,24}$/i.test(m.type||'')&&/^[a-z_-]{1,24}$/i.test(m.status||''))statuses.push(m.type+':'+m.status);
      if(m.type==='tts'&&m.status==='completed'){const bytes=Buffer.concat(chunks);finish(bytes.length<3200||bytes.length%2?Error('Lara speech audio incomplete; stopped.'):null,bytes);}
     };
