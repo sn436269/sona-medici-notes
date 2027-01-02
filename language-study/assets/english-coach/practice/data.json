@@ -2,7 +2,7 @@
   "version": 2,
   "title": "情境練習",
   "sourceType": "cloud-word",
-  "sourceSha256": "30e513a8060f472316a590322424fe16dc077bd64c7bddb5558af4d76fecd1d4",
+  "sourceSha256": "eef6328a3f594cdbbdbe0c8c5c4336ffa1d96897247631f1e65bf72e483e36f1",
   "batchSize": 10,
   "intervalDays": 2,
   "cards": [
@@ -3063,6 +3063,186 @@
         {
           "en": "Can we finish a round in twenty minutes?",
           "zh": "我們可以在二十分鐘內玩完一局嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-171",
+      "topic": "領薪水的頻率",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "朋友正在整理自己的預算。先問他的薪水是每月領，還是每週領。",
+      "hint": "be paid 表示領薪水；monthly 和 weekly 表示頻率。",
+      "answers": [
+        {
+          "en": "Are you paid monthly or weekly?",
+          "zh": "你是每月領薪水，還是每週領？"
+        },
+        {
+          "en": "Do you get paid every month or every week?",
+          "zh": "你每個月領薪水，還是每個星期領？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-172",
+      "topic": "整理每月收支",
+      "level": "A2–B1",
+      "role": "回應",
+      "prompt": "朋友想知道每個月的錢花到哪裡。建議他先把每月收入和支出寫下來。",
+      "hint": "write down 是寫下來；income and expenses 是收入與支出。",
+      "answers": [
+        {
+          "en": "Let's write down your monthly income and expenses first.",
+          "zh": "我們先把你每月的收入和支出寫下來吧。"
+        },
+        {
+          "en": "You could start by listing what you earn and spend each month.",
+          "zh": "你可以先列出每個月賺多少、花多少。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-173",
+      "topic": "房租包含哪些費用",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你看到一間出租房屋，想問房租是否包含水費和電費。",
+      "hint": "include 表示包含；rent 是房租。",
+      "answers": [
+        {
+          "en": "Does the rent include water and electricity?",
+          "zh": "房租包含水費和電費嗎？"
+        },
+        {
+          "en": "Are water and electricity included in the rent?",
+          "zh": "水費和電費有包含在房租裡嗎？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-174",
+      "topic": "分攤電費",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "室友已先支付本月電費。請問你應該分攤多少錢。",
+      "hint": "owe you 表示欠你、需要付給你；my share 是我分攤的部分。",
+      "answers": [
+        {
+          "en": "How much do I owe you for this month's electricity bill?",
+          "zh": "這個月的電費，我應該付你多少？"
+        },
+        {
+          "en": "How much is my share of the electricity bill?",
+          "zh": "電費我需要分攤多少？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-175",
+      "topic": "付完帳單還剩多少",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "朋友同意和你一起整理預算。問他付完每月帳單後還剩多少錢。",
+      "hint": "have left 表示還剩下；after paying 表示付完之後。",
+      "answers": [
+        {
+          "en": "How much do you have left after paying your monthly bills?",
+          "zh": "付完每月帳單後，你還剩多少錢？"
+        },
+        {
+          "en": "Once your bills are paid, how much money is left?",
+          "zh": "帳單都付完後，還剩多少錢？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-176",
+      "topic": "婉拒超出預算的聚會",
+      "level": "A2–B1",
+      "role": "回應",
+      "prompt": "朋友邀你參加一場對你而言太貴的聚會。禮貌說明這個月預算不夠。",
+      "hint": "outside my budget 是超出我的預算；a bit too expensive 語氣較委婉。",
+      "answers": [
+        {
+          "en": "I'd love to come, but it's outside my budget this month.",
+          "zh": "我很想去，但這超出我這個月的預算。"
+        },
+        {
+          "en": "Thanks for inviting me, but it's a bit too expensive for me right now.",
+          "zh": "謝謝你邀請我，但這對我目前來說有點太貴了。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-177",
+      "topic": "確認一次性或每月收費",
+      "level": "A2–B1",
+      "role": "提問",
+      "prompt": "你正在了解一項服務，不確定標示的費用只付一次，還是每月都要付。",
+      "hint": "a one-off payment 是一次性付款；a monthly charge 是每月費用。",
+      "answers": [
+        {
+          "en": "Is that a one-off payment or a monthly charge?",
+          "zh": "這是一次性付款，還是每月收費？"
+        },
+        {
+          "en": "Do I pay that just once, or every month?",
+          "zh": "這個費用只付一次，還是每個月都要付？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-178",
+      "topic": "確認繳房租的日期",
+      "level": "A2",
+      "role": "提問",
+      "prompt": "你準備搬進租屋，想向房東確認每個月哪一天要繳房租。",
+      "hint": "be due 表示到期、應繳；on what date 詢問日期。",
+      "answers": [
+        {
+          "en": "When is the rent due each month?",
+          "zh": "每個月的房租什麼時候要繳？"
+        },
+        {
+          "en": "On what date should I pay the rent each month?",
+          "zh": "我每個月應該在幾號繳房租？"
+        }
+      ]
+    },
+    {
+      "id": "conversation-179",
+      "topic": "說明每月存錢計畫",
+      "level": "A2–B1",
+      "role": "回應",
+      "prompt": "朋友問你為什麼記錄花費。說明你想知道每個月能存下多少錢。",
+      "hint": "keep track of 是持續記錄；save each month 是每個月存錢。",
+      "answers": [
+        {
+          "en": "I'm keeping track of my spending to see how much I can save each month.",
+          "zh": "我正在記錄花費，想知道每個月能存多少錢。"
+        },
+        {
+          "en": "I want to know how much I can put aside every month.",
+          "zh": "我想知道每個月能存下多少錢。"
+        }
+      ]
+    },
+    {
+      "id": "conversation-180",
+      "topic": "向店員說明預算",
+      "level": "A2",
+      "role": "回應",
+      "prompt": "店員問你想買哪個價位的商品。說明你想找二十英鎊以下的選擇。",
+      "hint": "under twenty pounds 是二十英鎊以下；budget 是預算。",
+      "answers": [
+        {
+          "en": "I'm looking for something under twenty pounds.",
+          "zh": "我想找二十英鎊以下的商品。"
+        },
+        {
+          "en": "My budget is twenty pounds. What would you recommend?",
+          "zh": "我的預算是二十英鎊，你會推薦什麼？"
         }
       ]
     }

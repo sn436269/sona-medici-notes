@@ -57,6 +57,54 @@
   ],
   "days": [
     {
+      "date": "2027-01-02",
+      "title": "詢問刷卡付款",
+      "sentences": [
+        {
+          "sv": "Kan jag betala med kort?",
+          "en": "Can I pay by card?",
+          "zh": "我可以用卡片付款嗎？",
+          "ipa": "/kan jɑː bɛˈtɑːla mɛːd kʊʈː/",
+          "words": [
+            {
+              "sv": "Kan",
+              "en": "can",
+              "zh": "可以／能夠",
+              "ipa": "/kan/"
+            },
+            {
+              "sv": "Jag",
+              "en": "I",
+              "zh": "我",
+              "ipa": "/jɑː/"
+            },
+            {
+              "sv": "betala",
+              "en": "pay",
+              "zh": "付款",
+              "ipa": "/bɛˈtɑːla/"
+            },
+            {
+              "sv": "med",
+              "en": "with / by",
+              "zh": "用／與",
+              "ipa": "/mɛːd/"
+            },
+            {
+              "sv": "kort",
+              "en": "card",
+              "zh": "卡片",
+              "ipa": "/kʊʈː/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://en.wiktionary.org/wiki/betala#Swedish",
+        "https://en.wiktionary.org/wiki/kort#Swedish"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "title": "禮貌點一杯茶",
       "sentences": [
@@ -561,7 +609,7 @@
     }
   ],
   "sourceTitle": "🇸🇪瑞典文每日學習",
-  "syncedThrough": "2026-12-31",
-  "updatedAt": "2026-12-31T04:00:46.192Z",
+  "syncedThrough": "2027-01-02",
+  "updatedAt": "2027-01-02T00:07:21.038Z",
   "teachingRegister": "禮貌、自然的日常瑞典語；請求優先 Kan jag få…、Skulle du kunna…、Jag skulle vilja…，合適時加 tack／ursäkta。陳述個人計畫不改寫成請求。"
 }
